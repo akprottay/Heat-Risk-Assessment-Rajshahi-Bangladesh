@@ -1,6 +1,6 @@
 variable,min,p5,median,p95,max
 Unit area (km²),0.12,4.53,27.58,54.59,99.22
-VIIRS 1-km pixels touching unit,0.0,5.65,32.0,64.35,114.0
+VIIRS 1-km pixel centres inside unit,0.0,5.65,32.0,64.35,114.0
 "Clear VIIRS day observations, 2022–2026 (unit mean)",16.73,61.08,183.53,201.76,212.08
 "Clear Sentinel-2 observations, Mar–May 2026 (unit mean)",7.09,8.97,13.0,33.11,45.28
 "Clear Landsat observations, Mar–May 2026 (unit mean)",2.01,3.03,5.74,9.85,12.76

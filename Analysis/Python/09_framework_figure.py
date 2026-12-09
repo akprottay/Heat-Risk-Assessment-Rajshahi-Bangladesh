@@ -13,7 +13,7 @@ from matplotlib.patches import FancyBboxPatch, Rectangle
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # repository root
 
 BASE, MID, SMALL = 9, 8, 7
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': BASE, 'savefig.dpi': 300,
+plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans'], 'font.size': BASE, 'savefig.dpi': 600,
                      'savefig.bbox': 'tight', 'pdf.fonttype': 42, 'mathtext.default': 'regular'})
 INK = '#252525'
 HEAD_FC = '#d9d9d9'
@@ -164,7 +164,7 @@ def draw():
           'Alternative data choices', '→ hot-spot certainty'),
          (34.0, 49.0, 'Validation',
           'Poverty Map 2022\nMeta RWI\nERA5-Land air temp.\nBMD station Tmax\n'
-          'RCCC ward hot spots', None),
+          'RCC ward hot spots', None),
          (0.8, 32.5, 'Spatial\nautocorrelation',
           "Global Moran's I\nLocal Moran's I (LISA)\nQueen weights,\n999 permutations, FDR", None)]
     for y0, y1, head, body, foot in P:

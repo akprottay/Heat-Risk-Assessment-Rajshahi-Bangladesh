@@ -23,6 +23,12 @@ def main(fc):
         assert len(t) == 654 and t.index.is_unique and set(t.index) == set(bbs.index), name
 
     out = bbs.copy()
+    # official district name (GADM and the census tables use 'Nawabganj')
+    out['District'] = out.District.replace({'Nawabganj': 'Chapainawabganj'})
+    out['Upazila'] = out.Upazila.replace({'Nawabganj Sadar': 'Chapainawabganj Sadar', 'Bogra Sadar': 'Bogura Sadar'})
+    out['Union'] = out.Union.replace({'Bogra Paurashava': 'Bogura Paurashava'})
+    # the GADM polygon named only 'Paurashava' in Shajahanpur is the Shajahanpur part of Bogura Paurashava
+    out.loc[(out.Upazila == 'Shajahanpur') & (out.Union == 'Paurashava'), 'Union'] = 'Bogura Paurashava (Shajahanpur part)'
     # ---- hazard (VIIRS S-NPP, ~13:15 overpass, March–May) ----
     # H = mean of the five seasons 2022-2026: includes the census year,
     # ~7x more clear observations than 2026 alone, rho = 0.98 with the 2012-2026 pattern.

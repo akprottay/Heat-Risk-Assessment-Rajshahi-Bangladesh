@@ -47,8 +47,9 @@ TITLE_IN, XLAB_IN = 0.22, 0.24          # space for a title above a map, and for
 def map_frame(ax, extent, grid_step=0.5, left=True, bottom=True):
     x0, y0, x1, y1 = extent
     ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_aspect(ASPECT, adjustable='box', anchor='NW')
-    for s in ax.spines.values():
-        s.set_visible(True); s.set_linewidth(0.6); s.set_color('black')
+    for s in ax.spines.values():          # no frame (not required by the journal); the grid carries the coordinates
+        s.set_visible(False)
+    ax.tick_params(length=0)
     xt = np.arange(np.ceil(x0 / grid_step) * grid_step, x1, grid_step)
     yt = np.arange(np.ceil(y0 / grid_step) * grid_step, y1, grid_step)
     ax.set_xticks(xt); ax.set_yticks(yt)
@@ -81,9 +82,9 @@ def scale_bar(ax, km=50, x=None, y=0.035, segments=2):
                 ha='left' if i == len(vals) - 1 else 'center', va='bottom', fontsize=SMALL, zorder=20)
 
 def boxed_letter(ax, letter):
-    """panel letter in a box whose outer corner sits exactly on the top-left corner of the map frame."""
+    """bold panel letter in the top-left corner of the map (no box)."""
     from matplotlib.offsetbox import AnchoredText
-    at = AnchoredText(letter, loc='upper left', frameon=True, pad=0.25, borderpad=0.0,
+    at = AnchoredText(letter, loc='upper left', frameon=False, pad=0.0, borderpad=0.0,
                       prop=dict(fontsize=LETTER, fontweight='bold'))
     at.patch.set_boxstyle('square,pad=0'); at.patch.set_linewidth(0.6); at.patch.set_edgecolor('black')
     at.set_zorder(25); ax.add_artist(at)
@@ -149,8 +150,8 @@ def _keymap_frame(ax, xlim, ylim, lat_c, xt, yt, xfmt, yfmt, edge='black'):
     ax.set_xlim(*xlim); ax.set_ylim(*ylim); ax.set_aspect(1 / np.cos(np.radians(lat_c)), adjustable='box', anchor='NW')
     ax.set_xticks(xt); ax.set_yticks(yt)
     ax.set_xticklabels([xfmt(v) for v in xt]); ax.set_yticklabels([yfmt(v) for v in yt], rotation=90, va='center')
-    for s in ax.spines.values(): s.set_visible(True); s.set_linewidth(0.6); s.set_edgecolor(edge)
-    ax.tick_params(length=2.5, width=0.5, pad=1.5); ax.set_xlabel(''); ax.set_ylabel('')
+    for s in ax.spines.values(): s.set_visible(False)
+    ax.tick_params(length=0, pad=1.5); ax.set_xlabel(''); ax.set_ylabel('')
 
 def _name_tag(ax, text):
     ax.text(0.97, 0.03, text, transform=ax.transAxes, ha='right', va='bottom', fontsize=SMALL, zorder=20,
@@ -337,7 +338,7 @@ def fig5(fc):
     hs = pd.read_csv(os.path.join(T, 'Hazard_Stability_by_Year.csv'))
     short = {'H = 2026 only': 'Hazard: 2026 only', 'H = 2012-2026 mean': 'Hazard: 2012–2026 mean',
              'H = 2022 (census year)': 'Hazard: 2022 (census year)', 'H = Landsat 8/9, 2026 (30 m)': 'Hazard: Landsat 2026 (30 m)', 'E with NDBI (original indicator set)': 'Exposure with NDBI',
-             'AC without NDVI': 'Capacity without NDVI', 'exclude low-observation units': 'Without low-observation units',
+             'AC without NDVI': 'Capacity without NDVI', 'AC without NDVI and MNDWI': 'Capacity without NDVI, MNDWI', 'exclude low-observation units': 'Without low-observation units',
              'exclude water > 30 % units': 'Without units > 30 % water', 'exclude units < 1 km2': 'Without units < 1 km²',
              'exclude dense outdated polygons': 'Without dense outdated polygons',
              'normalise without the 30 RCC wards': 'Normalised without RCC wards'}
@@ -367,7 +368,7 @@ def fig5(fc):
     # b: component importance
     ax = fig.add_subplot(gs[0, 1])
     sets = list(imp.indicator_set.unique()); comp_col = {'H': '#d95f02', 'E': '#7570b3', 'V': '#1b9e77'}
-    labels = ['Without NDBI\n(baseline)', 'With NDBI\n(original)']
+    labels = ['Without NDBI\n(baseline)', 'With NDBI\nin E']
     for j, sname in enumerate(sets):
         left = 0
         for c in ['H', 'E', 'V']:

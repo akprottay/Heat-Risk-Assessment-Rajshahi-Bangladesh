@@ -5,7 +5,7 @@ Data, code, maps and results of the article
 > Prottay AK, Paul V, Chamok SH. *Heat Risk Assessment at Union Level Using Multiplicative Hazard-Exposure-Vulnerability
 > Framework Integrating Remote Sensing and Socio-Economic Data.* Discover Hazards.
 
-Archived version: [Zenodo DOI to be added]. Code: MIT licence; data and results: CC BY 4.0 (see [Licence](#licence)).
+Archived version: [10.5281/zenodo.25019829](https://doi.org/10.5281/zenodo.25019829) · GitHub: https://github.com/akprottay/Heat-Risk-Assessment-Rajshahi-Bangladesh. Code: MIT licence; data and results: CC BY 4.0 (see [Licence](#licence)).
 
 ---
 
@@ -21,7 +21,7 @@ Archived version: [Zenodo DOI to be added]. Code: MIT licence; data and results:
 ## Overview
 Extreme heat is a growing hazard in Bangladesh, and Rajshahi Division in the north-west is its most heatwave-prone
 region. Earlier heat-risk maps stopped at districts or at the largest cities. This study maps heat risk for every
-**union, paurashava (municipality) and city ward — 654 units with 20.4 million people —** so that
+**union, paurashava (municipality) and city ward (654 units with 20.4 million people)** so that
 adaptation can be targeted where people live.
 
 <p align="center"><img src="Maps_Figures/Fig01_Study_Area.png" width="820" alt="Study area"></p>
@@ -43,10 +43,12 @@ Every indicator is min–max normalised across the 654 units and weighted equall
 into five classes by Fisher–Jenks natural breaks. The result is tested in four ways:
 
 1. **Sensitivity and uncertainty:** nine weighting (equal, PCA, entropy) × aggregation (multiplicative, geometric,
-   additive) models, 1,000 Monte Carlo weight sets (seed 42) and eleven alternative data choices (other hazard years,
-   Landsat 30 m hazard, NDBI in exposure, exclusion of small, watery or low-observation units).
+   additive) models, 1,000 Monte Carlo weight sets (seed 42) and twelve alternative data choices (other hazard years,
+   Landsat 30 m hazard, NDBI in exposure, adaptive capacity without NDVI or without NDVI and MNDWI, exclusion of small,
+   watery or low-observation units).
 2. **Hot-spot certainty:** a unit is a *robust* hot spot if it ranks in the top 20 % in ≥ 90 % of the Monte Carlo runs
-   and in at least 7 of the 9 models, and a *probable* hot spot if it does so in ≥ 50 % of the runs or in at least 5 models.
+   and in at least 7 of the 9 models, and a *probable* hot spot if it is not robust but does so in ≥ 50 % of the runs or in
+   at least 5 models.
 3. **Spatial clustering:** Global Moran's I and local Moran (LISA), Queen contiguity, 999 permutations, FDR correction.
 4. **Comparison with independent data** not used to build the index: the 2022 poverty map, Meta's Relative Wealth
    Index, ERA5-Land air temperature and Bangladesh Meteorological Department stations.
@@ -76,7 +78,7 @@ types call for different adaptation measures:
 | Type | Units | Population | H pct. | E pct. | V pct. | Day LST (°C) | Example units |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | T1 City core | 30 | 553,288 | 94.6 | 97.6 | 20.9 | 38.4 | Ward No-11 (Boalia); Ward No-13 (Boalia) |
-| T2 Town centres | 20 | 1,716,275 | 80.4 | 89.7 | 59.8 | 36.3 | Sujanagar Paurashava (Sujanagar); Bogra Paurashava (Bogra Sadar) |
+| T2 Town centres | 20 | 1,716,275 | 80.4 | 89.7 | 59.8 | 36.3 | Sujanagar Paurashava (Sujanagar); Bogura Paurashava (Bogura Sadar) |
 | T3 River and char unions | 30 | 825,320 | 92.3 | 18.5 | 93.9 | 37.7 | Omarpur (Chauhali); Kaijuri (Shahjadpur) |
 | T4 Peri-urban unions | 26 | 1,160,134 | 81.7 | 80.6 | 72.4 | 36.4 | Ataikola (Pabna Sadar); Hemayetpur (Pabna Sadar) |
 | T5 Rural heat–poverty unions | 38 | 1,146,168 | 83.3 | 32.3 | 89.8 | 36.5 | Tentulia (Porsha); Sadullahpur (Pabna Sadar) |
@@ -84,13 +86,13 @@ types call for different adaptation measures:
 <sub>H, E, V pct.: mean percentile of the component across the units of each type.</sub>
 
 **3. Risk is strongly clustered.** Global Moran's I of HR is 0.69 (p = 0.001); LISA finds
-107 High-High units, around Rajshahi City, Pabna and Nawabganj, and 190 Low-Low units.
+107 High-High units, around Rajshahi City, Pabna and Chapainawabganj, and 190 Low-Low units.
 
 <p align="center"><img src="Maps_Figures/Fig05_LISA_Clusters.png" width="820" alt="LISA clusters"></p>
 <p align="center"><sub><b>Fig. 5</b> (a) LISA clusters of heat risk and (b) their pseudo p-values (999 permutations).</sub></p>
 
 **4. The ranking is robust.** The nine models agree with the baseline ranking at Spearman ρ = 0.91–1.00,
-and the eleven data choices at ρ = 0.89–1.00. 62 units
+and the twelve data choices at ρ = 0.89–1.00. 62 units
 (2.80 million people) are robust hot spots and 82 more are probable hot spots.
 The hazard explains 68 % of the variance of log HR, exposure 12 % and vulnerability
 21 %, so vulnerability is also mapped on its own (Fig. 3c, Fig. S1).
@@ -125,24 +127,26 @@ The hazard explains 68 % of the variance of log HR, exposure 12 % and vulnerabil
 | 6 | Pabna Sadar | Pabna | 11 | 711,588 | 0.330 | 47 | 6 |
 | 7 | Bera | Pabna | 10 | 301,494 | 0.318 | 45 | 4 |
 | 8 | Santhia | Pabna | 11 | 410,767 | 0.311 | 40 | 7 |
-| 9 | Nawabganj Sadar | Nawabganj | 15 | 583,475 | 0.293 | 27 | 5 |
-| 10 | Bogra Sadar | Bogura | 12 | 657,790 | 0.290 | 64 | 1 |
+| 9 | Chapainawabganj Sadar | Chapainawabganj | 15 | 583,475 | 0.293 | 27 | 5 |
+| 10 | Bogura Sadar | Bogura | 12 | 657,790 | 0.290 | 64 | 1 |
 
 **5. The components agree with independent data.** Vulnerability rises with poverty (ρ = 0.36) and falls with
 wealth (ρ = −0.31); the satellite hazard follows ERA5-Land air temperature (ρ = 0.62).
 
-| Independent data | Compared with | n | Spearman ρ | Expected sign | Agrees |
+| Independent data | Compared with | n | Spearman ρ | Expected sign | Supports |
 | --- | --- | ---: | ---: | :---: | :---: |
 | Poverty headcount 2022 (70 upazilas) | V | 70 | 0.36 | + | yes |
 | Poverty headcount 2022 (70 upazilas) | AC | 70 | −0.49 | − | yes |
 | Relative Wealth Index (654 units) | V | 654 | −0.31 | − | yes |
 | Relative Wealth Index (654 units) | AC | 654 | 0.49 | + | yes |
 | ERA5-Land max. air temperature (177 cells) | VIIRS day LST 2026 | 177 | 0.62 | + | yes |
-| BMD station max. temperature (6 stations) | host-upazila LST 2026 | 6 | 0.54 | + | yes |
+| BMD station max. temperature (6 stations) | host-upazila LST 2026 | 6 | 0.54 | + | direction only |
+
+<sub>Supports: expected sign and p < 0.05; *direction only*: expected sign in the descriptive six-station comparison.</sub>
 
 ## Repository structure
 ```
-Rajshahi-Heat-Risk/
+Heat-Risk-Assessment-Rajshahi-Bangladesh/
 ├── README.md, LICENSE, CITATION.cff, environment.yml
 ├── Data/
 │   ├── GIS/            Natural Earth basemap; boundaries/ and Layers/ are made by the scripts (GADM, not shared)
@@ -212,9 +216,20 @@ Each folder in `Data/` has its own README.
 | Supplementary Data 1 | `Data/Excel_Sheets/Unit_Results_654_Units.xlsx` |
 
 ## Licence
-Code: MIT. Data and results: CC BY 4.0, except where a source licence applies — the Relative Wealth Index column is
+Code: MIT. Data and results: CC BY 4.0, except where a source licence applies: the Relative Wealth Index column is
 CC BY-NC 4.0 and OpenStreetMap-derived values are ODbL (see `LICENSE` and `docs/data_sources.md`). GADM boundaries are
 not redistributed.
 
 ## Citation
-Please cite the article and the Zenodo archive (see `CITATION.cff`).
+If you use this code or data, please cite the article and the archived repository:
+
+**Article** (under review):
+Prottay AK, Paul V, Chamok SH. Heat risk assessment at union level using a multiplicative hazard–exposure–vulnerability
+framework integrating remote sensing and socio-economic data. Discover Hazards (under review).
+
+**Data and code:**
+Prottay AK, Paul V, Chamok SH. Heat-Risk-Assessment-Rajshahi-Bangladesh: data and code for a union-level heat-risk
+assessment of Rajshahi Division, Bangladesh (version 1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25019829
+
+GitHub: https://github.com/akprottay/Heat-Risk-Assessment-Rajshahi-Bangladesh. Machine-readable citation metadata are in
+`CITATION.cff` (GitHub shows them under "Cite this repository").

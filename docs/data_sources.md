@@ -13,7 +13,7 @@
 | OpenStreetMap health facilities (HOT export) + WorldPop 2020 | distance to health facilities (adaptive capacity) | OSM snapshot 1 Dec 2026 | `Data/Excel_Sheets/Inputs/Earth_Engine/GEE_DistToHF.csv` | © OpenStreetMap contributors, ODbL; WorldPop CC BY 4.0 |
 | ERA5-Land daily maximum temperature (Open-Meteo archive) | validation | Mar–May 2026 | `Data/Excel_Sheets/Inputs/Validation/ERA5Land_OpenMeteo_Union_2026.csv` | Copernicus/ECMWF; Open-Meteo, CC BY 4.0 |
 | BMD station maximum temperature (6 stations) | validation | Mar–May 2026 | `Data/Excel_Sheets/Inputs/Validation/BMD_Station_Summary_MAM2026.csv` (seasonal summary only) | Bangladesh Meteorological Department daily bulletins, https://www.bamis.gov.bd |
-| Meta Relative Wealth Index | validation | — | `Data/Excel_Sheets/Inputs/Validation/RWI_Meta_Union.csv` (unit means) | Chi et al. (2022) PNAS; HDX, CC BY-NC 4.0 |
+| Meta Relative Wealth Index | validation | – | `Data/Excel_Sheets/Inputs/Validation/RWI_Meta_Union.csv` (unit means) | Chi et al. (2022) PNAS; HDX, CC BY-NC 4.0 |
 | Poverty Map of Bangladesh 2022 (upazila headcount rates) | validation | 2022 | `Data/Excel_Sheets/Inputs/Validation/PovertyMap2022_RajshahiDivision_Upazila.csv` | BBS, World Bank, WFP (2024), public report |
-| RCCC (2022) Rajshahi ward lists | validation | 2010–2020 | `Data/Excel_Sheets/Inputs/Validation/RCCC2022_Rajshahi_Ward_Hotspots.csv` | Subedi et al. (2022), Red Cross Red Crescent Climate Centre, public report |
-| Natural Earth 1:50m countries | inset map | — | `Data/GIS/NaturalEarth/` | public domain |
+| Red Cross Climate Centre (2022) RCC ward lists | validation | 2010–2020 | `Data/Excel_Sheets/Inputs/Validation/RCCC2022_Rajshahi_Ward_Hotspots.csv` | Subedi et al. (2022), Red Cross Red Crescent Climate Centre, public report |
+| Natural Earth 1:50m countries | inset map | – | `Data/GIS/NaturalEarth/` | public domain |

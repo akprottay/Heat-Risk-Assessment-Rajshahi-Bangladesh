@@ -105,6 +105,7 @@ def main(fc, runs, seed):
     # ---- 4. component importance (baseline and the original indicator set) ----
     IND_NDBI = dict(IND); IND_NDBI['NDBI'] = ('E', +1)
     IND_NONDVI = {k: v for k, v in IND.items() if k != 'NDVI'}
+    IND_NOENV = {k: v for k, v in IND.items() if k not in ('NDVI', 'MNDWI')}   # AC without environmental cooling indicators
     imps = []
     for label, ind in [('baseline (E = PD, BD)', IND), ('original set (E = PD, BD, NDBI)', IND_NDBI)]:
         n_ = ri.normalise(d, ind)[0]; c_ = ri.components(n_, ind=ind); hr_ = ri.risk(c_)
@@ -126,7 +127,8 @@ def main(fc, runs, seed):
         d2 = d.copy(); d2['UTFVI'] = d2[col]                 # min-max(UTFVI) == min-max(LST)
         n2, _ = ri.normalise(d2); hr = ri.risk(ri.components(n2)); cls = classify(hr.values)
         rob.append(dict(test=label, n_units=len(d), **compare(base, hr, base_cls, cls)))
-    for label, ind in [('E with NDBI (original indicator set)', IND_NDBI), ('AC without NDVI', IND_NONDVI)]:
+    for label, ind in [('E with NDBI (original indicator set)', IND_NDBI), ('AC without NDVI', IND_NONDVI),
+                       ('AC without NDVI and MNDWI', IND_NOENV)]:
         n2, _ = ri.normalise(d, ind); hr = ri.risk(ri.components(n2, ind=ind)); cls = classify(hr.values)
         rob.append(dict(test=label, n_units=len(d), **compare(base, hr, base_cls, cls)))
     for label, mask in [('exclude low-observation units', d.flag_lowobs_VIIRS == 0),

@@ -44,7 +44,7 @@ TABLES = [
     ('Tables/Hazard_Stability_Union_Frequency.csv', 'Hazard_Hot_Years_Units', 'Hazard stability by unit'),
     ('Tables/Validation_Summary.csv', 'S17_Validation', 'Table S17; Fig. 8'),
     ('Tables/Validation_D_BMD_Stations.csv', 'S18_BMD_Stations', 'Table S18'),
-    ('Tables/Validation_E_RCCC_Wards.csv', 'S19_RCCC_Wards', 'Table S19'),
+    ('Tables/Validation_E_RCCC_Wards.csv', 'S19_RCC_Wards', 'Table S19'),
     ('Tables/Validation_A_Poverty_Upazila.csv', 'Valid_Poverty_Upazila', 'Fig. 8a'),
     ('Tables/Validation_C_ERA5_cells.csv', 'Valid_ERA5_Cells', 'Fig. 8'),
     ('Spatial/Global_Morans_I.csv', 'S20_Global_Moran', 'Table S20'),

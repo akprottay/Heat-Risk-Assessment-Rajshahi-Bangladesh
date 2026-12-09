@@ -1,11 +1,12 @@
-rule,allocations,gis_units,population
-exact normalised name,539,539,16772118
-manual name/parent crosswalk,77,77,2704705
-ward number,24,24,438410
-parent polygon absorbs new BBS unit,12,6,259958
-ward 18 total split by area of the two GIS parts,6,2,18180
-ward (parts summed),4,2,48270
-area-share split of Bogura Paurashava (Shajahanpur part),2,2,63047
-ward 10 total split by area of the two GIS parts,2,2,11379
-ward 4 has no GIS polygon; split by area between adjoining GIS wards 03 and 05,2,2,12539
-ward 2 has no GIS polygon; absorbed by GIS ward 01 (both Kashiadanga Thana),1,1,24510
+rule,allocations,census_units,gis_units,population
+exact normalised name,539,539,539,16772118
+manual name/parent crosswalk,77,77,77,2704705
+ward number,24,24,24,438410
+parent polygon absorbs new BBS unit,12,12,6,259958
+ward 18 total split by area of the two GIS parts,6,3,2,18180
+ward (parts summed),4,4,2,48270
+area-share split of Bogura Paurashava (Shajahanpur part),2,1,2,63047
+ward 10 total split by area of the two GIS parts,2,1,2,11379
+ward 4 has no GIS polygon; split by area between adjoining GIS wards 03 and 05,2,1,2,12539
+ward 2 has no GIS polygon; absorbed by GIS ward 01 (both Kashiadanga Thana),1,1,1,24510
+Total (unique),669,663,654,20353116

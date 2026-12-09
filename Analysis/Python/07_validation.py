@@ -1,7 +1,7 @@
 """
 07_validation.py
 
-Comparison with independent data (poverty map, Relative Wealth Index, ERA5-Land, BMD stations, RCCC ward
+Comparison with independent data (poverty map, Relative Wealth Index, ERA5-Land, BMD stations, Red Cross RCC ward
 lists). None of these data are used to build the index. Writes Data/Excel_Sheets/Results/Tables/Validation_*.csv.
 
 Usage: python Analysis/Python/07_validation.py [--root <repository root>]
@@ -12,7 +12,7 @@ from scipy.stats import spearmanr, mannwhitneyu
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # repository root
 
 STATION_HOST = {   # BMD station -> (District, GADM upazila) hosting it
-    'Rajshahi': ('Rajshahi', 'Boalia'), 'Ishurdi': ('Pabna', 'Ishwardi'), 'Bogura': ('Bogura', 'Bogra Sadar'),
+    'Rajshahi': ('Rajshahi', 'Boalia'), 'Ishurdi': ('Pabna', 'Ishwardi'), 'Bogura': ('Bogura', 'Bogura Sadar'),
     'Badalgachhi': ('Naogaon', 'Badalgachhi'), 'Tarash': ('Sirajganj', 'Tarash'), 'Baghabari': ('Sirajganj', 'Shahjadpur')}
 
 def sp(x, y):
@@ -28,7 +28,7 @@ def main(fc):
 
     # A. poverty map (upazila)
     pm = pd.read_csv(os.path.join(V, 'PovertyMap2022_RajshahiDivision_Upazila.csv'))
-    pm['District'] = pm.District.replace({'Chapainawabganj': 'Nawabganj'})
+    pm['Upazila_StudyDataset'] = pm.Upazila_StudyDataset.replace({'Nawabganj Sadar': 'Chapainawabganj Sadar', 'Bogra Sadar': 'Bogura Sadar'})
     pm = pm.dropna(subset=['Upazila_StudyDataset'])
     up = u.groupby(['District', 'Upazila']).apply(lambda g: pd.Series({c: np.average(g[c], weights=g.Population) for c in ['V', 'S', 'AC', 'HR']}), include_groups=False)
     a = pm.merge(up, left_on=['District', 'Upazila_StudyDataset'], right_index=True)
@@ -64,7 +64,7 @@ def main(fc):
     st.to_csv(os.path.join(T, 'Validation_D_BMD_Stations.csv'), index=False)
     add('D BMD station Tmax MAM 2026', 'MAM_mean_tmax', 'host-upazila LST 2026', len(st), *sp(st.MAM_mean_tmax, st.LST_day_2026_C), '+', 'n = 6, descriptive only')
 
-    # E. RCCC Rajshahi city wards
+    # E. RCC Rajshahi city wards
     rc = pd.read_csv(os.path.join(V, 'RCCC2022_Rajshahi_Ward_Hotspots.csv'))
     w = u[u.Adm_Type == 'Ward'].copy(); w['wno'] = w.Union.str.extract(r'(\d+)')[0].astype(int)
     alias = {2: [1], 4: [3, 5]}   # wards without a GADM polygon -> polygons that contain them
@@ -82,7 +82,9 @@ def main(fc):
     pd.DataFrame(det).round(4).to_csv(os.path.join(T, 'Validation_E_RCCC_Wards.csv'), index=False)
 
     out = pd.DataFrame(rows)
-    out['agrees'] = np.where(np.sign(out.spearman_rho) == out.expected_sign.map({'+': 1, '-': -1}), 'yes', 'no')
+    # support: expected sign AND p < 0.05; with very few points (BMD, n = 6) a correct sign is reported as 'direction only'
+    sign_ok = np.sign(out.spearman_rho) == out.expected_sign.map({'+': 1, '-': -1})
+    out['agrees'] = np.select([sign_ok & (out.p_value < 0.05), sign_ok & (out.n < 10)], ['yes', 'direction only'], 'no')
     out.round(4).to_csv(os.path.join(T, 'Validation_Summary.csv'), index=False)
     print(out.round(3).to_string(index=False)); print(pd.DataFrame(det).round(3).to_string(index=False))
     print(st[['station', 'MAM_mean_tmax', 'LST_day_2026_C', 'LST_day_2022_26_C']].round(2).to_string(index=False))

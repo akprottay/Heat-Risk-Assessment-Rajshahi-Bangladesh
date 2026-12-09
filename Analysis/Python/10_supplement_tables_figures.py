@@ -25,18 +25,18 @@ def _mod(name, file):
 F8 = _mod('f8', '08_figures.py')      # map style and helpers (same look as Fig. 1–6)
 RI = _mod('ri', '04_risk_index.py')
 
-LABEL = {'UTFVI': 'UTFVI (H)', 'PD': 'Population density, per km² (E)', 'BD': 'Building cover, % (E)',
-         'HHS': 'Household size (S)', 'HQ': 'Non-permanent floor, % HH (S)', 'DT': 'Institutional/floating pop., % (S)',
-         'NWR': 'Not working, % aged 5+ (S)', 'WU': 'No tap/tube-well water, % HH (S)',
-         'LR': 'Literacy, % aged 15+ (AC)', 'NDVI': 'NDVI (AC)', 'MNDWI': 'MNDWI (AC)',
-         'FE': 'No financial account, % aged 15+ (AC, −)', 'EP': 'No electricity, % HH (AC, −)',
-         'DistToHF': 'Distance to health facility, km (AC, −)'}
+LABEL = {'UTFVI': 'UTFVI (H)', 'PD': 'Population density (E)', 'BD': 'Building cover, % (E)',
+         'HHS': 'Household size (S)', 'HQ': 'Non-permanent floor, % (S)', 'DT': 'Institutional/floating, % (S)',
+         'NWR': 'Not working, % (S)', 'WU': 'No tap/tube-well, % (S)',
+         'LR': 'Literacy, % (AC)', 'NDVI': 'NDVI (AC)', 'MNDWI': 'MNDWI (AC)',
+         'FE': 'Unbanked, % (AC, −)', 'EP': 'No electricity, % (AC, −)',
+         'DistToHF': 'Health access, km (AC, −)'}   # short, so that every title stays inside its map frame; units in the caption
 
 
 def tables(fc, out):
     d = pd.read_csv(os.path.join(fc, 'Data', 'Excel_Sheets', 'Inputs', 'Analysis_Dataset.csv'))
     # unit diagnostics
-    cols = {'Area_geom_km2': 'Unit area (km²)', 'n_1km_px': 'VIIRS 1-km pixels touching unit',
+    cols = {'Area_geom_km2': 'Unit area (km²)', 'n_1km_px': 'VIIRS 1-km pixel centres inside unit',
             'nobs_VIIRS_day_2022_2026': 'Clear VIIRS day observations, 2022–2026 (unit mean)',
             'nclear_S2': 'Clear Sentinel-2 observations, Mar–May 2026 (unit mean)',
             'nobs_Landsat': 'Clear Landsat observations, Mar–May 2026 (unit mean)'}
@@ -47,9 +47,15 @@ def tables(fc, out):
     pd.DataFrame(rows).round(2).to_csv(os.path.join(out, 'TabS_Unit_Diagnostics.csv'), index=False)
     # crosswalk rules
     cw = pd.read_csv(os.path.join(fc, 'Data', 'Excel_Sheets', 'Inputs', 'Census_BBS2022', 'Crosswalk_GIS_to_BBS2022.csv'))
-    cr = cw.groupby('rule').agg(allocations=('GID_4', 'size'), gis_units=('GID_4', 'nunique'),
+    cw['census_unit'] = cw.District + '|' + cw.BBS_Upazila + '|' + cw.BBS_Name
+    cr = cw.groupby('rule').agg(allocations=('GID_4', 'size'), census_units=('census_unit', 'nunique'),
+                                gis_units=('GID_4', 'nunique'),
                                 population=('Pop_allocated', 'sum')).sort_values('allocations', ascending=False)
+    # total row with UNIQUE counts: 669 allocation rows = 663 census units (6 are split between polygons) falling in
+    # 654 polygons (some polygons receive rows from more than one census unit or rule)
+    cr.loc['Total (unique)'] = [len(cw), cw.census_unit.nunique(), cw.GID_4.nunique(), cw.Pop_allocated.sum()]
     cr.population = cr.population.round(0).astype(int)
+    cr[['allocations', 'census_units', 'gis_units']] = cr[['allocations', 'census_units', 'gis_units']].astype(int)
     cr.to_csv(os.path.join(out, 'TabS_Crosswalk_Rules.csv'))
     # PCA eigen summary
     norm, _ = RI.normalise(d)
@@ -137,7 +143,7 @@ def fig_corr(fc, out):
     k = order.index('NDBI')
     for s in (k - 0.5, k + 0.5):
         ax.axhline(s, color='black', lw=0.8); ax.axvline(s, color='black', lw=0.8)
-    for s in ['top', 'right']: ax.spines[s].set_visible(True)
+    for s in ax.spines.values(): s.set_visible(False)
     cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02); cb.set_label('Spearman ρ (n = 654)', fontsize=7)
     cb.ax.tick_params(labelsize=7)
     ax.set_title('NDBI (outlined) is shown for reference; it is not in the baseline index', fontsize=7, loc='left')
