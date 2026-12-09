@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Rajshahi-Heat-Risk: data and code for a union-level heat-risk assessment of Rajshahi Division, Bangladesh"
+authors:
+  - family-names: Prottay
+    given-names: Ahad Kanak
+    orcid: "https://orcid.org/0009-0000-6265-5190"
+    affiliation: "Urban & Rural Planning Discipline, Khulna University"
+  - family-names: Paul
+    given-names: Vargob
+    affiliation: "Urban & Rural Planning Discipline, Khulna University"
+  - family-names: Chamok
+    given-names: Shazed Hossain
+    affiliation: "Urban & Rural Planning Discipline, Khulna University"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+# After archiving: add the Zenodo DOI and the GitHub address
+# doi: "10.5281/zenodo.XXXXXXX"
+# repository-code: "https://github.com/<user>/Rajshahi-Heat-Risk"
+keywords: [heat risk, composite indicator, Bangladesh, VIIRS, sensitivity analysis]
+preferred-citation:
+  type: article
+  title: "Heat Risk Assessment at Union Level Using Multiplicative Hazard-Exposure-Vulnerability Framework Integrating Remote Sensing and Socio-Economic Data"
+  authors:
+    - family-names: Prottay
+      given-names: Ahad Kanak
+    - family-names: Paul
+      given-names: Vargob
+    - family-names: Chamok
+      given-names: Shazed Hossain
+  journal: "Discover Hazards"
+  year: 2027

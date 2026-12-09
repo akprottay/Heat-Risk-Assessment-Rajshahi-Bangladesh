@@ -1,0 +1,29 @@
+rccc_list,metric,wards_listed,polygons,median_listed,median_other,MannWhitney_U,p_one_sided
+LST heat hotspot (Landsat 2010-2020),H,6,7,0.6852,0.7389,61.0,0.8327
+LST heat hotspot (Landsat 2010-2020),E,6,7,0.8113,0.8649,68.0,0.7338
+LST heat hotspot (Landsat 2010-2020),V,6,7,0.4265,0.4167,100.0,0.1799
+LST heat hotspot (Landsat 2010-2020),HR,6,7,0.4507,0.3792,97.0,0.2207
+Highly exposed to heatwave,H,9,9,0.7202,0.7274,98.0,0.446
+Highly exposed to heatwave,E,9,9,0.8714,0.8581,117.0,0.1597
+Highly exposed to heatwave,V,9,9,0.4117,0.4174,112.0,0.2208
+Highly exposed to heatwave,HR,9,9,0.4507,0.3601,129.0,0.0619
+Highly vulnerable (composite index),H,10,10,0.637,0.7502,66.0,0.9355
+Highly vulnerable (composite index),E,10,10,0.807,0.8655,74.0,0.8782
+Highly vulnerable (composite index),V,10,10,0.4271,0.4157,114.0,0.2763
+Highly vulnerable (composite index),HR,10,10,0.3709,0.4519,79.0,0.8279
+Exposed wards ranked by vulnerability (high to low),H,9,9,0.7202,0.7274,98.0,0.446
+Exposed wards ranked by vulnerability (high to low),E,9,9,0.8714,0.8581,117.0,0.1597
+Exposed wards ranked by vulnerability (high to low),V,9,9,0.4117,0.4174,112.0,0.2208
+Exposed wards ranked by vulnerability (high to low),HR,9,9,0.4507,0.3601,129.0,0.0619
+High socio-economic vulnerability,H,7,7,0.6591,0.7274,68.0,0.7338
+High socio-economic vulnerability,E,7,7,0.8222,0.8649,86.0,0.4053
+High socio-economic vulnerability,V,7,7,0.4081,0.4174,74.0,0.6314
+High socio-economic vulnerability,HR,7,7,0.3792,0.4507,62.0,0.8201
+High physical vulnerability,H,8,10,0.6897,0.7502,78.0,0.8389
+High physical vulnerability,E,8,10,0.7962,0.8686,52.0,0.9836
+High physical vulnerability,V,8,10,0.428,0.4094,137.0,0.0542
+High physical vulnerability,HR,8,10,0.4375,0.3833,105.0,0.4215
+Priority wards for long-term intervention,H,4,5,0.7202,0.7274,62.0,0.5215
+Priority wards for long-term intervention,E,4,5,0.8971,0.8581,84.0,0.1256
+Priority wards for long-term intervention,V,4,5,0.4081,0.4174,61.0,0.5429
+Priority wards for long-term intervention,HR,4,5,0.4396,0.3875,75.0,0.258

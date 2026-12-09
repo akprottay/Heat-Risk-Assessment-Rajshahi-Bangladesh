@@ -1,0 +1,14 @@
+# GADM boundaries and the layers built on them: the GADM licence does not allow redistribution.
+# Make them with Analysis/Python/00a_get_boundaries.py and 15_gis_layers.py.
+Data/GIS/boundaries/
+Data/GIS/Layers/
+
+# Rasters are larger than GitHub's 100 MB file limit; they are in the Zenodo archive.
+Data/Raster/*.tif
+
+# Census PDFs (public, not redistributed) and caches
+Data/BBS_2022_District_Report/
+Data/Excel_Sheets/Inputs/Census_BBS2022/_text_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

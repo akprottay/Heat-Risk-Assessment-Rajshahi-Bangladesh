@@ -1,0 +1,108 @@
+District,Upazila,Union,Adm_Type,Population,HR,HR_rank,HR_class,LISA_p,LISA_cluster_FDR,certainty
+Rajshahi,Boalia,Ward No-11,Ward,13739,1.0,1,Very high,0.001,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-13,Ward,10188,0.6835,2,Very high,0.001,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-12,Ward,13651,0.6774,3,Very high,0.001,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-09,Ward,14541,0.65,4,Very high,0.001,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-19,Ward,28881,0.6194,5,Very high,0.001,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-18 (part),Ward,1520,0.6146,6,Very high,0.001,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-06,Ward,17114,0.5858,7,Very high,0.001,High-High,robust hot spot
+Rajshahi,Matihar,Ward No-30,Ward,32031,0.5799,8,Very high,0.005,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-10 (part),Ward,3517,0.5679,9,Very high,0.001,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-03,Ward,33552,0.526,10,Very high,0.001,High-High,robust hot spot
+Sirajganj,Chauhali,Omarpur,Union,29141,0.4947,11,High,0.009,High-High,robust hot spot
+Rajshahi,Shah Makhdum,Ward No-18 (part),Ward,16660,0.4855,13,High,0.001,High-High,robust hot spot
+Pabna,Pabna Sadar,Ataikola,Union,49925,0.4797,14,High,0.001,High-High,robust hot spot
+Pabna,Pabna Sadar,Sadullahpur,Union,36429,0.4531,16,High,0.011,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-10 (part),Ward,7862,0.4531,17,High,0.001,High-High,probable hot spot
+Pabna,Pabna Sadar,Hemayetpur,Union,69456,0.452,18,High,0.037,Not significant,robust hot spot
+Rajshahi,Boalia,Ward No-25,Ward,14125,0.4507,19,High,0.003,High-High,probable hot spot
+Nawabganj,Nawabganj Sadar,Narayanpur,Union,15413,0.4404,20,High,0.013,High-High,robust hot spot
+Rajshahi,Matihar,Ward No-28,Ward,28360,0.4396,21,High,0.001,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-01,Ward,43838,0.4353,22,High,0.001,High-High,robust hot spot
+Rajshahi,Paba,Haripur,Union,32132,0.4326,23,High,0.018,Not significant,robust hot spot
+Nawabganj,Nawabganj Sadar,Ranihati,Union,33596,0.431,24,High,0.003,High-High,robust hot spot
+Pabna,Santhia,Bhulbaria,Union,32393,0.4281,25,High,0.002,High-High,robust hot spot
+Pabna,Bera,Nutan Bharenga,Union,23321,0.4266,26,High,0.017,High-High,robust hot spot
+Pabna,Bera,Jatsakhni,Union,60315,0.4121,28,High,0.013,High-High,robust hot spot
+Nawabganj,Nawabganj Sadar,Maharajpur,Union,29654,0.3962,32,High,0.036,Not significant,robust hot spot
+Rajshahi,Godagari,Pakri,Union,29955,0.3916,35,High,0.019,Not significant,robust hot spot
+Rajshahi,Boalia,Ward No-27,Ward,23495,0.3875,37,High,0.001,High-High,probable hot spot
+Sirajganj,Shahjadpur,Sonatani,Union,21265,0.382,39,High,0.002,High-High,probable hot spot
+Rajshahi,Boalia,Ward No-24,Ward,16359,0.3792,40,High,0.015,High-High,robust hot spot
+Pabna,Pabna Sadar,Pabna Paurashava,Paurashava,176005,0.3753,41,High,0.017,High-High,robust hot spot
+Sirajganj,Chauhali,Bagutia,Union,18753,0.3739,42,High,0.017,High-High,probable hot spot
+Nawabganj,Shibganj,Satrujitpur,Union,24568,0.3722,44,High,0.008,High-High,robust hot spot
+Nawabganj,Shibganj,Panka,Union,24762,0.3717,45,High,0.025,Not significant,probable hot spot
+Rajshahi,Boalia,Ward No-14,Ward,31945,0.3715,46,High,0.005,High-High,probable hot spot
+Nawabganj,Nawabganj Sadar,Baragharia,Union,27661,0.3628,48,High,0.013,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-05,Ward,22722,0.3627,49,High,0.001,High-High,probable hot spot
+Pabna,Atgharia,Ekdanta,Union,41381,0.3625,50,High,0.013,High-High,robust hot spot
+Rajshahi,Boalia,Ward No-20,Ward,9099,0.3601,52,High,0.001,High-High,probable hot spot
+Pabna,Santhia,Dhulauri,Union,34878,0.3593,53,High,0.032,Not significant,robust hot spot
+Nawabganj,Shibganj,Shibganj Paurashava,Paurashava,52006,0.3584,54,High,0.03,Not significant,robust hot spot
+Pabna,Santhia,Santhia Paurashava,Paurashava,41249,0.3581,55,High,0.01,High-High,robust hot spot
+Pabna,Bera,Haturia Nakalia,Union,37443,0.3567,56,High,0.003,High-High,robust hot spot
+Rajshahi,Shah Makhdum,Ward No-17,Ward,31445,0.3553,57,High,0.002,High-High,probable hot spot
+Pabna,Bera,Puran Bharenga,Union,14949,0.3528,58,High,0.012,High-High,probable hot spot
+Pabna,Santhia,Kashinathpur,Union,54464,0.345,60,High,0.001,High-High,robust hot spot
+Pabna,Sujanagar,Ahammedpur,Union,40428,0.3443,61,High,0.01,High-High,robust hot spot
+Sirajganj,Chauhali,Gharjan,Union,15358,0.344,62,High,0.007,High-High,probable hot spot
+Rajshahi,Godagari,Matikata,Union,50284,0.3362,63,High,0.029,Not significant,robust hot spot
+Rajshahi,Boalia,Ward No-15,Ward,16325,0.3319,64,High,0.001,High-High,probable hot spot
+Nawabganj,Nawabganj Sadar,Char Bagdanga,Union,25428,0.331,67,High,0.005,High-High,probable hot spot
+Rajshahi,Godagari,Godagari,Union,29114,0.3281,69,High,0.018,Not significant,robust hot spot
+Nawabganj,Nawabganj Sadar,Islampur,Union,29901,0.3229,70,Moderate,0.021,Not significant,robust hot spot
+Nawabganj,Nawabganj Sadar,Chapai Nababganj Paurashava,Paurashava,201005,0.3226,71,Moderate,0.004,High-High,probable hot spot
+Pabna,Pabna Sadar,Gayeshpur,Union,49399,0.3212,72,Moderate,0.007,High-High,robust hot spot
+Rajshahi,Rajpara,Ward No-07,Ward,15247,0.3164,73,Moderate,0.001,High-High,probable hot spot
+Rajshahi,Tanore,Mundumala Paurashava,Paurashava,25863,0.3125,76,Moderate,0.022,Not significant,probable hot spot
+Pabna,Bera,Kytola,Union,15599,0.3103,78,Moderate,0.02,Not significant,probable hot spot
+Rajshahi,Boalia,Ward No-26,Ward,26501,0.3097,79,Moderate,0.001,High-High,probable hot spot
+Rajshahi,Paba,Katakhali Paurashava,Paurashava,35018,0.3065,81,Moderate,0.021,Not significant,robust hot spot
+Pabna,Santhia,Gaurigram,Union,24724,0.3036,82,Moderate,0.016,High-High,probable hot spot
+Sirajganj,Chauhali,Khas Kaulia,Union,18937,0.302,83,Moderate,0.014,High-High,probable hot spot
+Pabna,Sujanagar,Dulai,Union,27594,0.301,84,Moderate,0.023,Not significant,robust hot spot
+Sirajganj,Chauhali,Khas Pukuria,Union,12877,0.3003,85,Moderate,0.004,High-High,probable hot spot
+Pabna,Pabna Sadar,Dogachhi,Union,102582,0.2978,86,Moderate,0.006,High-High,robust hot spot
+Nawabganj,Nawabganj Sadar,Sundarpur,Union,35991,0.2919,89,Moderate,0.003,High-High,probable hot spot
+Pabna,Santhia,Karanja,Union,41129,0.2916,90,Moderate,0.023,Not significant,robust hot spot
+Pabna,Santhia,Dhopadaha,Union,29751,0.2914,91,Moderate,0.005,High-High,robust hot spot
+Rajshahi,Godagari,Mohanpur,Union,44339,0.2906,92,Moderate,0.008,High-High,probable hot spot
+Pabna,Santhia,Ataikola,Union,41062,0.2904,93,Moderate,0.001,High-High,robust hot spot
+Nawabganj,Nawabganj Sadar,Char Anupnagar,Union,15060,0.2895,94,Moderate,0.046,Not significant,probable hot spot
+Rajshahi,Paba,Haragram,Union,48930,0.2843,98,Moderate,0.001,High-High,probable hot spot
+Pabna,Sujanagar,Sujanagar,Union,22003,0.283,100,Moderate,0.011,High-High,robust hot spot
+Pabna,Chatmohar,Failjana,Union,35472,0.2718,106,Moderate,0.043,Not significant,probable hot spot
+Nawabganj,Shibganj,Ghorapakhia,Union,20239,0.2693,107,Moderate,0.003,High-High,probable hot spot
+Pabna,Santhia,Khatu Para,Union,39799,0.2646,112,Moderate,0.003,High-High,probable hot spot
+Nawabganj,Shibganj,Uzirpur,Union,8937,0.258,116,Moderate,0.001,High-High,probable hot spot
+Rajshahi,Matihar,Ward No-29,Ward,17182,0.2549,120,Moderate,0.002,High-High,probable hot spot
+Pabna,Pabna Sadar,Bharara,Union,62872,0.254,121,Moderate,0.001,High-High,probable hot spot
+Pabna,Sujanagar,Tantibanda,Union,22743,0.2422,129,Moderate,0.001,High-High,probable hot spot
+Rajshahi,Godagari,Godagari Paurashava,Paurashava,48629,0.2387,130,Moderate,0.04,Not significant,probable hot spot
+Pabna,Bera,Ruppur,Union,22244,0.2384,131,Moderate,0.004,High-High,probable hot spot
+Pabna,Pabna Sadar,Char Tarapur,Union,34130,0.2377,133,Moderate,0.005,High-High,probable hot spot
+Pabna,Pabna Sadar,Maligachha,Union,52669,0.2331,136,Moderate,0.034,Not significant,not a hot spot
+Rajshahi,Paba,Harian,Union,24470,0.2264,137,Moderate,0.001,High-High,not a hot spot
+Pabna,Ishwardi,Lakshmikundi,Union,27786,0.2254,138,Moderate,0.016,High-High,not a hot spot
+Pabna,Faridpur,Hadal,Union,21472,0.2209,140,Moderate,0.027,Not significant,not a hot spot
+Pabna,Santhia,Nandanpur,Union,32591,0.219,143,Moderate,0.004,High-High,not a hot spot
+Nawabganj,Shibganj,Durlabhpur,Union,59023,0.2171,146,Moderate,0.025,Not significant,not a hot spot
+Pabna,Atgharia,Lakshmipur,Union,27062,0.2146,148,Moderate,0.001,High-High,not a hot spot
+Nawabganj,Shibganj,Naya Naobhanga,Union,46956,0.2099,151,Moderate,0.003,High-High,not a hot spot
+Rajshahi,Boalia,Ward No-08,Ward,10453,0.2082,153,Moderate,0.001,High-High,probable hot spot
+Pabna,Pabna Sadar,Malanchi,Union,38107,0.2033,158,Moderate,0.005,High-High,not a hot spot
+Pabna,Ishwardi,Pakshi,Union,51193,0.2002,159,Low,0.036,Not significant,probable hot spot
+Pabna,Sujanagar,Hatkhali,Union,19873,0.1963,165,Low,0.03,Not significant,not a hot spot
+Pabna,Sujanagar,Nazirganj,Union,25094,0.196,166,Low,0.036,Not significant,not a hot spot
+Rajshahi,Godagari,Gogram,Union,33967,0.1932,169,Low,0.006,High-High,not a hot spot
+Rajshahi,Godagari,Basudebpur,Union,26710,0.1893,171,Low,0.009,High-High,not a hot spot
+Nawabganj,Nawabganj Sadar,Debinagar,Union,31118,0.1863,175,Low,0.019,Not significant,not a hot spot
+Rajshahi,Boalia,Ward No-16,Ward,22983,0.1859,176,Low,0.003,High-High,probable hot spot
+Rajshahi,Boalia,Ward No-21,Ward,10357,0.1848,179,Low,0.003,High-High,probable hot spot
+Nawabganj,Shibganj,Shyampur,Union,45914,0.1795,184,Low,0.033,Not significant,not a hot spot
+Pabna,Bera,Chakla,Union,17166,0.1735,195,Low,0.001,High-High,not a hot spot
+Pabna,Atgharia,Debottar,Union,25135,0.1709,197,Low,0.048,Not significant,not a hot spot
+Pabna,Pabna Sadar,Dapunia,Union,40014,0.1612,207,Low,0.049,Not significant,not a hot spot
+Rajshahi,Boalia,Ward No-23,Ward,9963,0.1552,216,Low,0.03,Not significant,probable hot spot
+Pabna,Sujanagar,Raninagar,Union,19778,0.1467,235,Low,0.011,High-High,not a hot spot

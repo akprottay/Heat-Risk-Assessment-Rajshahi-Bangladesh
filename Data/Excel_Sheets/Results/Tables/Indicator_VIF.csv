@@ -1,0 +1,14 @@
+indicator,VIF_all_indicators,VIF_within_component
+PD,6.56,3.22
+BD,5.65,3.22
+HHS,1.76,1.35
+HQ,4.88,1.93
+DT,1.61,1.37
+NWR,3.25,2.13
+WU,1.18,1.08
+LR,3.45,2.16
+NDVI,2.93,2.01
+MNDWI,2.6,2.03
+FE,2.22,1.83
+EP,1.33,1.15
+DistToHF,1.54,1.26

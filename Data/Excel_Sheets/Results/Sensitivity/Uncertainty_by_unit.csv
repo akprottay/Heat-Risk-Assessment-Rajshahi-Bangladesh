@@ -1,0 +1,655 @@
+GID_4,District,Upazila,Union,Adm_Type,rank_baseline,rank_MC_p05,rank_MC_median,rank_MC_p95,rank_MC_width90,share_runs_top20pct,models_top20_of9,HR_baseline,class_baseline_jenks,certainty
+BGD.5.1.1.1_1,Bogura,Adamdighi,Adam Dighi,Union,534.0,475.0,535.0,578.0,103.0,0.0,0,0.038,Very low,not a hot spot
+BGD.5.1.1.2_1,Bogura,Adamdighi,Champapur,Union,594.0,574.0,603.0,619.0,45.0,0.0,0,0.021,Very low,not a hot spot
+BGD.5.1.1.3_1,Bogura,Adamdighi,Chhatiangram,Union,510.0,411.0,480.0,551.05,140.05,0.0,0,0.045,Very low,not a hot spot
+BGD.5.1.1.4_1,Bogura,Adamdighi,Kundagram,Union,569.0,546.0,580.0,600.0,54.0,0.0,0,0.029,Very low,not a hot spot
+BGD.5.1.1.5_1,Bogura,Adamdighi,Nasratpur,Union,513.0,470.0,507.5,536.0,66.0,0.0,0,0.045,Very low,not a hot spot
+BGD.5.1.1.6_1,Bogura,Adamdighi,Santahar Paurashava,Paurashava,259.0,158.95,234.0,328.0,169.05,0.0,0,0.129,Low,not a hot spot
+BGD.5.1.1.7_1,Bogura,Adamdighi,Shantahar,Union,591.0,543.0,583.0,610.0,67.0,0.0,0,0.022,Very low,not a hot spot
+BGD.5.1.2.1_1,Bogura,Bogra Sadar,Bogra Paurashava,Paurashava,29.0,7.0,18.0,116.25,109.25,0.959,9,0.406,High,robust hot spot
+BGD.5.1.2.2_1,Bogura,Bogra Sadar,Erulia,Union,386.0,271.0,338.0,438.05,167.05,0.0,0,0.081,Very low,not a hot spot
+BGD.5.1.2.3_1,Bogura,Bogra Sadar,Fapore,Union,442.0,235.95,367.0,516.05,280.1,0.0,0,0.063,Very low,not a hot spot
+BGD.5.1.2.4_1,Bogura,Bogra Sadar,Gokul,Union,465.0,293.0,381.0,512.05,219.05,0.0,0,0.058,Very low,not a hot spot
+BGD.5.1.2.5_1,Bogura,Bogra Sadar,Lahiri Para,Union,455.0,375.95,419.0,470.05,94.1,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.2.6_1,Bogura,Bogra Sadar,Namuja,Union,370.0,341.0,391.0,435.0,94.0,0.0,0,0.086,Very low,not a hot spot
+BGD.5.1.2.7_1,Bogura,Bogra Sadar,Nishindara,Union,156.0,34.0,127.0,306.0,272.0,0.513,3,0.205,Moderate,probable hot spot
+BGD.5.1.2.8_1,Bogura,Bogra Sadar,Noongola,Union,487.0,388.0,445.0,510.05,122.05,0.0,0,0.052,Very low,not a hot spot
+BGD.5.1.2.9_1,Bogura,Bogra Sadar,Rajapur,Union,351.0,256.0,341.0,447.05,191.05,0.0,0,0.091,Very low,not a hot spot
+BGD.5.1.2.10_1,Bogura,Bogra Sadar,Sekherkola,Union,488.0,358.0,446.0,541.0,183.0,0.0,0,0.052,Very low,not a hot spot
+BGD.5.1.2.11_1,Bogura,Bogra Sadar,Shabgram,Union,382.0,227.95,320.0,445.1,217.15,0.0,0,0.082,Very low,not a hot spot
+BGD.5.1.2.12_1,Bogura,Bogra Sadar,Shakharia,Union,375.0,276.0,335.0,425.05,149.05,0.0,0,0.083,Very low,not a hot spot
+BGD.5.1.3.1_1,Bogura,Dhunat,Bhandarbari,Union,424.0,286.9,434.0,633.05,346.15,0.0,0,0.07,Very low,not a hot spot
+BGD.5.1.3.2_1,Bogura,Dhunat,Chaukibari,Union,574.0,551.95,576.0,602.0,50.05,0.0,0,0.028,Very low,not a hot spot
+BGD.5.1.3.3_1,Bogura,Dhunat,Chikashi,Union,471.0,452.0,492.0,523.0,71.0,0.0,0,0.057,Very low,not a hot spot
+BGD.5.1.3.4_1,Bogura,Dhunat,Dhunat,Union,463.0,419.0,469.0,525.05,106.05,0.0,0,0.059,Very low,not a hot spot
+BGD.5.1.3.5_1,Bogura,Dhunat,Dhunat Paurashava,Paurashava,502.0,361.0,465.5,557.05,196.05,0.0,0,0.047,Very low,not a hot spot
+BGD.5.1.3.6_1,Bogura,Dhunat,Elangi,Union,531.0,514.0,540.0,570.0,56.0,0.0,0,0.039,Very low,not a hot spot
+BGD.5.1.3.7_1,Bogura,Dhunat,Gopalnagar,Union,433.0,409.0,457.0,502.05,93.05,0.0,0,0.066,Very low,not a hot spot
+BGD.5.1.3.8_1,Bogura,Dhunat,Gosainbari,Union,334.0,301.0,358.0,442.0,141.0,0.0,0,0.099,Low,not a hot spot
+BGD.5.1.3.9_1,Bogura,Dhunat,Kaler Para,Union,451.0,438.0,478.0,514.0,76.0,0.0,0,0.061,Very low,not a hot spot
+BGD.5.1.3.10_1,Bogura,Dhunat,Mathurapur,Union,478.0,461.95,496.0,526.0,64.05,0.0,0,0.055,Very low,not a hot spot
+BGD.5.1.3.11_1,Bogura,Dhunat,Nimgachhi,Union,396.0,362.0,407.0,462.05,100.05,0.0,0,0.079,Very low,not a hot spot
+BGD.5.1.4.1_1,Bogura,Dhupchanchia,Chamrul,Union,537.0,500.95,539.0,574.0,73.05,0.0,0,0.037,Very low,not a hot spot
+BGD.5.1.4.2_1,Bogura,Dhupchanchia,Dhupchanchia,Union,479.0,389.0,455.5,531.0,142.0,0.0,0,0.054,Very low,not a hot spot
+BGD.5.1.4.3_1,Bogura,Dhupchanchia,Dhupchanchia Paurashava,Paurashava,603.0,288.8,465.0,610.0,321.2,0.0,0,0.018,Very low,not a hot spot
+BGD.5.1.4.4_1,Bogura,Dhupchanchia,Gobindapur,Union,464.0,418.0,463.0,503.0,85.0,0.0,0,0.059,Very low,not a hot spot
+BGD.5.1.4.5_1,Bogura,Dhupchanchia,Gunahar,Union,462.0,408.95,462.0,515.05,106.1,0.0,0,0.059,Very low,not a hot spot
+BGD.5.1.4.6_1,Bogura,Dhupchanchia,Talora,Union,425.0,375.0,431.0,485.05,110.05,0.0,0,0.069,Very low,not a hot spot
+BGD.5.1.4.7_1,Bogura,Dhupchanchia,Zianagar,Union,498.0,466.0,524.5,564.0,98.0,0.0,0,0.048,Very low,not a hot spot
+BGD.5.1.5.1_1,Bogura,Gabtali,Balia Dighi,Union,420.0,398.0,449.0,478.0,80.0,0.0,0,0.07,Very low,not a hot spot
+BGD.5.1.5.2_1,Bogura,Gabtali,Dakshinpara Union,Union,570.0,543.0,571.0,594.0,51.0,0.0,0,0.029,Very low,not a hot spot
+BGD.5.1.5.3_1,Bogura,Gabtali,Durgahata,Union,514.0,488.0,524.0,555.05,67.05,0.0,0,0.044,Very low,not a hot spot
+BGD.5.1.5.4_1,Bogura,Gabtali,Gabtali,Union,493.0,427.0,484.0,534.0,107.0,0.0,0,0.051,Very low,not a hot spot
+BGD.5.1.5.5_1,Bogura,Gabtali,Gabtali Paurashava,Paurashava,540.0,383.0,480.0,571.0,188.0,0.0,0,0.037,Very low,not a hot spot
+BGD.5.1.5.6_1,Bogura,Gabtali,Kagail,Union,501.0,411.0,474.0,541.0,130.0,0.0,0,0.047,Very low,not a hot spot
+BGD.5.1.5.7_1,Bogura,Gabtali,Mahishaban,Union,486.0,455.0,489.0,523.0,68.0,0.0,0,0.053,Very low,not a hot spot
+BGD.5.1.5.8_1,Bogura,Gabtali,Naruamala,Union,552.0,490.0,532.5,579.0,89.0,0.0,0,0.033,Very low,not a hot spot
+BGD.5.1.5.9_1,Bogura,Gabtali,Nasipur,Union,460.0,447.0,481.0,513.0,66.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.5.10_1,Bogura,Gabtali,Nepaltali,Union,509.0,494.0,518.0,543.05,49.05,0.0,0,0.046,Very low,not a hot spot
+BGD.5.1.5.11_1,Bogura,Gabtali,Rameshwarpur,Union,542.0,498.95,534.0,571.0,72.05,0.0,0,0.036,Very low,not a hot spot
+BGD.5.1.5.12_1,Bogura,Gabtali,Sonarai,Union,530.0,510.0,536.0,559.0,49.0,0.0,0,0.039,Very low,not a hot spot
+BGD.5.1.6.1_1,Bogura,Kahaloo,Bir Kedar,Union,422.0,303.0,391.0,488.0,185.0,0.0,0,0.07,Very low,not a hot spot
+BGD.5.1.6.2_1,Bogura,Kahaloo,Durgapur,Union,564.0,531.95,566.0,599.0,67.05,0.0,0,0.03,Very low,not a hot spot
+BGD.5.1.6.3_1,Bogura,Kahaloo,Jamgaon,Union,584.0,550.0,585.0,616.0,66.0,0.0,0,0.025,Very low,not a hot spot
+BGD.5.1.6.4_1,Bogura,Kahaloo,Kahaloo,Union,553.0,486.0,539.0,588.05,102.05,0.0,0,0.033,Very low,not a hot spot
+BGD.5.1.6.5_1,Bogura,Kahaloo,Kahaloo Paurashava,Paurashava,416.0,296.95,383.0,478.05,181.1,0.0,0,0.072,Very low,not a hot spot
+BGD.5.1.6.6_1,Bogura,Kahaloo,Kalai Majh Para,Union,476.0,369.95,458.0,528.0,158.05,0.0,0,0.055,Very low,not a hot spot
+BGD.5.1.6.7_1,Bogura,Kahaloo,Malancha,Union,566.0,527.0,563.0,599.0,72.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.1.6.8_1,Bogura,Kahaloo,Narahatta,Union,450.0,376.0,437.0,481.0,105.0,0.0,0,0.061,Very low,not a hot spot
+BGD.5.1.6.9_1,Bogura,Kahaloo,Paikar,Union,490.0,420.95,479.0,534.0,113.05,0.0,0,0.051,Very low,not a hot spot
+BGD.5.1.6.10_1,Bogura,Kahaloo,Urail,Union,505.0,429.95,491.0,541.0,111.05,0.0,0,0.046,Very low,not a hot spot
+BGD.5.1.7.1_1,Bogura,Nandigram,Bhatgram,Union,565.0,557.0,575.0,590.0,33.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.1.7.2_1,Bogura,Nandigram,Bhatra,Union,616.0,611.0,624.0,632.0,21.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.1.7.3_1,Bogura,Nandigram,Burail,Union,535.0,506.0,547.0,582.0,76.0,0.0,0,0.038,Very low,not a hot spot
+BGD.5.1.7.4_1,Bogura,Nandigram,Nandigram,Union,602.0,595.95,610.0,622.0,26.05,0.0,0,0.018,Very low,not a hot spot
+BGD.5.1.7.5_1,Bogura,Nandigram,Nandigram Paurashava,Paurashava,571.0,512.0,559.0,604.0,92.0,0.0,0,0.028,Very low,not a hot spot
+BGD.5.1.7.6_1,Bogura,Nandigram,Thalta Majhgram,Union,544.0,524.0,569.5,600.0,76.0,0.0,0,0.035,Very low,not a hot spot
+BGD.5.1.8.1_1,Bogura,Sariakandi,Bhelabari,Union,270.0,251.95,308.0,372.0,120.05,0.0,0,0.126,Low,not a hot spot
+BGD.5.1.8.2_1,Bogura,Sariakandi,Bohail,Union,343.0,280.95,366.0,474.05,193.1,0.0,0,0.094,Very low,not a hot spot
+BGD.5.1.8.3_1,Bogura,Sariakandi,Chaluabari,Union,607.0,433.95,594.0,643.0,209.05,0.0,0,0.017,Very low,not a hot spot
+BGD.5.1.8.4_1,Bogura,Sariakandi,Chandan Baisha,Union,342.0,211.0,377.0,580.1,369.1,0.0,0,0.094,Very low,not a hot spot
+BGD.5.1.8.5_1,Bogura,Sariakandi,Fulbari,Union,410.0,359.95,420.0,475.05,115.1,0.0,0,0.074,Very low,not a hot spot
+BGD.5.1.8.6_1,Bogura,Sariakandi,Hat Sherpur,Union,243.0,178.0,268.0,398.15,220.15,0.0,0,0.14,Low,not a hot spot
+BGD.5.1.8.7_1,Bogura,Sariakandi,Kamalpur,Union,456.0,397.0,488.0,569.0,172.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.8.8_1,Bogura,Sariakandi,Karnibari,Union,368.0,264.95,376.0,532.05,267.1,0.0,0,0.087,Very low,not a hot spot
+BGD.5.1.8.9_1,Bogura,Sariakandi,Kazla,Union,274.0,188.0,305.0,486.0,298.0,0.001,0,0.125,Low,not a hot spot
+BGD.5.1.8.10_1,Bogura,Sariakandi,Kutubpur,Union,246.0,213.95,280.5,364.0,150.05,0.0,0,0.137,Low,not a hot spot
+BGD.5.1.8.11_1,Bogura,Sariakandi,Narchi,Union,458.0,381.0,471.0,546.0,165.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.8.12_1,Bogura,Sariakandi,Sariakandi,Union,186.0,115.0,191.5,340.0,225.0,0.11,0,0.179,Low,not a hot spot
+BGD.5.1.8.13_1,Bogura,Sariakandi,Sariakandi Paurashava,Paurashava,145.0,40.95,106.0,229.05,188.1,0.661,3,0.218,Moderate,probable hot spot
+BGD.5.1.9.1_1,Bogura,Shajahanpur,Amrool,Union,532.0,492.95,539.0,581.05,88.1,0.0,0,0.039,Very low,not a hot spot
+BGD.5.1.9.2_1,Bogura,Shajahanpur,Aria,Union,280.0,184.0,249.0,339.0,155.0,0.0,0,0.123,Low,not a hot spot
+BGD.5.1.9.3_1,Bogura,Shajahanpur,Asekpur,Union,480.0,362.0,443.0,513.05,151.05,0.0,0,0.054,Very low,not a hot spot
+BGD.5.1.9.4_1,Bogura,Shajahanpur,Chopinagar,Union,421.0,366.0,412.0,474.05,108.05,0.0,0,0.07,Very low,not a hot spot
+BGD.5.1.9.5_1,Bogura,Shajahanpur,Gohail,Union,538.0,493.0,536.0,587.05,94.05,0.0,0,0.037,Very low,not a hot spot
+BGD.5.1.9.6_1,Bogura,Shajahanpur,Kharna,Union,454.0,367.0,444.5,536.0,169.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.9.7_1,Bogura,Shajahanpur,Khotta Para,Union,349.0,317.0,346.0,397.0,80.0,0.0,0,0.091,Very low,not a hot spot
+BGD.5.1.9.8_1,Bogura,Shajahanpur,Madla,Union,358.0,306.0,352.0,412.0,106.0,0.0,0,0.089,Very low,not a hot spot
+BGD.5.1.9.9_1,Bogura,Shajahanpur,Majhira,Union,581.0,167.95,398.5,641.05,473.1,0.014,0,0.026,Very low,not a hot spot
+BGD.5.1.9.10_1,Bogura,Shajahanpur,Paurashava,Union,206.0,56.0,139.0,310.0,254.0,0.453,3,0.161,Low,not a hot spot
+BGD.5.1.9.11_1,Bogura,Shajahanpur,Sultanganj (Part),Union,293.0,104.0,205.0,401.1,297.1,0.145,0,0.117,Low,not a hot spot
+BGD.5.1.10.1_1,Bogura,Sherpur,Bhabanipur,Union,536.0,521.0,553.0,583.0,62.0,0.0,0,0.038,Very low,not a hot spot
+BGD.5.1.10.2_1,Bogura,Sherpur,Bishalpur,Union,601.0,598.0,612.0,621.0,23.0,0.0,0,0.02,Very low,not a hot spot
+BGD.5.1.10.3_1,Bogura,Sherpur,Garidaha,Union,328.0,257.0,301.0,389.05,132.05,0.0,0,0.101,Low,not a hot spot
+BGD.5.1.10.4_1,Bogura,Sherpur,Khamarkandi,Union,555.0,525.95,559.0,599.05,73.1,0.0,0,0.033,Very low,not a hot spot
+BGD.5.1.10.5_1,Bogura,Sherpur,Khanpur,Union,437.0,397.0,441.0,507.0,110.0,0.0,0,0.066,Very low,not a hot spot
+BGD.5.1.10.6_1,Bogura,Sherpur,Kusumbi,Union,366.0,318.0,365.0,439.0,121.0,0.0,0,0.088,Very low,not a hot spot
+BGD.5.1.10.7_1,Bogura,Sherpur,Mirzapur,Union,423.0,388.0,443.0,496.0,108.0,0.0,0,0.07,Very low,not a hot spot
+BGD.5.1.10.8_1,Bogura,Sherpur,Shah- Bandegi,Union,311.0,199.95,263.0,346.0,146.05,0.0,0,0.109,Low,not a hot spot
+BGD.5.1.10.9_1,Bogura,Sherpur,Sherpur Paurashava,Paurashava,634.0,46.0,240.0,642.0,596.0,0.258,0,0.01,Very low,not a hot spot
+BGD.5.1.10.10_1,Bogura,Sherpur,Shimabari,Union,446.0,406.0,444.0,495.0,89.0,0.0,0,0.063,Very low,not a hot spot
+BGD.5.1.10.11_1,Bogura,Sherpur,Sughat,Union,448.0,437.0,475.0,510.0,73.0,0.0,0,0.062,Very low,not a hot spot
+BGD.5.1.11.1_1,Bogura,Shibganj,Atmul,Union,469.0,418.0,473.0,539.0,121.0,0.0,0,0.057,Very low,not a hot spot
+BGD.5.1.11.2_1,Bogura,Shibganj,Bihar,Union,372.0,331.95,398.0,463.0,131.05,0.0,0,0.084,Very low,not a hot spot
+BGD.5.1.11.3_1,Bogura,Shibganj,Buriganj,Union,429.0,404.0,452.0,513.0,109.0,0.0,0,0.067,Very low,not a hot spot
+BGD.5.1.11.4_1,Bogura,Shibganj,Deuli,Union,516.0,416.0,484.0,548.0,132.0,0.0,0,0.043,Very low,not a hot spot
+BGD.5.1.11.5_1,Bogura,Shibganj,Kichak,Union,457.0,403.0,450.0,500.0,97.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.1.11.6_1,Bogura,Shibganj,Maidanhata,Union,438.0,382.95,425.0,467.05,84.1,0.0,0,0.066,Very low,not a hot spot
+BGD.5.1.11.7_1,Bogura,Shibganj,Majhihatta,Union,518.0,464.0,520.0,569.05,105.05,0.0,0,0.043,Very low,not a hot spot
+BGD.5.1.11.8_1,Bogura,Shibganj,Mokamtala,Union,262.0,206.0,254.0,334.0,128.0,0.0,0,0.128,Low,not a hot spot
+BGD.5.1.11.9_1,Bogura,Shibganj,Pirab,Union,612.0,534.0,601.0,650.0,116.0,0.0,0,0.015,Very low,not a hot spot
+BGD.5.1.11.10_1,Bogura,Shibganj,Roynagar,Union,253.0,212.0,277.0,324.0,112.0,0.0,0,0.134,Low,not a hot spot
+BGD.5.1.11.11_1,Bogura,Shibganj,Saidpur,Union,559.0,522.0,556.5,588.0,66.0,0.0,0,0.031,Very low,not a hot spot
+BGD.5.1.11.12_1,Bogura,Shibganj,Shibganj,Union,353.0,284.0,335.0,403.0,119.0,0.0,0,0.091,Very low,not a hot spot
+BGD.5.1.11.13_1,Bogura,Shibganj,Shibganj Paurashava,Paurashava,379.0,291.0,340.0,422.05,131.05,0.0,0,0.082,Very low,not a hot spot
+BGD.5.1.12.1_1,Bogura,Sonatola,Balua,Union,642.0,591.0,630.0,654.0,63.0,0.0,0,0.004,Very low,not a hot spot
+BGD.5.1.12.2_1,Bogura,Sonatola,Digdair,Union,600.0,552.0,592.0,631.0,79.0,0.0,0,0.02,Very low,not a hot spot
+BGD.5.1.12.3_1,Bogura,Sonatola,Jorgachha,Union,617.0,533.0,594.0,647.0,114.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.1.12.4_1,Bogura,Sonatola,Madhupur,Union,631.0,567.0,619.0,651.0,84.0,0.0,0,0.01,Very low,not a hot spot
+BGD.5.1.12.5_1,Bogura,Sonatola,Pakulla,Union,389.0,242.95,352.5,548.1,305.15,0.0,0,0.081,Very low,not a hot spot
+BGD.5.1.12.6_1,Bogura,Sonatola,Sonatala,Union,626.0,521.0,597.0,652.0,131.0,0.0,0,0.013,Very low,not a hot spot
+BGD.5.1.12.7_1,Bogura,Sonatola,Sonatola Paurashava,Paurashava,575.0,444.0,528.0,590.0,146.0,0.0,0,0.028,Very low,not a hot spot
+BGD.5.1.12.8_1,Bogura,Sonatola,Tekani Chukainagar,Union,289.0,179.0,280.0,483.0,304.0,0.001,0,0.118,Low,not a hot spot
+BGD.5.2.1.1_1,Joypurhat,Akkelpur,Akkelpur Paurashava,Paurashava,352.0,244.0,330.0,426.05,182.05,0.0,0,0.091,Very low,not a hot spot
+BGD.5.2.1.2_1,Joypurhat,Akkelpur,Gopinathpur,Union,579.0,532.0,571.0,598.05,66.05,0.0,0,0.026,Very low,not a hot spot
+BGD.5.2.1.3_1,Joypurhat,Akkelpur,Raikali,Union,497.0,443.0,494.0,542.0,99.0,0.0,0,0.048,Very low,not a hot spot
+BGD.5.2.1.4_1,Joypurhat,Akkelpur,Rukindipur,Union,374.0,316.0,351.0,390.0,74.0,0.0,0,0.083,Very low,not a hot spot
+BGD.5.2.1.5_1,Joypurhat,Akkelpur,Sonamukhi,Union,526.0,423.0,491.5,557.05,134.05,0.0,0,0.04,Very low,not a hot spot
+BGD.5.2.1.6_1,Joypurhat,Akkelpur,Tilakpur,Union,388.0,341.0,404.0,467.0,126.0,0.0,0,0.081,Very low,not a hot spot
+BGD.5.2.2.1_1,Joypurhat,Joypurhat Sadar,Amdai,Union,604.0,562.95,599.0,628.0,65.05,0.0,0,0.018,Very low,not a hot spot
+BGD.5.2.2.2_1,Joypurhat,Joypurhat Sadar,Bambu,Union,597.0,550.0,587.0,609.0,59.0,0.0,0,0.021,Very low,not a hot spot
+BGD.5.2.2.3_1,Joypurhat,Joypurhat Sadar,Bhadsa,Union,428.0,354.95,406.0,472.0,117.05,0.0,0,0.068,Very low,not a hot spot
+BGD.5.2.2.4_1,Joypurhat,Joypurhat Sadar,Chak Barkat,Union,453.0,389.0,452.0,535.0,146.0,0.0,0,0.06,Very low,not a hot spot
+BGD.5.2.2.5_1,Joypurhat,Joypurhat Sadar,Dhalahar,Union,380.0,326.0,374.0,451.05,125.05,0.0,0,0.082,Very low,not a hot spot
+BGD.5.2.2.6_1,Joypurhat,Joypurhat Sadar,Dogachhi,Union,346.0,323.0,352.0,383.0,60.0,0.0,0,0.093,Very low,not a hot spot
+BGD.5.2.2.7_1,Joypurhat,Joypurhat Sadar,Jamalpur,Union,414.0,345.95,402.0,468.05,122.1,0.0,0,0.073,Very low,not a hot spot
+BGD.5.2.2.8_1,Joypurhat,Joypurhat Sadar,Joypurhat Paurashava,Paurashava,309.0,94.95,224.5,435.1,340.15,0.155,0,0.109,Low,not a hot spot
+BGD.5.2.2.9_1,Joypurhat,Joypurhat Sadar,Mohammadabad,Union,359.0,225.95,316.5,429.0,203.05,0.0,0,0.088,Very low,not a hot spot
+BGD.5.2.2.10_1,Joypurhat,Joypurhat Sadar,Puranapail,Union,595.0,524.0,568.0,603.0,79.0,0.0,0,0.021,Very low,not a hot spot
+BGD.5.2.3.1_1,Joypurhat,Kalai,Ahmmedabad,Union,547.0,495.95,554.0,596.0,100.05,0.0,0,0.035,Very low,not a hot spot
+BGD.5.2.3.2_1,Joypurhat,Kalai,Kalai Paurashava,Paurashava,441.0,309.0,441.0,546.05,237.05,0.0,0,0.064,Very low,not a hot spot
+BGD.5.2.3.3_1,Joypurhat,Kalai,Matrai,Union,528.0,475.95,550.0,599.05,123.1,0.0,0,0.039,Very low,not a hot spot
+BGD.5.2.3.4_1,Joypurhat,Kalai,Punat,Union,508.0,443.0,512.0,568.0,125.0,0.0,0,0.046,Very low,not a hot spot
+BGD.5.2.3.5_1,Joypurhat,Kalai,Udaypur,Union,398.0,333.0,426.0,499.05,166.05,0.0,0,0.079,Very low,not a hot spot
+BGD.5.2.3.6_1,Joypurhat,Kalai,Zindarpur,Union,549.0,511.0,566.0,602.0,91.0,0.0,0,0.034,Very low,not a hot spot
+BGD.5.2.4.1_1,Joypurhat,Khetlal,Alampur,Union,592.0,567.0,601.0,622.0,55.0,0.0,0,0.022,Very low,not a hot spot
+BGD.5.2.4.2_1,Joypurhat,Khetlal,Barail,Union,588.0,554.95,598.0,622.0,67.05,0.0,0,0.023,Very low,not a hot spot
+BGD.5.2.4.3_1,Joypurhat,Khetlal,Batara,Union,527.0,447.0,526.0,597.0,150.0,0.0,0,0.039,Very low,not a hot spot
+BGD.5.2.4.4_1,Joypurhat,Khetlal,Khetlal,Union,533.0,476.0,526.0,578.0,102.0,0.0,0,0.038,Very low,not a hot spot
+BGD.5.2.4.5_1,Joypurhat,Khetlal,Mamudpur,Union,583.0,529.95,576.0,609.0,79.05,0.0,0,0.025,Very low,not a hot spot
+BGD.5.2.5.1_1,Joypurhat,Panchbibi,Aolai,Union,621.0,609.0,631.0,640.0,31.0,0.0,0,0.013,Very low,not a hot spot
+BGD.5.2.5.2_1,Joypurhat,Panchbibi,Atapur,Union,587.0,563.0,592.0,612.0,49.0,0.0,0,0.024,Very low,not a hot spot
+BGD.5.2.5.3_1,Joypurhat,Panchbibi,Aymarasulpur,Union,335.0,284.0,328.0,378.0,94.0,0.0,0,0.098,Low,not a hot spot
+BGD.5.2.5.4_1,Joypurhat,Panchbibi,Bagjana,Union,452.0,388.0,448.0,491.0,103.0,0.0,0,0.061,Very low,not a hot spot
+BGD.5.2.5.5_1,Joypurhat,Panchbibi,Balighata,Union,491.0,406.0,466.0,524.0,118.0,0.0,0,0.051,Very low,not a hot spot
+BGD.5.2.5.6_1,Joypurhat,Panchbibi,Dharanji,Union,402.0,296.0,370.0,448.05,152.05,0.0,0,0.077,Very low,not a hot spot
+BGD.5.2.5.7_1,Joypurhat,Panchbibi,Kusumba,Union,568.0,539.0,576.0,602.0,63.0,0.0,0,0.029,Very low,not a hot spot
+BGD.5.2.5.8_1,Joypurhat,Panchbibi,Mohamadpur,Union,606.0,593.0,617.0,631.0,38.0,0.0,0,0.017,Very low,not a hot spot
+BGD.5.2.5.9_1,Joypurhat,Panchbibi,Panchbibi Paurashava,Paurashava,445.0,178.95,330.5,492.05,313.1,0.003,0,0.063,Very low,not a hot spot
+BGD.5.3.1.1_1,Naogaon,Atrai,Ahsanganj,Union,315.0,279.0,342.5,398.0,119.0,0.0,0,0.106,Low,not a hot spot
+BGD.5.3.1.2_1,Naogaon,Atrai,Bhopara,Union,541.0,506.0,564.0,605.0,99.0,0.0,0,0.037,Very low,not a hot spot
+BGD.5.3.1.3_1,Naogaon,Atrai,Bisha,Union,585.0,555.0,599.0,617.0,62.0,0.0,0,0.025,Very low,not a hot spot
+BGD.5.3.1.4_1,Naogaon,Atrai,Hatkalu Para,Union,391.0,312.9,418.0,496.05,183.15,0.0,0,0.08,Very low,not a hot spot
+BGD.5.3.1.5_1,Naogaon,Atrai,Kalikapur,Union,499.0,411.95,489.0,566.0,154.05,0.0,0,0.048,Very low,not a hot spot
+BGD.5.3.1.6_1,Naogaon,Atrai,Maniari,Union,652.0,647.0,652.0,654.0,7.0,0.0,0,0.001,Very low,not a hot spot
+BGD.5.3.1.7_1,Naogaon,Atrai,Panchupur,Union,459.0,404.0,478.0,533.05,129.05,0.0,0,0.06,Very low,not a hot spot
+BGD.5.3.1.8_1,Naogaon,Atrai,Sahagola,Union,503.0,465.0,514.0,551.05,86.05,0.0,0,0.047,Very low,not a hot spot
+BGD.5.3.2.1_1,Naogaon,Badalgachhi,Adhaipur,Union,344.0,267.0,329.0,429.05,162.05,0.0,0,0.093,Very low,not a hot spot
+BGD.5.3.2.2_1,Naogaon,Badalgachhi,Badalgachhi,Union,593.0,546.0,591.0,620.0,74.0,0.0,0,0.022,Very low,not a hot spot
+BGD.5.3.2.3_1,Naogaon,Badalgachhi,Balubhara,Union,430.0,338.95,402.0,476.0,137.05,0.0,0,0.067,Very low,not a hot spot
+BGD.5.3.2.4_1,Naogaon,Badalgachhi,Bilasbari,Union,406.0,335.0,388.0,440.0,105.0,0.0,0,0.076,Very low,not a hot spot
+BGD.5.3.2.5_1,Naogaon,Badalgachhi,Kola,Union,373.0,294.95,360.0,454.0,159.05,0.0,0,0.084,Very low,not a hot spot
+BGD.5.3.2.6_1,Naogaon,Badalgachhi,Mathurapur,Union,362.0,312.95,364.5,425.0,112.05,0.0,0,0.088,Very low,not a hot spot
+BGD.5.3.2.7_1,Naogaon,Badalgachhi,Mithapur,Union,332.0,246.9,329.0,421.0,174.1,0.0,0,0.099,Low,not a hot spot
+BGD.5.3.2.8_1,Naogaon,Badalgachhi,Pahar Pur,Union,485.0,388.0,440.0,504.0,116.0,0.0,0,0.053,Very low,not a hot spot
+BGD.5.3.3.1_1,Naogaon,Dhamoirhat,Agra Digun,Union,431.0,372.0,476.0,547.05,175.05,0.0,0,0.067,Very low,not a hot spot
+BGD.5.3.3.2_1,Naogaon,Dhamoirhat,Alampur,Union,522.0,476.9,534.0,573.0,96.1,0.0,0,0.042,Very low,not a hot spot
+BGD.5.3.3.3_1,Naogaon,Dhamoirhat,Aranagar,Union,624.0,611.95,628.0,637.0,25.05,0.0,0,0.013,Very low,not a hot spot
+BGD.5.3.3.4_1,Naogaon,Dhamoirhat,Dhamoirhat,Union,572.0,518.0,575.0,613.0,95.0,0.0,0,0.028,Very low,not a hot spot
+BGD.5.3.3.5_1,Naogaon,Dhamoirhat,Dhamoirhat Paurashava,Paurashava,609.0,484.0,561.0,622.0,138.0,0.0,0,0.016,Very low,not a hot spot
+BGD.5.3.3.6_1,Naogaon,Dhamoirhat,Isabpur,Union,481.0,450.0,492.0,522.0,72.0,0.0,0,0.054,Very low,not a hot spot
+BGD.5.3.3.7_1,Naogaon,Dhamoirhat,Jahanpur,Union,506.0,468.0,503.0,545.0,77.0,0.0,0,0.046,Very low,not a hot spot
+BGD.5.3.3.8_1,Naogaon,Dhamoirhat,Khelna,Union,611.0,577.0,609.0,639.0,62.0,0.0,0,0.015,Very low,not a hot spot
+BGD.5.3.3.9_1,Naogaon,Dhamoirhat,Omar,Union,638.0,625.0,637.0,645.0,20.0,0.0,0,0.007,Very low,not a hot spot
+BGD.5.3.4.1_1,Naogaon,Mahadebpur,Bhimpur,Union,623.0,579.0,608.0,632.0,53.0,0.0,0,0.013,Very low,not a hot spot
+BGD.5.3.4.2_1,Naogaon,Mahadebpur,Chandas,Union,561.0,529.0,560.0,594.0,65.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.3.4.3_1,Naogaon,Mahadebpur,Cheragpur,Union,641.0,626.0,638.0,647.0,21.0,0.0,0,0.006,Very low,not a hot spot
+BGD.5.3.4.4_1,Naogaon,Mahadebpur,Enayetpur,Union,608.0,578.0,605.5,631.0,53.0,0.0,0,0.017,Very low,not a hot spot
+BGD.5.3.4.5_1,Naogaon,Mahadebpur,Hatur,Union,582.0,551.0,585.0,612.0,61.0,0.0,0,0.026,Very low,not a hot spot
+BGD.5.3.4.6_1,Naogaon,Mahadebpur,Khajur,Union,578.0,527.0,566.0,605.0,78.0,0.0,0,0.026,Very low,not a hot spot
+BGD.5.3.4.7_1,Naogaon,Mahadebpur,Mahadebpur,Union,563.0,479.0,545.0,591.0,112.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.3.4.8_1,Naogaon,Mahadebpur,Roygaon,Union,648.0,641.0,646.0,651.0,10.0,0.0,0,0.003,Very low,not a hot spot
+BGD.5.3.4.9_1,Naogaon,Mahadebpur,Safapur,Union,470.0,349.0,445.5,586.05,237.05,0.0,0,0.057,Very low,not a hot spot
+BGD.5.3.4.10_1,Naogaon,Mahadebpur,Uttargram,Union,557.0,480.95,539.0,602.05,121.1,0.0,0,0.032,Very low,not a hot spot
+BGD.5.3.5.1_1,Naogaon,Manda,Bhalain,Union,466.0,441.95,484.0,519.0,77.05,0.0,0,0.058,Very low,not a hot spot
+BGD.5.3.5.2_1,Naogaon,Manda,Bharso,Union,477.0,433.0,513.0,558.0,125.0,0.0,0,0.055,Very low,not a hot spot
+BGD.5.3.5.3_1,Naogaon,Manda,Bishnupur,Union,306.0,238.95,340.0,429.0,190.05,0.0,0,0.111,Low,not a hot spot
+BGD.5.3.5.4_1,Naogaon,Manda,Ganeshpur,Union,277.0,232.95,301.0,384.05,151.1,0.0,0,0.125,Low,not a hot spot
+BGD.5.3.5.5_1,Naogaon,Manda,Kalikapur,Union,286.0,228.95,334.0,449.0,220.05,0.0,0,0.119,Low,not a hot spot
+BGD.5.3.5.6_1,Naogaon,Manda,Kanso Para,Union,484.0,393.0,478.0,553.05,160.05,0.0,0,0.053,Very low,not a hot spot
+BGD.5.3.5.7_1,Naogaon,Manda,Kashab,Union,519.0,430.0,526.0,583.0,153.0,0.0,0,0.042,Very low,not a hot spot
+BGD.5.3.5.8_1,Naogaon,Manda,Kusumba,Union,217.0,168.95,262.5,357.05,188.1,0.006,0,0.155,Low,not a hot spot
+BGD.5.3.5.9_1,Naogaon,Manda,Mainani,Union,383.0,351.0,401.0,469.0,118.0,0.0,0,0.081,Very low,not a hot spot
+BGD.5.3.5.10_1,Naogaon,Manda,Manda,Union,325.0,276.0,354.0,452.0,176.0,0.0,0,0.102,Low,not a hot spot
+BGD.5.3.5.11_1,Naogaon,Manda,Nurullabad,Union,333.0,251.0,372.0,465.15,214.15,0.0,0,0.099,Low,not a hot spot
+BGD.5.3.5.12_1,Naogaon,Manda,Paranpur,Union,494.0,465.0,509.0,550.0,85.0,0.0,0,0.05,Very low,not a hot spot
+BGD.5.3.5.13_1,Naogaon,Manda,Prasadpur,Union,413.0,341.95,442.0,513.05,171.1,0.0,0,0.073,Very low,not a hot spot
+BGD.5.3.5.14_1,Naogaon,Manda,Tentulia,Union,467.0,388.0,495.0,557.0,169.0,0.0,0,0.058,Very low,not a hot spot
+BGD.5.3.6.1_1,Naogaon,Naogaon Sadar,Baktiarpur,Union,521.0,338.0,446.0,533.0,195.0,0.0,0,0.042,Very low,not a hot spot
+BGD.5.3.6.2_1,Naogaon,Naogaon Sadar,Balihar,Union,556.0,532.0,558.0,589.0,57.0,0.0,0,0.032,Very low,not a hot spot
+BGD.5.3.6.3_1,Naogaon,Naogaon Sadar,Barshail,Union,214.0,196.0,233.0,262.05,66.05,0.0,0,0.158,Low,not a hot spot
+BGD.5.3.6.4_1,Naogaon,Naogaon Sadar,Boalia,Union,390.0,276.0,348.0,444.05,168.05,0.0,0,0.08,Very low,not a hot spot
+BGD.5.3.6.5_1,Naogaon,Naogaon Sadar,Chandipur,Union,447.0,327.95,405.0,494.05,166.1,0.0,0,0.062,Very low,not a hot spot
+BGD.5.3.6.6_1,Naogaon,Naogaon Sadar,Dubalhati,Union,618.0,596.0,618.0,634.0,38.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.3.6.7_1,Naogaon,Naogaon Sadar,Hapania,Union,419.0,305.0,388.0,481.0,176.0,0.0,0,0.071,Very low,not a hot spot
+BGD.5.3.6.8_1,Naogaon,Naogaon Sadar,Hashaighari,Union,517.0,468.95,528.0,583.05,114.1,0.0,0,0.043,Very low,not a hot spot
+BGD.5.3.6.9_1,Naogaon,Naogaon Sadar,Kirtipur,Union,250.0,192.0,267.0,318.0,126.0,0.0,0,0.136,Low,not a hot spot
+BGD.5.3.6.10_1,Naogaon,Naogaon Sadar,Naogaon Paurashava,Paurashava,314.0,136.0,250.0,407.0,271.0,0.033,0,0.107,Low,not a hot spot
+BGD.5.3.6.11_1,Naogaon,Naogaon Sadar,Sailgachhi,Union,620.0,579.0,606.0,628.0,49.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.3.6.12_1,Naogaon,Naogaon Sadar,Sekherpur,Union,640.0,630.0,641.0,647.0,17.0,0.0,0,0.006,Very low,not a hot spot
+BGD.5.3.6.13_1,Naogaon,Naogaon Sadar,Tilakpur,Union,318.0,255.0,301.0,371.0,116.0,0.0,0,0.104,Low,not a hot spot
+BGD.5.3.7.1_1,Naogaon,Niamatpur,Bahadurpur,Union,364.0,320.0,396.0,470.05,150.05,0.0,0,0.088,Very low,not a hot spot
+BGD.5.3.7.2_1,Naogaon,Niamatpur,Bhabicha,Union,625.0,613.0,623.0,637.05,24.05,0.0,0,0.013,Very low,not a hot spot
+BGD.5.3.7.3_1,Naogaon,Niamatpur,Chandan Nagar,Union,619.0,614.0,628.0,636.0,22.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.3.7.4_1,Naogaon,Niamatpur,Hajinagar,Union,507.0,467.0,527.0,571.0,104.0,0.0,0,0.046,Very low,not a hot spot
+BGD.5.3.7.5_1,Naogaon,Niamatpur,Niamatpur,Union,551.0,514.95,565.0,600.0,85.05,0.0,0,0.033,Very low,not a hot spot
+BGD.5.3.7.6_1,Naogaon,Niamatpur,Parail,Union,492.0,431.95,510.0,573.0,141.05,0.0,0,0.051,Very low,not a hot spot
+BGD.5.3.7.7_1,Naogaon,Niamatpur,Rasulpur,Union,338.0,268.0,358.5,459.05,191.05,0.0,0,0.097,Low,not a hot spot
+BGD.5.3.7.8_1,Naogaon,Niamatpur,Sreemantapur,Union,496.0,431.0,515.0,564.05,133.05,0.0,0,0.049,Very low,not a hot spot
+BGD.5.3.8.1_1,Naogaon,Patnitala,Akbarpur,Union,599.0,574.0,602.0,625.0,51.0,0.0,0,0.02,Very low,not a hot spot
+BGD.5.3.8.2_1,Naogaon,Patnitala,Amair,Union,632.0,615.95,627.0,642.0,26.05,0.0,0,0.01,Very low,not a hot spot
+BGD.5.3.8.3_1,Naogaon,Patnitala,Dibar,Union,154.0,114.0,200.0,302.0,188.0,0.105,3,0.208,Moderate,not a hot spot
+BGD.5.3.8.4_1,Naogaon,Patnitala,Ghoshnagar,Union,653.0,646.0,651.0,654.0,8.0,0.0,0,0.0,Very low,not a hot spot
+BGD.5.3.8.5_1,Naogaon,Patnitala,Krishnapur,Union,598.0,585.0,601.0,613.0,28.0,0.0,0,0.021,Very low,not a hot spot
+BGD.5.3.8.6_1,Naogaon,Patnitala,Matindhar,Union,630.0,623.0,634.0,642.0,19.0,0.0,0,0.01,Very low,not a hot spot
+BGD.5.3.8.7_1,Naogaon,Patnitala,Nazipur,Union,629.0,595.95,619.0,641.0,45.05,0.0,0,0.01,Very low,not a hot spot
+BGD.5.3.8.8_1,Naogaon,Patnitala,Nirmail,Union,111.0,47.0,146.0,262.15,215.15,0.409,6,0.266,Moderate,probable hot spot
+BGD.5.3.8.9_1,Naogaon,Patnitala,Nozipur Paurashava,Paurashava,645.0,316.0,523.0,644.05,328.05,0.0,0,0.003,Very low,not a hot spot
+BGD.5.3.8.10_1,Naogaon,Patnitala,Patichara,Union,649.0,589.0,625.0,654.0,65.0,0.0,0,0.003,Very low,not a hot spot
+BGD.5.3.8.11_1,Naogaon,Patnitala,Patnitala,Union,580.0,530.0,570.0,602.0,72.0,0.0,0,0.026,Very low,not a hot spot
+BGD.5.3.8.12_1,Naogaon,Patnitala,Shihara,Union,77.0,43.95,114.5,200.0,156.05,0.606,8,0.311,Moderate,probable hot spot
+BGD.5.3.9.1_1,Naogaon,Porsha,Chhaor,Union,96.0,47.0,132.0,228.0,181.0,0.489,8,0.289,Moderate,probable hot spot
+BGD.5.3.9.2_1,Naogaon,Porsha,Ganguria,Union,47.0,16.0,78.0,170.05,154.05,0.825,9,0.369,High,probable hot spot
+BGD.5.3.9.3_1,Naogaon,Porsha,Ghatnagar,Union,181.0,144.0,240.0,364.05,220.05,0.025,1,0.182,Low,not a hot spot
+BGD.5.3.9.4_1,Naogaon,Porsha,Masidpur,Union,615.0,600.95,628.0,642.0,41.05,0.0,0,0.014,Very low,not a hot spot
+BGD.5.3.9.5_1,Naogaon,Porsha,Nithpur,Union,539.0,489.0,552.0,589.05,100.05,0.0,0,0.037,Very low,not a hot spot
+BGD.5.3.9.6_1,Naogaon,Porsha,Tentulia,Union,15.0,7.0,45.0,113.0,106.0,0.98,9,0.461,High,robust hot spot
+BGD.5.3.10.1_1,Naogaon,Raninagar,Bargachha,Union,646.0,642.0,649.0,652.0,10.0,0.0,0,0.003,Very low,not a hot spot
+BGD.5.3.10.2_1,Naogaon,Raninagar,Ekdala,Union,622.0,615.0,630.0,639.0,24.0,0.0,0,0.013,Very low,not a hot spot
+BGD.5.3.10.3_1,Naogaon,Raninagar,Gona,Union,573.0,539.0,583.0,618.0,79.0,0.0,0,0.028,Very low,not a hot spot
+BGD.5.3.10.4_1,Naogaon,Raninagar,Kaligram,Union,605.0,601.0,615.5,628.0,27.0,0.0,0,0.018,Very low,not a hot spot
+BGD.5.3.10.5_1,Naogaon,Raninagar,Kashimpur,Union,222.0,185.95,241.0,300.0,114.05,0.0,0,0.152,Low,not a hot spot
+BGD.5.3.10.6_1,Naogaon,Raninagar,Mirat,Union,548.0,484.0,569.0,607.0,123.0,0.0,0,0.035,Very low,not a hot spot
+BGD.5.3.10.7_1,Naogaon,Raninagar,Parail,Union,637.0,626.0,639.0,644.0,18.0,0.0,0,0.008,Very low,not a hot spot
+BGD.5.3.10.8_1,Naogaon,Raninagar,Raninagar,Union,523.0,449.95,520.0,586.0,136.05,0.0,0,0.042,Very low,not a hot spot
+BGD.5.3.11.1_1,Naogaon,Sapahar,Aihai,Union,475.0,412.95,487.0,544.0,131.05,0.0,0,0.056,Very low,not a hot spot
+BGD.5.3.11.2_1,Naogaon,Sapahar,Goala,Union,230.0,196.95,268.0,339.05,142.1,0.0,0,0.15,Low,not a hot spot
+BGD.5.3.11.3_1,Naogaon,Sapahar,Pathari,Union,397.0,365.0,421.5,482.0,117.0,0.0,0,0.079,Very low,not a hot spot
+BGD.5.3.11.4_1,Naogaon,Sapahar,Sapahar,Union,75.0,39.0,90.5,159.05,120.05,0.832,8,0.315,Moderate,probable hot spot
+BGD.5.3.11.5_1,Naogaon,Sapahar,Shiranti,Union,132.0,83.95,155.0,228.0,144.05,0.271,2,0.238,Moderate,not a hot spot
+BGD.5.3.11.6_1,Naogaon,Sapahar,Tilna,Union,110.0,57.0,142.0,244.05,187.05,0.425,6,0.266,Moderate,probable hot spot
+BGD.5.4.1.1_1,Natore,Bagati Para,Bagati Para,Union,257.0,133.95,229.5,355.0,221.05,0.039,0,0.131,Low,not a hot spot
+BGD.5.4.1.2_1,Natore,Bagati Para,Bagatipara Paurashava,Paurashava,295.0,131.95,235.0,404.15,272.2,0.047,0,0.115,Low,not a hot spot
+BGD.5.4.1.3_1,Natore,Bagati Para,Dayarampur,Union,238.0,115.0,206.5,344.05,229.05,0.096,0,0.145,Low,not a hot spot
+BGD.5.4.1.4_1,Natore,Bagati Para,Fhaguradiar,Union,199.0,111.0,188.0,273.0,162.0,0.124,0,0.17,Low,not a hot spot
+BGD.5.4.1.5_1,Natore,Bagati Para,Jamnagar,Union,203.0,132.0,196.0,253.0,121.0,0.047,0,0.167,Low,not a hot spot
+BGD.5.4.1.6_1,Natore,Bagati Para,Panka,Union,193.0,84.0,176.0,267.0,183.0,0.193,0,0.174,Low,not a hot spot
+BGD.5.4.2.1_1,Natore,Baraigram,Banpara Paurashava,Paurashava,411.0,92.0,229.0,445.25,353.25,0.154,0,0.074,Very low,not a hot spot
+BGD.5.4.2.2_1,Natore,Baraigram,Baraigram,Union,285.0,183.0,275.0,374.0,191.0,0.002,0,0.12,Low,not a hot spot
+BGD.5.4.2.3_1,Natore,Baraigram,Baraigram Paurashava,Paurashava,371.0,226.0,307.0,428.05,202.05,0.0,0,0.086,Very low,not a hot spot
+BGD.5.4.2.4_1,Natore,Baraigram,Chandi,Union,178.0,144.0,188.0,250.0,106.0,0.011,0,0.185,Low,not a hot spot
+BGD.5.4.2.5_1,Natore,Baraigram,Gopalpur,Union,258.0,157.0,219.5,335.05,178.05,0.002,0,0.13,Low,not a hot spot
+BGD.5.4.2.6_1,Natore,Baraigram,Joari,Union,294.0,188.0,259.0,359.05,171.05,0.0,0,0.116,Low,not a hot spot
+BGD.5.4.2.7_1,Natore,Baraigram,Jonail,Union,209.0,182.95,219.0,277.05,94.1,0.0,0,0.16,Low,not a hot spot
+BGD.5.4.2.8_1,Natore,Baraigram,Majgaon,Union,273.0,166.0,249.0,372.0,206.0,0.003,0,0.126,Low,not a hot spot
+BGD.5.4.2.9_1,Natore,Baraigram,Nagar,Union,155.0,82.0,152.0,230.0,148.0,0.297,2,0.207,Moderate,not a hot spot
+BGD.5.4.3.1_1,Natore,Gurudaspur,Biaghat,Union,301.0,250.0,321.5,401.0,151.0,0.0,0,0.112,Low,not a hot spot
+BGD.5.4.3.2_1,Natore,Gurudaspur,Chapila,Union,236.0,218.0,258.0,314.1,96.1,0.0,0,0.147,Low,not a hot spot
+BGD.5.4.3.3_1,Natore,Gurudaspur,Dharabarisha,Union,299.0,219.0,288.0,388.0,169.0,0.0,0,0.112,Low,not a hot spot
+BGD.5.4.3.4_1,Natore,Gurudaspur,Gurudaspur Paurashava,Paurashava,215.0,86.0,171.0,312.0,226.0,0.24,0,0.158,Low,not a hot spot
+BGD.5.4.3.5_1,Natore,Gurudaspur,Khubjipur,Union,297.0,249.95,327.0,417.05,167.1,0.0,0,0.113,Low,not a hot spot
+BGD.5.4.3.6_1,Natore,Gurudaspur,Moshinda,Union,267.0,155.0,248.0,352.15,197.15,0.009,0,0.127,Low,not a hot spot
+BGD.5.4.3.7_1,Natore,Gurudaspur,Nazirpur,Union,298.0,256.0,307.0,380.0,124.0,0.0,0,0.112,Low,not a hot spot
+BGD.5.4.4.1_1,Natore,Lalpur,Arbab,Union,261.0,137.95,231.0,331.05,193.1,0.039,0,0.129,Low,not a hot spot
+BGD.5.4.4.2_1,Natore,Lalpur,Arjunpur Boromhati,Union,647.0,218.95,419.5,650.0,431.05,0.001,0,0.003,Very low,not a hot spot
+BGD.5.4.4.3_1,Natore,Lalpur,Bilmaria,Union,80.0,16.0,67.0,138.0,122.0,0.933,7,0.309,Moderate,robust hot spot
+BGD.5.4.4.4_1,Natore,Lalpur,Changdhupail,Union,177.0,82.95,151.0,220.0,137.05,0.334,0,0.186,Low,not a hot spot
+BGD.5.4.4.5_1,Natore,Lalpur,Duaria,Union,237.0,137.0,205.0,301.05,164.05,0.038,0,0.145,Low,not a hot spot
+BGD.5.4.4.6_1,Natore,Lalpur,Durduria,Union,432.0,227.95,320.0,574.0,346.05,0.0,0,0.066,Very low,not a hot spot
+BGD.5.4.4.7_1,Natore,Lalpur,Gopalpur (Lalpur) Paurashava,Paurashava,399.0,89.9,208.5,449.3,359.4,0.166,0,0.079,Very low,not a hot spot
+BGD.5.4.4.8_1,Natore,Lalpur,Ishwardi,Union,185.0,32.0,113.0,231.05,199.05,0.603,5,0.179,Low,probable hot spot
+BGD.5.4.4.9_1,Natore,Lalpur,Kadam Chilan,Union,213.0,93.0,185.0,305.05,212.05,0.169,0,0.159,Low,not a hot spot
+BGD.5.4.4.10_1,Natore,Lalpur,Lalpur,Union,144.0,32.0,105.0,264.0,232.0,0.637,4,0.219,Moderate,probable hot spot
+BGD.5.4.4.11_1,Natore,Lalpur,Walia,Union,113.0,57.95,102.0,148.0,90.05,0.826,8,0.265,Moderate,probable hot spot
+BGD.5.4.5.1_1,Natore,Natore Sadar,Bara Harishpur,Union,180.0,85.0,158.0,273.05,188.05,0.309,0,0.182,Low,not a hot spot
+BGD.5.4.5.2_1,Natore,Natore Sadar,Bipra Belgharia,Union,341.0,214.0,310.0,403.05,189.05,0.0,0,0.095,Very low,not a hot spot
+BGD.5.4.5.3_1,Natore,Natore Sadar,Brahmapur,Union,354.0,237.0,333.0,426.05,189.05,0.0,0,0.09,Very low,not a hot spot
+BGD.5.4.5.4_1,Natore,Natore Sadar,Chhatni,Union,326.0,193.0,273.0,389.05,196.05,0.0,0,0.102,Low,not a hot spot
+BGD.5.4.5.5_1,Natore,Natore Sadar,Dighapatia,Union,223.0,198.95,226.0,268.0,69.05,0.0,0,0.152,Low,not a hot spot
+BGD.5.4.5.6_1,Natore,Natore Sadar,Halsa,Union,227.0,166.0,230.0,322.05,156.05,0.002,0,0.151,Low,not a hot spot
+BGD.5.4.5.7_1,Natore,Natore Sadar,Kafuria,Union,182.0,137.95,181.0,246.05,108.1,0.03,0,0.181,Low,not a hot spot
+BGD.5.4.5.8_1,Natore,Natore Sadar,Khajuria,Union,610.0,591.0,614.0,631.0,40.0,0.0,0,0.016,Very low,not a hot spot
+BGD.5.4.5.9_1,Natore,Natore Sadar,Lakshmipur Kholabaria,Union,157.0,129.0,168.0,210.0,81.0,0.057,0,0.203,Moderate,not a hot spot
+BGD.5.4.5.10_1,Natore,Natore Sadar,Madhnagar,Union,529.0,453.95,512.0,569.1,115.15,0.0,0,0.039,Very low,not a hot spot
+BGD.5.4.5.11_1,Natore,Natore Sadar,Naldanga Paurashava,Paurashava,268.0,124.95,210.5,339.0,214.05,0.068,0,0.126,Low,not a hot spot
+BGD.5.4.5.12_1,Natore,Natore Sadar,Natore Paurashava,Paurashava,272.0,38.0,138.0,394.15,356.15,0.471,5,0.126,Low,probable hot spot
+BGD.5.4.5.13_1,Natore,Natore Sadar,Piprul,Union,369.0,286.0,346.0,434.0,148.0,0.0,0,0.087,Very low,not a hot spot
+BGD.5.4.5.14_1,Natore,Natore Sadar,Tebaria,Union,201.0,120.0,175.0,246.05,126.05,0.113,0,0.168,Low,not a hot spot
+BGD.5.4.6.1_1,Natore,Singra,Chamari,Union,355.0,284.0,355.0,448.0,164.0,0.0,0,0.089,Very low,not a hot spot
+BGD.5.4.6.2_1,Natore,Singra,Chaugram,Union,654.0,650.0,653.0,654.0,4.0,0.0,0,0.0,Very low,not a hot spot
+BGD.5.4.6.3_1,Natore,Singra,Chhatar Dighi,Union,644.0,643.0,648.0,651.0,8.0,0.0,0,0.003,Very low,not a hot spot
+BGD.5.4.6.4_1,Natore,Singra,Dahia,Union,635.0,628.0,638.0,642.0,14.0,0.0,0,0.009,Very low,not a hot spot
+BGD.5.4.6.5_1,Natore,Singra,Hatiandaha,Union,347.0,301.95,352.0,420.0,118.05,0.0,0,0.092,Very low,not a hot spot
+BGD.5.4.6.6_1,Natore,Singra,Italy,Union,643.0,641.0,645.0,648.0,7.0,0.0,0,0.004,Very low,not a hot spot
+BGD.5.4.6.7_1,Natore,Singra,Kalam,Union,363.0,330.0,378.5,441.05,111.05,0.0,0,0.088,Very low,not a hot spot
+BGD.5.4.6.8_1,Natore,Singra,Lalore,Union,415.0,363.0,418.0,491.05,128.05,0.0,0,0.072,Very low,not a hot spot
+BGD.5.4.6.9_1,Natore,Singra,Ramananda Khajura,Union,651.0,646.0,650.0,652.0,6.0,0.0,0,0.002,Very low,not a hot spot
+BGD.5.4.6.10_1,Natore,Singra,Sherkole,Union,545.0,505.0,536.0,576.0,71.0,0.0,0,0.035,Very low,not a hot spot
+BGD.5.4.6.11_1,Natore,Singra,Singra Paurashava,Paurashava,436.0,315.0,403.0,509.1,194.1,0.0,0,0.066,Very low,not a hot spot
+BGD.5.4.6.12_1,Natore,Singra,Sukash,Union,614.0,611.0,621.0,630.0,19.0,0.0,0,0.014,Very low,not a hot spot
+BGD.5.4.6.13_1,Natore,Singra,Tajpur,Union,633.0,617.0,632.0,641.0,24.0,0.0,0,0.01,Very low,not a hot spot
+BGD.5.5.1.1_1,Nawabganj,Bholahat,Bholahat,Union,234.0,192.0,238.0,301.0,109.0,0.0,0,0.147,Low,not a hot spot
+BGD.5.5.1.2_1,Nawabganj,Bholahat,Daldali,Union,331.0,282.95,366.0,441.0,158.05,0.0,0,0.1,Low,not a hot spot
+BGD.5.5.1.3_1,Nawabganj,Bholahat,Gohalbari,Union,483.0,391.95,502.0,582.05,190.1,0.0,0,0.054,Very low,not a hot spot
+BGD.5.5.1.4_1,Nawabganj,Bholahat,Jambaria,Union,170.0,144.0,200.0,293.0,149.0,0.019,0,0.193,Low,not a hot spot
+BGD.5.5.2.1_1,Nawabganj,Gomastapur,Alinagar,Union,187.0,149.95,220.0,292.0,142.05,0.011,3,0.178,Low,not a hot spot
+BGD.5.5.2.2_1,Nawabganj,Gomastapur,Bhangabaria,Union,337.0,286.0,362.0,447.0,161.0,0.0,0,0.097,Low,not a hot spot
+BGD.5.5.2.3_1,Nawabganj,Gomastapur,Boalia,Union,417.0,363.0,419.5,473.0,110.0,0.0,0,0.072,Very low,not a hot spot
+BGD.5.5.2.4_1,Nawabganj,Gomastapur,Chowdala,Union,105.0,72.95,122.5,199.0,126.05,0.582,6,0.276,Moderate,probable hot spot
+BGD.5.5.2.5_1,Nawabganj,Gomastapur,Gomastapur,Union,241.0,217.95,281.0,343.0,125.05,0.0,0,0.141,Low,not a hot spot
+BGD.5.5.2.6_1,Nawabganj,Gomastapur,Parbatipur,Union,198.0,154.95,233.5,314.0,159.05,0.012,0,0.171,Low,not a hot spot
+BGD.5.5.2.7_1,Nawabganj,Gomastapur,Radhanagar,Union,546.0,528.95,569.0,594.0,65.05,0.0,0,0.035,Very low,not a hot spot
+BGD.5.5.2.8_1,Nawabganj,Gomastapur,Rahanpur Paurashava,Paurashava,330.0,190.0,283.0,422.05,232.05,0.0,0,0.101,Low,not a hot spot
+BGD.5.5.2.9_1,Nawabganj,Gomastapur,Rohanpur,Union,443.0,397.0,475.0,534.0,137.0,0.0,0,0.063,Very low,not a hot spot
+BGD.5.5.3.1_1,Nawabganj,Nachole,Fatehpur,Union,408.0,344.0,419.0,488.05,144.05,0.0,0,0.076,Very low,not a hot spot
+BGD.5.5.3.2_1,Nawabganj,Nachole,Kasba,Union,189.0,141.95,207.0,298.05,156.1,0.021,0,0.176,Low,not a hot spot
+BGD.5.5.3.3_1,Nawabganj,Nachole,Nachole,Union,304.0,241.0,313.5,403.05,162.05,0.0,0,0.111,Low,not a hot spot
+BGD.5.5.3.4_1,Nawabganj,Nachole,Nachole Paurashava,Paurashava,68.0,37.0,69.0,121.0,84.0,0.978,9,0.329,High,robust hot spot
+BGD.5.5.3.5_1,Nawabganj,Nachole,Nizampur,Union,232.0,175.0,261.0,346.0,171.0,0.004,0,0.148,Low,not a hot spot
+BGD.5.5.4.1_1,Nawabganj,Nawabganj Sadar,Alatuli,Union,377.0,126.95,456.5,631.0,504.05,0.058,2,0.083,Very low,not a hot spot
+BGD.5.5.4.2_1,Nawabganj,Nawabganj Sadar,Balidanga,Union,367.0,270.0,349.0,447.05,177.05,0.0,0,0.087,Very low,not a hot spot
+BGD.5.5.4.3_1,Nawabganj,Nawabganj Sadar,Baragharia,Union,48.0,21.0,50.0,145.1,124.1,0.928,9,0.363,High,robust hot spot
+BGD.5.5.4.4_1,Nawabganj,Nawabganj Sadar,Chapai Nababganj Paurashava,Paurashava,71.0,32.0,53.0,210.2,178.2,0.846,9,0.323,Moderate,probable hot spot
+BGD.5.5.4.5_1,Nawabganj,Nawabganj Sadar,Char Anupnagar,Union,94.0,64.0,112.0,175.0,111.0,0.68,8,0.29,Moderate,probable hot spot
+BGD.5.5.4.6_1,Nawabganj,Nawabganj Sadar,Char Bagdanga,Union,67.0,22.0,89.0,181.0,159.0,0.783,6,0.331,High,probable hot spot
+BGD.5.5.4.7_1,Nawabganj,Nawabganj Sadar,Debinagar,Union,175.0,151.0,208.0,293.0,142.0,0.006,0,0.186,Low,not a hot spot
+BGD.5.5.4.8_1,Nawabganj,Nawabganj Sadar,Gobratala,Union,412.0,360.0,432.0,504.0,144.0,0.0,0,0.073,Very low,not a hot spot
+BGD.5.5.4.9_1,Nawabganj,Nawabganj Sadar,Islampur,Union,70.0,55.0,90.0,147.0,92.0,0.9,9,0.323,Moderate,robust hot spot
+BGD.5.5.4.10_1,Nawabganj,Nawabganj Sadar,Jhilim,Union,104.0,59.95,126.5,214.0,154.05,0.536,6,0.278,Moderate,probable hot spot
+BGD.5.5.4.11_1,Nawabganj,Nawabganj Sadar,Maharajpur,Union,32.0,18.0,46.0,105.0,87.0,0.982,9,0.396,High,robust hot spot
+BGD.5.5.4.12_1,Nawabganj,Nawabganj Sadar,Narayanpur,Union,20.0,3.0,47.0,126.0,123.0,0.958,7,0.44,High,robust hot spot
+BGD.5.5.4.13_1,Nawabganj,Nawabganj Sadar,Ranihati,Union,24.0,12.0,35.0,60.0,48.0,1.0,9,0.431,High,robust hot spot
+BGD.5.5.4.14_1,Nawabganj,Nawabganj Sadar,Shahjahanpur,Union,51.0,28.0,75.0,149.05,121.05,0.881,6,0.362,High,probable hot spot
+BGD.5.5.4.15_1,Nawabganj,Nawabganj Sadar,Sundarpur,Union,89.0,32.95,88.0,214.0,181.05,0.758,8,0.292,Moderate,probable hot spot
+BGD.5.5.5.1_1,Nawabganj,Shibganj,Binodpur,Union,141.0,88.0,156.0,278.05,190.05,0.289,2,0.221,Moderate,not a hot spot
+BGD.5.5.5.2_1,Nawabganj,Shibganj,Chak Kirti,Union,128.0,103.0,154.0,230.05,127.05,0.264,5,0.243,Moderate,probable hot spot
+BGD.5.5.5.3_1,Nawabganj,Shibganj,Daipukuria,Union,162.0,160.0,190.0,247.05,87.05,0.001,0,0.198,Low,not a hot spot
+BGD.5.5.5.4_1,Nawabganj,Shibganj,Dhainagar,Union,125.0,104.0,141.5,191.05,87.05,0.316,5,0.248,Moderate,probable hot spot
+BGD.5.5.5.5_1,Nawabganj,Shibganj,Durlabhpur,Union,146.0,116.0,163.0,235.1,119.1,0.143,0,0.217,Moderate,not a hot spot
+BGD.5.5.5.6_1,Nawabganj,Shibganj,Ghorapakhia,Union,107.0,76.0,115.0,178.0,102.0,0.703,7,0.269,Moderate,probable hot spot
+BGD.5.5.5.7_1,Nawabganj,Shibganj,Kansat,Union,126.0,54.0,107.0,175.0,121.0,0.724,6,0.246,Moderate,probable hot spot
+BGD.5.5.5.8_1,Nawabganj,Shibganj,Manakosa,Union,204.0,154.0,234.0,341.05,187.05,0.011,0,0.165,Low,not a hot spot
+BGD.5.5.5.9_1,Nawabganj,Shibganj,Mobarakpur,Union,161.0,132.0,182.0,268.05,136.05,0.045,0,0.199,Low,not a hot spot
+BGD.5.5.5.10_1,Nawabganj,Shibganj,Naya Naobhanga,Union,151.0,73.0,136.0,243.0,170.0,0.456,0,0.21,Moderate,not a hot spot
+BGD.5.5.5.11_1,Nawabganj,Shibganj,Panka,Union,45.0,6.0,61.0,181.1,175.1,0.85,6,0.372,High,probable hot spot
+BGD.5.5.5.12_1,Nawabganj,Shibganj,Satrujitpur,Union,44.0,22.0,49.0,91.0,69.0,0.998,9,0.372,High,robust hot spot
+BGD.5.5.5.13_1,Nawabganj,Shibganj,Shahbajpur,Union,134.0,107.95,153.0,224.1,116.15,0.238,3,0.234,Moderate,not a hot spot
+BGD.5.5.5.14_1,Nawabganj,Shibganj,Shibganj Paurashava,Paurashava,54.0,26.0,53.0,135.1,109.1,0.947,9,0.358,High,robust hot spot
+BGD.5.5.5.15_1,Nawabganj,Shibganj,Shyampur,Union,184.0,105.95,178.0,295.1,189.15,0.151,0,0.179,Low,not a hot spot
+BGD.5.5.5.16_1,Nawabganj,Shibganj,Uzirpur,Union,116.0,31.0,114.0,291.0,260.0,0.597,7,0.258,Moderate,probable hot spot
+BGD.5.6.1.1_1,Pabna,Atgharia,Atgharia Paurashava,Paurashava,167.0,64.0,158.0,287.15,223.15,0.344,0,0.194,Low,not a hot spot
+BGD.5.6.1.2_1,Pabna,Atgharia,Chandba,Union,321.0,244.0,316.0,379.0,135.0,0.0,0,0.104,Low,not a hot spot
+BGD.5.6.1.3_1,Pabna,Atgharia,Debottar,Union,197.0,117.95,189.0,275.0,157.05,0.087,0,0.171,Low,not a hot spot
+BGD.5.6.1.4_1,Pabna,Atgharia,Ekdanta,Union,50.0,20.95,63.0,104.0,83.05,1.0,9,0.362,High,robust hot spot
+BGD.5.6.1.5_1,Pabna,Atgharia,Lakshmipur,Union,148.0,86.0,157.0,245.0,159.0,0.263,2,0.215,Moderate,not a hot spot
+BGD.5.6.1.6_1,Pabna,Atgharia,Majh Para,Union,401.0,310.0,368.0,431.05,121.05,0.0,0,0.077,Very low,not a hot spot
+BGD.5.6.2.1_1,Pabna,Bera,Bera Paurashava,Paurashava,88.0,48.95,82.0,141.0,92.05,0.918,9,0.294,Moderate,robust hot spot
+BGD.5.6.2.2_1,Pabna,Bera,Chakla,Union,195.0,57.0,162.0,442.1,385.1,0.335,3,0.174,Low,not a hot spot
+BGD.5.6.2.3_1,Pabna,Bera,Dhalar Char,Union,174.0,118.95,189.0,292.05,173.1,0.1,1,0.188,Low,not a hot spot
+BGD.5.6.2.4_1,Pabna,Bera,Haturia Nakalia,Union,56.0,37.0,69.0,122.0,85.0,0.963,9,0.357,High,robust hot spot
+BGD.5.6.2.5_1,Pabna,Bera,Jatsakhni,Union,28.0,7.0,46.0,98.0,91.0,0.999,9,0.412,High,robust hot spot
+BGD.5.6.2.6_1,Pabna,Bera,Kytola,Union,78.0,56.0,96.0,155.05,99.05,0.855,9,0.31,Moderate,probable hot spot
+BGD.5.6.2.7_1,Pabna,Bera,Masundia,Union,118.0,52.95,125.0,210.0,157.05,0.561,6,0.257,Moderate,probable hot spot
+BGD.5.6.2.8_1,Pabna,Bera,Nutan Bharenga,Union,26.0,4.0,40.0,119.05,115.05,0.968,9,0.427,High,robust hot spot
+BGD.5.6.2.9_1,Pabna,Bera,Puran Bharenga,Union,58.0,13.0,68.0,163.0,150.0,0.871,6,0.353,High,probable hot spot
+BGD.5.6.2.10_1,Pabna,Bera,Ruppur,Union,131.0,56.9,138.0,247.05,190.15,0.429,5,0.238,Moderate,probable hot spot
+BGD.5.6.3.1_1,Pabna,Bhangura,Ashta Manisha,Union,500.0,424.95,487.0,553.0,128.05,0.0,0,0.047,Very low,not a hot spot
+BGD.5.6.3.2_1,Pabna,Bhangura,Bhangura,Union,303.0,247.95,326.0,416.0,168.05,0.0,0,0.111,Low,not a hot spot
+BGD.5.6.3.3_1,Pabna,Bhangura,Bhangura Paurashava,Paurashava,283.0,134.0,226.0,357.0,223.0,0.046,0,0.121,Low,not a hot spot
+BGD.5.6.3.4_1,Pabna,Bhangura,Dil Pasar,Union,558.0,515.95,571.0,612.0,96.05,0.0,0,0.032,Very low,not a hot spot
+BGD.5.6.3.5_1,Pabna,Bhangura,Khan Marich,Union,562.0,512.0,574.0,616.0,104.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.6.3.6_1,Pabna,Bhangura,Munotosh,Union,188.0,142.95,206.0,282.05,139.1,0.028,0,0.177,Low,not a hot spot
+BGD.5.6.3.7_1,Pabna,Bhangura,Parbhanguria,Union,220.0,188.0,244.0,315.0,127.0,0.0,0,0.154,Low,not a hot spot
+BGD.5.6.4.1_1,Pabna,Chatmohar,Bilchalan,Union,218.0,169.0,226.0,280.0,111.0,0.001,0,0.154,Low,not a hot spot
+BGD.5.6.4.2_1,Pabna,Chatmohar,Chatmohar Paurashava,Paurashava,550.0,108.0,319.0,631.05,523.05,0.094,0,0.034,Very low,not a hot spot
+BGD.5.6.4.3_1,Pabna,Chatmohar,Chhaikhola,Union,142.0,99.0,152.0,195.0,96.0,0.253,2,0.219,Moderate,not a hot spot
+BGD.5.6.4.4_1,Pabna,Chatmohar,Danthia Bamangram,Union,160.0,97.0,164.0,269.0,172.0,0.241,3,0.199,Low,not a hot spot
+BGD.5.6.4.5_1,Pabna,Chatmohar,Failjana,Union,106.0,67.95,119.0,165.0,97.05,0.651,8,0.272,Moderate,probable hot spot
+BGD.5.6.4.6_1,Pabna,Chatmohar,Gunaigachha,Union,322.0,211.0,287.5,398.05,187.05,0.0,0,0.104,Low,not a hot spot
+BGD.5.6.4.7_1,Pabna,Chatmohar,Handial,Union,554.0,472.95,551.0,603.0,130.05,0.0,0,0.033,Very low,not a hot spot
+BGD.5.6.4.8_1,Pabna,Chatmohar,Haripur,Union,219.0,162.0,247.0,334.05,172.05,0.004,3,0.154,Low,not a hot spot
+BGD.5.6.4.9_1,Pabna,Chatmohar,Mothurapur,Union,403.0,237.0,336.0,478.0,241.0,0.0,0,0.077,Very low,not a hot spot
+BGD.5.6.4.10_1,Pabna,Chatmohar,Mulgram,Union,114.0,88.0,123.5,158.0,70.0,0.63,7,0.259,Moderate,probable hot spot
+BGD.5.6.4.11_1,Pabna,Chatmohar,Nimaichara,Union,449.0,353.95,442.0,522.0,168.05,0.0,0,0.061,Very low,not a hot spot
+BGD.5.6.4.12_1,Pabna,Chatmohar,Parshadanga,Union,168.0,144.0,190.0,246.0,102.0,0.008,3,0.193,Low,not a hot spot
+BGD.5.6.5.1_1,Pabna,Faridpur,Banwarinagar,Union,233.0,175.0,243.0,329.0,154.0,0.0,0,0.148,Low,not a hot spot
+BGD.5.6.5.2_1,Pabna,Faridpur,Bri-lahiribari,Union,387.0,322.0,395.0,467.0,145.0,0.0,0,0.081,Very low,not a hot spot
+BGD.5.6.5.3_1,Pabna,Faridpur,Demra,Union,276.0,185.95,246.0,328.0,142.05,0.0,0,0.125,Low,not a hot spot
+BGD.5.6.5.4_1,Pabna,Faridpur,Faridpur,Union,244.0,191.0,259.0,355.0,164.0,0.0,0,0.14,Low,not a hot spot
+BGD.5.6.5.5_1,Pabna,Faridpur,Faridpur Paurashava,Paurashava,312.0,154.0,251.0,401.1,247.1,0.015,0,0.109,Low,not a hot spot
+BGD.5.6.5.6_1,Pabna,Faridpur,Hadal,Union,140.0,126.0,162.0,218.0,92.0,0.086,3,0.221,Moderate,not a hot spot
+BGD.5.6.5.7_1,Pabna,Faridpur,Pungali,Union,393.0,340.95,412.0,475.0,134.05,0.0,0,0.079,Very low,not a hot spot
+BGD.5.6.6.1_1,Pabna,Ishwardi,Dashuria,Union,263.0,218.0,258.0,302.1,84.1,0.0,0,0.127,Low,not a hot spot
+BGD.5.6.6.2_1,Pabna,Ishwardi,Ishwardi Paurashava,Paurashava,135.0,40.0,92.0,224.1,184.1,0.728,4,0.234,Moderate,probable hot spot
+BGD.5.6.6.3_1,Pabna,Ishwardi,Lakshmikundi,Union,138.0,58.0,144.0,249.05,191.05,0.397,4,0.225,Moderate,not a hot spot
+BGD.5.6.6.4_1,Pabna,Ishwardi,Muladuli,Union,190.0,143.95,187.0,248.05,104.1,0.01,0,0.176,Low,not a hot spot
+BGD.5.6.6.5_1,Pabna,Ishwardi,Pakshi,Union,159.0,45.0,121.0,341.0,296.0,0.539,3,0.2,Low,probable hot spot
+BGD.5.6.6.6_1,Pabna,Ishwardi,Sahapur,Union,36.0,23.0,47.0,108.0,85.0,0.991,9,0.388,High,robust hot spot
+BGD.5.6.6.7_1,Pabna,Ishwardi,Sara,Union,66.0,20.95,55.0,177.0,156.05,0.883,9,0.332,High,probable hot spot
+BGD.5.6.6.8_1,Pabna,Ishwardi,Silimpur,Union,265.0,95.0,180.0,335.1,240.1,0.205,0,0.127,Low,not a hot spot
+BGD.5.6.7.1_1,Pabna,Pabna Sadar,Ataikola,Union,14.0,5.0,29.0,51.0,46.0,1.0,9,0.48,High,robust hot spot
+BGD.5.6.7.2_1,Pabna,Pabna Sadar,Bharara,Union,121.0,68.0,118.0,193.0,125.0,0.622,9,0.254,Moderate,probable hot spot
+BGD.5.6.7.3_1,Pabna,Pabna Sadar,Char Tarapur,Union,133.0,36.0,110.0,211.0,175.0,0.639,3,0.238,Moderate,probable hot spot
+BGD.5.6.7.4_1,Pabna,Pabna Sadar,Dapunia,Union,207.0,168.0,214.0,270.05,102.05,0.0,0,0.161,Low,not a hot spot
+BGD.5.6.7.5_1,Pabna,Pabna Sadar,Dogachhi,Union,86.0,50.0,77.0,115.0,65.0,0.988,8,0.298,Moderate,robust hot spot
+BGD.5.6.7.6_1,Pabna,Pabna Sadar,Gayeshpur,Union,72.0,46.0,74.0,102.0,56.0,1.0,9,0.321,Moderate,robust hot spot
+BGD.5.6.7.7_1,Pabna,Pabna Sadar,Hemayetpur,Union,18.0,9.0,33.0,55.0,46.0,1.0,9,0.452,High,robust hot spot
+BGD.5.6.7.8_1,Pabna,Pabna Sadar,Malanchi,Union,158.0,101.0,140.0,188.0,87.0,0.331,0,0.203,Moderate,not a hot spot
+BGD.5.6.7.9_1,Pabna,Pabna Sadar,Maligachha,Union,136.0,87.0,141.0,215.05,128.05,0.381,3,0.233,Moderate,not a hot spot
+BGD.5.6.7.10_1,Pabna,Pabna Sadar,Pabna Paurashava,Paurashava,41.0,17.0,24.0,160.15,143.15,0.915,9,0.375,High,robust hot spot
+BGD.5.6.7.11_1,Pabna,Pabna Sadar,Sadullahpur,Union,16.0,8.0,33.0,55.05,47.05,1.0,9,0.453,High,robust hot spot
+BGD.5.6.8.1_1,Pabna,Santhia,Ataikola,Union,93.0,52.0,80.0,108.0,56.0,0.999,9,0.29,Moderate,robust hot spot
+BGD.5.6.8.2_1,Pabna,Santhia,Bhulbaria,Union,25.0,11.0,42.0,79.05,68.05,1.0,9,0.428,High,robust hot spot
+BGD.5.6.8.3_1,Pabna,Santhia,Dhopadaha,Union,91.0,40.0,90.0,123.0,83.0,0.988,9,0.291,Moderate,robust hot spot
+BGD.5.6.8.4_1,Pabna,Santhia,Dhulauri,Union,53.0,14.0,62.0,104.0,90.0,1.0,9,0.359,High,robust hot spot
+BGD.5.6.8.5_1,Pabna,Santhia,Gaurigram,Union,82.0,39.95,91.0,167.0,127.05,0.793,9,0.304,Moderate,probable hot spot
+BGD.5.6.8.6_1,Pabna,Santhia,Karanja,Union,90.0,49.0,92.0,134.05,85.05,0.926,8,0.292,Moderate,robust hot spot
+BGD.5.6.8.7_1,Pabna,Santhia,Kashinathpur,Union,60.0,23.0,63.0,112.0,89.0,0.997,9,0.345,High,robust hot spot
+BGD.5.6.8.8_1,Pabna,Santhia,Khatu Para,Union,112.0,69.0,111.0,143.0,74.0,0.84,7,0.265,Moderate,probable hot spot
+BGD.5.6.8.9_1,Pabna,Santhia,Nagdemra,Union,117.0,72.0,115.0,198.0,126.0,0.644,7,0.257,Moderate,probable hot spot
+BGD.5.6.8.10_1,Pabna,Santhia,Nandanpur,Union,143.0,128.0,155.0,179.0,51.0,0.07,0,0.219,Moderate,not a hot spot
+BGD.5.6.8.11_1,Pabna,Santhia,Santhia Paurashava,Paurashava,55.0,23.0,55.0,97.0,74.0,0.999,9,0.358,High,robust hot spot
+BGD.5.6.9.1_1,Pabna,Sujanagar,Ahammedpur,Union,61.0,25.0,71.0,121.0,96.0,0.977,9,0.344,High,robust hot spot
+BGD.5.6.9.2_1,Pabna,Sujanagar,Dulai,Union,84.0,40.0,79.0,104.0,64.0,1.0,9,0.301,Moderate,robust hot spot
+BGD.5.6.9.3_1,Pabna,Sujanagar,Hatkhali,Union,165.0,71.95,170.0,291.05,219.1,0.242,0,0.196,Low,not a hot spot
+BGD.5.6.9.4_1,Pabna,Sujanagar,Manikhat,Union,87.0,22.0,70.0,167.05,145.05,0.871,6,0.295,Moderate,probable hot spot
+BGD.5.6.9.5_1,Pabna,Sujanagar,Nazirganj,Union,166.0,71.0,158.0,347.0,276.0,0.329,1,0.196,Low,not a hot spot
+BGD.5.6.9.6_1,Pabna,Sujanagar,Raninagar,Union,235.0,162.9,255.0,342.0,179.1,0.014,0,0.147,Low,not a hot spot
+BGD.5.6.9.7_1,Pabna,Sujanagar,Sagarkandi,Union,43.0,20.95,62.0,103.05,82.1,0.997,9,0.372,High,robust hot spot
+BGD.5.6.9.8_1,Pabna,Sujanagar,Satbaria,Union,150.0,69.0,140.0,284.05,215.05,0.418,1,0.21,Moderate,not a hot spot
+BGD.5.6.9.9_1,Pabna,Sujanagar,Sujanagar,Union,100.0,31.95,79.0,144.0,112.05,0.915,9,0.283,Moderate,robust hot spot
+BGD.5.6.9.10_1,Pabna,Sujanagar,Sujanagar Paurashava,Paurashava,27.0,12.0,33.0,56.0,44.0,1.0,9,0.424,High,robust hot spot
+BGD.5.6.9.11_1,Pabna,Sujanagar,Tantibanda,Union,129.0,35.0,101.0,161.0,126.0,0.792,9,0.242,Moderate,probable hot spot
+BGD.5.7.1.1_1,Rajshahi,Bagha,Arani,Union,108.0,68.0,127.0,209.0,141.0,0.534,5,0.268,Moderate,probable hot spot
+BGD.5.7.1.2_1,Rajshahi,Bagha,Arani Paurashava,Paurashava,38.0,15.0,50.0,96.05,81.05,1.0,9,0.383,High,robust hot spot
+BGD.5.7.1.3_1,Rajshahi,Bagha,Bagha Paurashava,Paurashava,33.0,9.95,46.0,110.1,100.15,0.986,9,0.393,High,robust hot spot
+BGD.5.7.1.4_1,Rajshahi,Bagha,Bajubagha,Union,407.0,267.95,363.0,463.0,195.05,0.0,0,0.076,Very low,not a hot spot
+BGD.5.7.1.5_1,Rajshahi,Bagha,Bausa,Union,124.0,90.0,146.0,205.0,115.0,0.347,5,0.248,Moderate,probable hot spot
+BGD.5.7.1.6_1,Rajshahi,Bagha,Gargari,Union,102.0,41.0,105.0,179.0,138.0,0.745,6,0.281,Moderate,probable hot spot
+BGD.5.7.1.7_1,Rajshahi,Bagha,Manigram,Union,103.0,58.0,110.0,173.0,115.0,0.706,6,0.279,Moderate,probable hot spot
+BGD.5.7.1.8_1,Rajshahi,Bagha,Pakuria,Union,122.0,54.0,124.5,200.05,146.05,0.556,6,0.25,Moderate,probable hot spot
+BGD.5.7.2.1_1,Rajshahi,Baghmara,Auch Para,Union,278.0,226.0,300.5,378.0,152.0,0.0,0,0.125,Low,not a hot spot
+BGD.5.7.2.2_1,Rajshahi,Baghmara,Bara Bihanali,Union,339.0,286.0,383.0,454.0,168.0,0.0,0,0.095,Low,not a hot spot
+BGD.5.7.2.3_1,Rajshahi,Baghmara,Basu Para,Union,317.0,243.95,345.0,468.0,224.05,0.0,0,0.104,Low,not a hot spot
+BGD.5.7.2.4_1,Rajshahi,Baghmara,Bhabanigonj Paurashava,Paurashava,242.0,153.0,265.0,374.05,221.05,0.023,0,0.141,Low,not a hot spot
+BGD.5.7.2.5_1,Rajshahi,Baghmara,Dwippur,Union,365.0,293.0,411.0,494.0,201.0,0.0,0,0.088,Very low,not a hot spot
+BGD.5.7.2.6_1,Rajshahi,Baghmara,Ganipur,Union,163.0,128.95,184.0,267.0,138.05,0.061,0,0.197,Low,not a hot spot
+BGD.5.7.2.7_1,Rajshahi,Baghmara,Goalkandi,Union,205.0,168.0,248.0,336.0,168.0,0.0,0,0.163,Low,not a hot spot
+BGD.5.7.2.8_1,Rajshahi,Baghmara,Gobinda Para,Union,324.0,263.0,372.0,474.05,211.05,0.0,0,0.103,Low,not a hot spot
+BGD.5.7.2.9_1,Rajshahi,Baghmara,Hamir Kutsha,Union,252.0,212.95,280.0,372.0,159.05,0.0,0,0.134,Low,not a hot spot
+BGD.5.7.2.10_1,Rajshahi,Baghmara,Jhikra,Union,350.0,253.95,367.0,466.05,212.1,0.0,0,0.091,Very low,not a hot spot
+BGD.5.7.2.11_1,Rajshahi,Baghmara,Jogi Para,Union,282.0,254.95,306.0,371.0,116.05,0.0,0,0.121,Low,not a hot spot
+BGD.5.7.2.12_1,Rajshahi,Baghmara,Kachhari Kayali Para,Union,360.0,293.0,408.0,497.0,204.0,0.0,0,0.088,Very low,not a hot spot
+BGD.5.7.2.13_1,Rajshahi,Baghmara,Maria,Union,239.0,179.0,268.0,363.05,184.05,0.002,0,0.144,Low,not a hot spot
+BGD.5.7.2.14_1,Rajshahi,Baghmara,Nardas,Union,296.0,236.0,345.0,442.0,206.0,0.0,0,0.114,Low,not a hot spot
+BGD.5.7.2.15_1,Rajshahi,Baghmara,Sonadanga,Union,319.0,241.0,357.0,459.05,218.05,0.0,0,0.104,Low,not a hot spot
+BGD.5.7.2.16_1,Rajshahi,Baghmara,Sreepur,Union,228.0,174.0,249.0,344.0,170.0,0.009,0,0.151,Low,not a hot spot
+BGD.5.7.2.17_1,Rajshahi,Baghmara,Subhadanga,Union,327.0,244.95,341.0,441.0,196.05,0.0,0,0.101,Low,not a hot spot
+BGD.5.7.2.18_1,Rajshahi,Baghmara,Tahirpur Paurashava,Paurashava,192.0,117.95,203.0,272.05,154.1,0.082,0,0.174,Low,not a hot spot
+BGD.5.7.3.1_1,Rajshahi,Boalia,Ward No-08,Ward,153.0,13.0,46.0,587.05,574.05,0.629,5,0.208,Moderate,probable hot spot
+BGD.5.7.3.2_1,Rajshahi,Boalia,Ward No-09,Ward,4.0,2.0,8.0,166.15,164.15,0.932,9,0.65,Very high,robust hot spot
+BGD.5.7.3.3_1,Rajshahi,Boalia,Ward No-10 (part),Ward,9.0,3.0,7.0,202.0,199.0,0.908,9,0.568,Very high,robust hot spot
+BGD.5.7.3.4_1,Rajshahi,Boalia,Ward No-11,Ward,1.0,1.0,1.0,71.15,70.15,0.975,9,1.0,Very high,robust hot spot
+BGD.5.7.3.5_1,Rajshahi,Boalia,Ward No-12,Ward,3.0,2.0,6.0,128.2,126.2,0.95,9,0.677,Very high,robust hot spot
+BGD.5.7.3.6_1,Rajshahi,Boalia,Ward No-13,Ward,2.0,2.0,3.0,101.25,99.25,0.961,9,0.683,Very high,robust hot spot
+BGD.5.7.3.7_1,Rajshahi,Boalia,Ward No-14,Ward,46.0,11.0,23.0,319.35,308.35,0.81,9,0.371,High,probable hot spot
+BGD.5.7.3.8_1,Rajshahi,Boalia,Ward No-15,Ward,64.0,9.0,21.5,355.2,346.2,0.767,9,0.332,High,probable hot spot
+BGD.5.7.3.9_1,Rajshahi,Boalia,Ward No-16,Ward,176.0,15.0,66.0,468.25,453.25,0.655,5,0.186,Low,probable hot spot
+BGD.5.7.3.10_1,Rajshahi,Boalia,Ward No-18 (part),Ward,6.0,2.0,8.0,57.0,55.0,0.989,9,0.615,Very high,robust hot spot
+BGD.5.7.3.11_1,Rajshahi,Boalia,Ward No-19,Ward,5.0,1.0,10.0,34.0,33.0,0.998,9,0.619,Very high,robust hot spot
+BGD.5.7.3.12_1,Rajshahi,Boalia,Ward No-20,Ward,52.0,6.0,17.0,346.1,340.1,0.798,9,0.36,High,probable hot spot
+BGD.5.7.3.13_1,Rajshahi,Boalia,Ward No-21,Ward,179.0,12.0,42.0,506.1,494.1,0.678,7,0.185,Low,probable hot spot
+BGD.5.7.3.14_1,Rajshahi,Boalia,Ward No-22,Ward,287.0,19.0,112.5,643.0,624.0,0.525,5,0.119,Low,probable hot spot
+BGD.5.7.3.15_1,Rajshahi,Boalia,Ward No-23,Ward,216.0,26.0,92.0,549.5,523.5,0.582,5,0.155,Low,probable hot spot
+BGD.5.7.3.16_1,Rajshahi,Boalia,Ward No-24,Ward,40.0,10.0,25.0,156.15,146.15,0.914,9,0.379,High,robust hot spot
+BGD.5.7.3.17_1,Rajshahi,Boalia,Ward No-25,Ward,19.0,10.0,16.0,191.1,181.1,0.893,9,0.451,High,probable hot spot
+BGD.5.7.3.18_1,Rajshahi,Boalia,Ward No-26,Ward,79.0,27.0,50.0,252.1,225.1,0.814,9,0.31,Moderate,probable hot spot
+BGD.5.7.3.19_1,Rajshahi,Boalia,Ward No-27,Ward,37.0,10.0,28.0,271.0,261.0,0.821,9,0.387,High,probable hot spot
+BGD.5.7.4.1_1,Rajshahi,Charghat,Bhaya Lakshmipur,Union,310.0,198.0,277.0,371.05,173.05,0.0,0,0.109,Low,not a hot spot
+BGD.5.7.4.2_1,Rajshahi,Charghat,Charghat,Union,269.0,186.95,244.0,325.0,138.05,0.0,0,0.126,Low,not a hot spot
+BGD.5.7.4.3_1,Rajshahi,Charghat,Charghat Paurashava,Paurashava,264.0,146.0,238.5,335.0,189.0,0.016,0,0.127,Low,not a hot spot
+BGD.5.7.4.4_1,Rajshahi,Charghat,Nimpara,Union,147.0,102.0,148.5,199.0,97.0,0.259,2,0.216,Moderate,not a hot spot
+BGD.5.7.4.5_1,Rajshahi,Charghat,Salua,Union,183.0,131.0,176.0,224.05,93.05,0.048,0,0.18,Low,not a hot spot
+BGD.5.7.4.6_1,Rajshahi,Charghat,Sardah,Union,210.0,109.95,183.0,280.0,170.05,0.139,0,0.16,Low,not a hot spot
+BGD.5.7.4.7_1,Rajshahi,Charghat,Yusufpur,Union,208.0,103.0,180.5,311.1,208.1,0.181,0,0.161,Low,not a hot spot
+BGD.5.7.5.1_1,Rajshahi,Durgapur,Deluabari,Union,300.0,196.95,304.0,453.0,256.05,0.001,0,0.112,Low,not a hot spot
+BGD.5.7.5.2_1,Rajshahi,Durgapur,Dharmapur (Pananagar),Union,348.0,253.0,351.0,443.05,190.05,0.0,0,0.092,Very low,not a hot spot
+BGD.5.7.5.3_1,Rajshahi,Durgapur,Durgapur Paurashava,Paurashava,173.0,119.0,185.0,253.05,134.05,0.082,0,0.188,Low,not a hot spot
+BGD.5.7.5.4_1,Rajshahi,Durgapur,Jhaluka,Union,225.0,161.0,236.0,349.05,188.05,0.003,0,0.152,Low,not a hot spot
+BGD.5.7.5.5_1,Rajshahi,Durgapur,Joynagar,Union,231.0,117.9,221.0,372.1,254.2,0.081,0,0.15,Low,not a hot spot
+BGD.5.7.5.6_1,Rajshahi,Durgapur,Kismat Gankair,Union,316.0,229.95,328.0,425.0,195.05,0.0,0,0.104,Low,not a hot spot
+BGD.5.7.5.7_1,Rajshahi,Durgapur,Maria,Union,254.0,183.0,260.0,337.0,154.0,0.0,0,0.133,Low,not a hot spot
+BGD.5.7.5.8_1,Rajshahi,Durgapur,Noapara,Union,248.0,160.0,268.5,370.05,210.05,0.014,0,0.136,Low,not a hot spot
+BGD.5.7.6.1_1,Rajshahi,Godagari,Basudebpur,Union,171.0,122.95,195.0,305.05,182.1,0.082,3,0.189,Low,not a hot spot
+BGD.5.7.6.2_1,Rajshahi,Godagari,Char Ashariadaha,Union,59.0,20.0,93.0,180.0,160.0,0.759,7,0.349,High,probable hot spot
+BGD.5.7.6.3_1,Rajshahi,Godagari,Deopara,Union,164.0,153.0,192.0,233.05,80.05,0.009,0,0.197,Low,not a hot spot
+BGD.5.7.6.4_1,Rajshahi,Godagari,Godagari,Union,69.0,53.95,87.0,142.05,88.1,0.913,9,0.328,High,robust hot spot
+BGD.5.7.6.5_1,Rajshahi,Godagari,Godagari Paurashava,Paurashava,130.0,77.0,130.0,253.15,176.15,0.508,5,0.239,Moderate,probable hot spot
+BGD.5.7.6.6_1,Rajshahi,Godagari,Gogram,Union,169.0,122.0,193.0,277.0,155.0,0.072,0,0.193,Low,not a hot spot
+BGD.5.7.6.7_1,Rajshahi,Godagari,Kakanhat Paurashava,Paurashava,65.0,30.0,88.0,138.0,108.0,0.904,9,0.332,High,robust hot spot
+BGD.5.7.6.8_1,Rajshahi,Godagari,Matikata,Union,63.0,39.0,78.0,135.05,96.05,0.929,9,0.336,High,robust hot spot
+BGD.5.7.6.9_1,Rajshahi,Godagari,Mohanpur,Union,92.0,55.95,119.0,179.05,123.1,0.618,9,0.291,Moderate,probable hot spot
+BGD.5.7.6.10_1,Rajshahi,Godagari,Pakri,Union,35.0,13.0,68.0,146.0,133.0,0.907,9,0.392,High,robust hot spot
+BGD.5.7.6.11_1,Rajshahi,Godagari,Rishikul,Union,194.0,168.0,240.5,314.05,146.05,0.001,0,0.174,Low,not a hot spot
+BGD.5.7.7.1_1,Rajshahi,Matihar,Ward No-28,Ward,21.0,16.0,24.0,118.05,102.05,0.965,9,0.44,High,robust hot spot
+BGD.5.7.7.2_1,Rajshahi,Matihar,Ward No-29,Ward,120.0,42.0,93.0,202.0,160.0,0.772,9,0.255,Moderate,probable hot spot
+BGD.5.7.7.3_1,Rajshahi,Matihar,Ward No-30,Ward,8.0,5.0,18.0,103.1,98.1,0.963,9,0.58,Very high,robust hot spot
+BGD.5.7.8.1_1,Rajshahi,Mohanpur,Bakshimail,Union,202.0,145.0,210.5,309.2,164.2,0.009,0,0.167,Low,not a hot spot
+BGD.5.7.8.2_1,Rajshahi,Mohanpur,Dhurail,Union,196.0,145.0,225.0,320.0,175.0,0.004,0,0.171,Low,not a hot spot
+BGD.5.7.8.3_1,Rajshahi,Mohanpur,Ghasigram,Union,345.0,269.0,340.0,452.0,183.0,0.0,0,0.093,Very low,not a hot spot
+BGD.5.7.8.4_1,Rajshahi,Mohanpur,Jahanabad,Union,275.0,209.95,273.0,334.05,124.1,0.0,0,0.125,Low,not a hot spot
+BGD.5.7.8.5_1,Rajshahi,Mohanpur,Kesharhat Paurashava,Paurashava,308.0,233.0,319.0,392.05,159.05,0.0,0,0.109,Low,not a hot spot
+BGD.5.7.8.6_1,Rajshahi,Mohanpur,Maugachhi,Union,109.0,46.0,113.0,189.0,143.0,0.651,5,0.267,Moderate,probable hot spot
+BGD.5.7.8.7_1,Rajshahi,Mohanpur,Royghati,Union,395.0,345.0,397.0,461.0,116.0,0.0,0,0.079,Very low,not a hot spot
+BGD.5.7.9.1_1,Rajshahi,Paba,Baragachhi,Union,149.0,59.0,147.0,256.05,197.05,0.395,0,0.214,Moderate,not a hot spot
+BGD.5.7.9.2_1,Rajshahi,Paba,Damkur,Union,97.0,63.0,95.0,134.0,71.0,0.931,8,0.287,Moderate,robust hot spot
+BGD.5.7.9.3_1,Rajshahi,Paba,Darshan Para,Union,307.0,251.0,318.0,392.0,141.0,0.0,0,0.11,Low,not a hot spot
+BGD.5.7.9.4_1,Rajshahi,Paba,Haragram,Union,98.0,37.0,75.0,163.0,126.0,0.865,9,0.284,Moderate,probable hot spot
+BGD.5.7.9.5_1,Rajshahi,Paba,Harian,Union,137.0,39.0,137.5,292.1,253.1,0.455,2,0.226,Moderate,not a hot spot
+BGD.5.7.9.6_1,Rajshahi,Paba,Haripur,Union,23.0,9.0,38.0,88.0,79.0,0.993,9,0.433,High,robust hot spot
+BGD.5.7.9.7_1,Rajshahi,Paba,Hujuri Para,Union,291.0,203.0,261.0,349.0,146.0,0.0,0,0.117,Low,not a hot spot
+BGD.5.7.9.8_1,Rajshahi,Paba,Katakhali Paurashava,Paurashava,81.0,40.0,70.0,127.0,87.0,0.958,9,0.307,Moderate,robust hot spot
+BGD.5.7.9.9_1,Rajshahi,Paba,Noahata Paurashava,Paurashava,99.0,54.0,88.0,137.0,83.0,0.924,6,0.284,Moderate,probable hot spot
+BGD.5.7.9.10_1,Rajshahi,Paba,Parila,Union,240.0,145.95,208.5,311.0,165.05,0.013,0,0.142,Low,not a hot spot
+BGD.5.7.10.1_1,Rajshahi,Puthia,Baneshwar,Union,229.0,157.0,203.0,254.0,97.0,0.004,0,0.15,Low,not a hot spot
+BGD.5.7.10.2_1,Rajshahi,Puthia,Belpukuria,Union,191.0,111.0,173.0,255.0,144.0,0.154,0,0.176,Low,not a hot spot
+BGD.5.7.10.3_1,Rajshahi,Puthia,Bhalukgachhi,Union,356.0,240.0,330.0,413.05,173.05,0.0,0,0.089,Very low,not a hot spot
+BGD.5.7.10.4_1,Rajshahi,Puthia,Jeopara,Union,247.0,176.0,249.0,355.0,179.0,0.0,0,0.137,Low,not a hot spot
+BGD.5.7.10.5_1,Rajshahi,Puthia,Puthia,Union,489.0,299.0,408.5,525.05,226.05,0.0,0,0.051,Very low,not a hot spot
+BGD.5.7.10.6_1,Rajshahi,Puthia,Puthia Paurashava,Paurashava,577.0,249.95,386.0,560.05,310.1,0.0,0,0.027,Very low,not a hot spot
+BGD.5.7.10.7_1,Rajshahi,Puthia,Silmaria,Union,385.0,293.0,374.0,442.0,149.0,0.0,0,0.081,Very low,not a hot spot
+BGD.5.7.11.1_1,Rajshahi,Rajpara,Ward No-01,Ward,22.0,12.0,26.0,117.05,105.05,0.964,9,0.435,High,robust hot spot
+BGD.5.7.11.2_1,Rajshahi,Rajpara,Ward No-03,Ward,10.0,2.0,10.0,169.1,167.1,0.926,9,0.526,Very high,robust hot spot
+BGD.5.7.11.3_1,Rajshahi,Rajpara,Ward No-05,Ward,49.0,6.0,19.0,319.05,313.05,0.811,9,0.363,High,probable hot spot
+BGD.5.7.11.4_1,Rajshahi,Rajpara,Ward No-06,Ward,7.0,3.0,7.0,107.05,104.05,0.966,9,0.586,Very high,robust hot spot
+BGD.5.7.11.5_1,Rajshahi,Rajpara,Ward No-07,Ward,73.0,25.0,51.0,299.25,274.25,0.754,9,0.316,Moderate,probable hot spot
+BGD.5.7.11.6_1,Rajshahi,Rajpara,Ward No-10 (part),Ward,17.0,4.0,15.0,268.25,264.25,0.868,9,0.453,High,probable hot spot
+BGD.5.7.12.1_1,Rajshahi,Shah Makhdum,Ward No-17,Ward,57.0,23.0,38.0,184.2,161.2,0.883,9,0.355,High,probable hot spot
+BGD.5.7.12.2_1,Rajshahi,Shah Makhdum,Ward No-18 (part),Ward,13.0,7.0,17.0,127.15,120.15,0.951,9,0.485,High,robust hot spot
+BGD.5.7.13.1_1,Rajshahi,Tanore,Badhair,Union,119.0,64.0,146.0,214.0,150.0,0.366,6,0.256,Moderate,probable hot spot
+BGD.5.7.13.2_1,Rajshahi,Tanore,Chanduria,Union,361.0,233.0,359.0,538.05,305.05,0.0,0,0.088,Very low,not a hot spot
+BGD.5.7.13.3_1,Rajshahi,Tanore,Kalma,Union,381.0,278.0,389.0,491.0,213.0,0.0,0,0.082,Very low,not a hot spot
+BGD.5.7.13.4_1,Rajshahi,Tanore,Kamargaon,Union,336.0,254.0,352.0,453.0,199.0,0.0,0,0.097,Low,not a hot spot
+BGD.5.7.13.5_1,Rajshahi,Tanore,Mundumala Paurashava,Paurashava,76.0,39.0,101.0,141.0,102.0,0.863,8,0.312,Moderate,probable hot spot
+BGD.5.7.13.6_1,Rajshahi,Tanore,Pachandar,Union,152.0,116.0,184.0,266.0,150.0,0.104,0,0.209,Moderate,not a hot spot
+BGD.5.7.13.7_1,Rajshahi,Tanore,Saranjai,Union,260.0,138.0,259.0,377.05,239.05,0.038,0,0.129,Low,not a hot spot
+BGD.5.7.13.8_1,Rajshahi,Tanore,Talanda,Union,224.0,132.0,234.0,340.1,208.1,0.048,0,0.152,Low,not a hot spot
+BGD.5.7.13.9_1,Rajshahi,Tanore,Tanore Paurashava,Paurashava,271.0,218.0,271.0,336.0,118.0,0.0,0,0.126,Low,not a hot spot
+BGD.5.8.1.1_1,Sirajganj,Belkuchi,Bara Dhul,Union,394.0,169.9,369.0,651.0,481.1,0.017,0,0.079,Very low,not a hot spot
+BGD.5.8.1.2_1,Sirajganj,Belkuchi,Belkuchi,Union,30.0,7.95,49.0,151.1,143.15,0.912,6,0.399,High,probable hot spot
+BGD.5.8.1.3_1,Sirajganj,Belkuchi,Belkuchi Paurashava,Paurashava,31.0,5.0,38.0,121.0,116.0,0.974,9,0.397,High,robust hot spot
+BGD.5.8.1.4_1,Sirajganj,Belkuchi,Bhangabari,Union,305.0,186.0,291.0,440.1,254.1,0.001,0,0.111,Low,not a hot spot
+BGD.5.8.1.5_1,Sirajganj,Belkuchi,Daulatpur,Union,139.0,61.0,139.0,259.0,198.0,0.444,3,0.222,Moderate,not a hot spot
+BGD.5.8.1.6_1,Sirajganj,Belkuchi,Dhukaria Bera,Union,245.0,186.0,271.0,381.05,195.05,0.0,0,0.138,Low,not a hot spot
+BGD.5.8.1.7_1,Sirajganj,Belkuchi,Rajapur,Union,101.0,65.95,109.0,156.0,90.05,0.764,8,0.282,Moderate,probable hot spot
+BGD.5.8.2.1_1,Sirajganj,Chauhali,Bagutia,Union,42.0,8.95,58.0,168.05,159.1,0.878,9,0.374,High,probable hot spot
+BGD.5.8.2.2_1,Sirajganj,Chauhali,Gharjan,Union,62.0,27.0,71.0,162.1,135.1,0.876,9,0.344,High,probable hot spot
+BGD.5.8.2.3_1,Sirajganj,Chauhali,Khas Kaulia,Union,83.0,43.95,99.0,204.0,160.05,0.753,9,0.302,Moderate,probable hot spot
+BGD.5.8.2.4_1,Sirajganj,Chauhali,Khas Pukuria,Union,85.0,59.0,111.0,206.0,147.0,0.694,9,0.3,Moderate,probable hot spot
+BGD.5.8.2.5_1,Sirajganj,Chauhali,Omarpur,Union,11.0,1.0,29.0,118.05,117.05,0.959,9,0.495,High,robust hot spot
+BGD.5.8.2.6_1,Sirajganj,Chauhali,Sadia Chandpur,Union,95.0,45.0,107.0,245.05,200.05,0.663,6,0.289,Moderate,probable hot spot
+BGD.5.8.2.7_1,Sirajganj,Chauhali,Sthal,Union,266.0,117.0,292.5,430.05,313.05,0.067,3,0.127,Low,not a hot spot
+BGD.5.8.3.1_1,Sirajganj,Kamarkhanda,Bhadraghat,Union,473.0,377.0,444.0,515.0,138.0,0.0,0,0.056,Very low,not a hot spot
+BGD.5.8.3.2_1,Sirajganj,Kamarkhanda,Jamtail,Union,543.0,413.0,508.0,592.0,179.0,0.0,0,0.035,Very low,not a hot spot
+BGD.5.8.3.3_1,Sirajganj,Kamarkhanda,Jhawail,Union,511.0,374.0,473.0,556.1,182.1,0.0,0,0.045,Very low,not a hot spot
+BGD.5.8.3.4_1,Sirajganj,Kamarkhanda,Roy Daulatpur,Union,461.0,344.95,445.0,532.05,187.1,0.0,0,0.06,Very low,not a hot spot
+BGD.5.8.4.1_1,Sirajganj,Kazipur,Chalitadanga,Union,468.0,437.0,485.0,518.0,81.0,0.0,0,0.058,Very low,not a hot spot
+BGD.5.8.4.2_1,Sirajganj,Kazipur,Char Girish,Union,472.0,319.95,456.5,556.05,236.1,0.0,0,0.057,Very low,not a hot spot
+BGD.5.8.4.3_1,Sirajganj,Kazipur,Gandail,Union,251.0,206.0,279.0,375.1,169.1,0.0,0,0.135,Low,not a hot spot
+BGD.5.8.4.4_1,Sirajganj,Kazipur,Kazipur,Union,313.0,188.95,329.0,525.0,336.05,0.001,0,0.109,Low,not a hot spot
+BGD.5.8.4.5_1,Sirajganj,Kazipur,Kazipur Paurashava,Paurashava,444.0,332.0,445.0,540.0,208.0,0.0,0,0.063,Very low,not a hot spot
+BGD.5.8.4.6_1,Sirajganj,Kazipur,Khas Rajbari,Union,512.0,315.0,496.0,579.05,264.05,0.0,0,0.045,Very low,not a hot spot
+BGD.5.8.4.7_1,Sirajganj,Kazipur,Maijbari,Union,115.0,48.0,120.0,230.05,182.05,0.582,5,0.258,Moderate,probable hot spot
+BGD.5.8.4.8_1,Sirajganj,Kazipur,Mansur Nagar,Union,400.0,311.95,403.5,504.0,192.05,0.0,0,0.078,Very low,not a hot spot
+BGD.5.8.4.9_1,Sirajganj,Kazipur,Natuar Para,Union,212.0,69.0,239.0,393.0,324.0,0.192,2,0.159,Low,not a hot spot
+BGD.5.8.4.10_1,Sirajganj,Kazipur,Nishchintapur,Union,357.0,200.0,382.0,505.0,305.0,0.002,0,0.089,Very low,not a hot spot
+BGD.5.8.4.11_1,Sirajganj,Kazipur,Sonamukhi,Union,435.0,389.0,448.0,509.0,120.0,0.0,0,0.066,Very low,not a hot spot
+BGD.5.8.4.12_1,Sirajganj,Kazipur,Subhagachha,Union,636.0,282.9,634.5,652.0,369.1,0.0,0,0.008,Very low,not a hot spot
+BGD.5.8.4.13_1,Sirajganj,Kazipur,Tekani,Union,482.0,215.0,487.0,571.0,356.0,0.002,0,0.054,Very low,not a hot spot
+BGD.5.8.5.1_1,Sirajganj,Royganj,Brahmagachha,Union,409.0,380.0,430.0,477.0,97.0,0.0,0,0.075,Very low,not a hot spot
+BGD.5.8.5.2_1,Sirajganj,Royganj,Chandaikona,Union,426.0,364.95,417.0,466.0,101.05,0.0,0,0.069,Very low,not a hot spot
+BGD.5.8.5.3_1,Sirajganj,Royganj,Dhamainagar,Union,589.0,586.0,604.0,615.05,29.05,0.0,0,0.022,Very low,not a hot spot
+BGD.5.8.5.4_1,Sirajganj,Royganj,Dhangara,Union,440.0,418.0,459.0,500.05,82.05,0.0,0,0.065,Very low,not a hot spot
+BGD.5.8.5.5_1,Sirajganj,Royganj,Dhubil,Union,567.0,531.0,568.0,594.0,63.0,0.0,0,0.03,Very low,not a hot spot
+BGD.5.8.5.6_1,Sirajganj,Royganj,Ghurka,Union,392.0,343.0,400.0,458.0,115.0,0.0,0,0.08,Very low,not a hot spot
+BGD.5.8.5.7_1,Sirajganj,Royganj,Nalka,Union,376.0,337.0,401.0,467.0,130.0,0.0,0,0.083,Very low,not a hot spot
+BGD.5.8.5.8_1,Sirajganj,Royganj,Pangashi,Union,504.0,459.0,509.0,570.0,111.0,0.0,0,0.046,Very low,not a hot spot
+BGD.5.8.5.9_1,Sirajganj,Royganj,Royganj Paurashava,Paurashava,323.0,237.0,315.0,421.0,184.0,0.0,0,0.103,Low,not a hot spot
+BGD.5.8.5.10_1,Sirajganj,Royganj,Sonakhara,Union,586.0,548.0,589.0,612.0,64.0,0.0,0,0.025,Very low,not a hot spot
+BGD.5.8.6.1_1,Sirajganj,Shahjadpur,Beltail,Union,281.0,225.0,303.0,407.0,182.0,0.0,0,0.123,Low,not a hot spot
+BGD.5.8.6.2_1,Sirajganj,Shahjadpur,Gala,Union,249.0,203.95,292.0,404.05,200.1,0.0,0,0.136,Low,not a hot spot
+BGD.5.8.6.3_1,Sirajganj,Shahjadpur,Garadaha,Union,255.0,221.0,276.0,352.0,131.0,0.0,0,0.132,Low,not a hot spot
+BGD.5.8.6.4_1,Sirajganj,Shahjadpur,Habibulla Nagar,Union,200.0,146.95,222.0,330.0,183.05,0.007,1,0.168,Low,not a hot spot
+BGD.5.8.6.5_1,Sirajganj,Shahjadpur,Jalalpur,Union,172.0,112.0,192.0,328.2,216.2,0.12,0,0.189,Low,not a hot spot
+BGD.5.8.6.6_1,Sirajganj,Shahjadpur,Kaijuri,Union,12.0,3.0,32.0,82.05,79.05,0.997,9,0.487,High,robust hot spot
+BGD.5.8.6.7_1,Sirajganj,Shahjadpur,Kayempur,Union,418.0,366.0,440.0,517.05,151.05,0.0,0,0.071,Very low,not a hot spot
+BGD.5.8.6.8_1,Sirajganj,Shahjadpur,Khukni,Union,123.0,58.95,126.0,213.0,154.05,0.537,5,0.249,Moderate,probable hot spot
+BGD.5.8.6.9_1,Sirajganj,Shahjadpur,Narnia,Union,329.0,278.0,347.5,427.0,149.0,0.0,0,0.101,Low,not a hot spot
+BGD.5.8.6.10_1,Sirajganj,Shahjadpur,Porjana,Union,279.0,205.0,283.0,393.05,188.05,0.0,0,0.124,Low,not a hot spot
+BGD.5.8.6.11_1,Sirajganj,Shahjadpur,Potajia,Union,284.0,236.95,307.0,414.0,177.05,0.0,0,0.12,Low,not a hot spot
+BGD.5.8.6.12_1,Sirajganj,Shahjadpur,Rupabati,Union,256.0,230.0,286.0,358.0,128.0,0.0,0,0.132,Low,not a hot spot
+BGD.5.8.6.13_1,Sirajganj,Shahjadpur,Shahjadpur Paurashava,Paurashava,221.0,155.95,212.0,318.1,162.15,0.001,0,0.153,Low,not a hot spot
+BGD.5.8.6.14_1,Sirajganj,Shahjadpur,Sonatani,Union,39.0,5.0,50.0,171.05,166.05,0.882,7,0.382,High,probable hot spot
+BGD.5.8.7.1_1,Sirajganj,Sirajganj Sadar,Baghbati,Union,302.0,242.9,325.0,427.05,184.15,0.0,0,0.111,Low,not a hot spot
+BGD.5.8.7.2_1,Sirajganj,Sirajganj Sadar,Bahuli,Union,384.0,323.0,402.0,490.05,167.05,0.0,0,0.081,Very low,not a hot spot
+BGD.5.8.7.3_1,Sirajganj,Sirajganj Sadar,Chhangachha,Union,405.0,308.95,415.0,518.05,209.1,0.0,0,0.076,Very low,not a hot spot
+BGD.5.8.7.4_1,Sirajganj,Sirajganj Sadar,Kalia Haripur,Union,74.0,38.0,76.0,185.05,147.05,0.844,6,0.316,Moderate,probable hot spot
+BGD.5.8.7.5_1,Sirajganj,Sirajganj Sadar,Kaoakola,Union,226.0,61.0,262.0,470.05,409.05,0.191,2,0.152,Low,not a hot spot
+BGD.5.8.7.6_1,Sirajganj,Sirajganj Sadar,Khoksabari,Union,211.0,160.95,227.0,314.05,153.1,0.0,0,0.16,Low,not a hot spot
+BGD.5.8.7.7_1,Sirajganj,Sirajganj Sadar,Mechhra,Union,320.0,122.0,350.0,465.05,343.05,0.063,2,0.104,Low,not a hot spot
+BGD.5.8.7.8_1,Sirajganj,Sirajganj Sadar,Ratankandi,Union,290.0,234.0,322.0,406.0,172.0,0.0,0,0.118,Low,not a hot spot
+BGD.5.8.7.9_1,Sirajganj,Sirajganj Sadar,Saidabad,Union,127.0,68.0,120.0,200.05,132.05,0.603,5,0.243,Moderate,probable hot spot
+BGD.5.8.7.10_1,Sirajganj,Sirajganj Sadar,Shialkul,Union,404.0,297.0,376.0,466.0,169.0,0.0,0,0.076,Very low,not a hot spot
+BGD.5.8.7.11_1,Sirajganj,Sirajganj Sadar,Sirajganj Paurashava,Paurashava,34.0,21.0,32.0,106.0,85.0,0.979,9,0.392,High,robust hot spot
+BGD.5.8.8.1_1,Sirajganj,Tarash,Baruhas,Union,627.0,617.0,630.0,638.0,21.0,0.0,0,0.011,Very low,not a hot spot
+BGD.5.8.8.2_1,Sirajganj,Tarash,Deshigram,Union,650.0,643.0,647.0,652.0,9.0,0.0,0,0.002,Very low,not a hot spot
+BGD.5.8.8.3_1,Sirajganj,Tarash,Madhainagar,Union,628.0,612.95,628.0,638.0,25.05,0.0,0,0.011,Very low,not a hot spot
+BGD.5.8.8.4_1,Sirajganj,Tarash,Magura Binod,Union,596.0,537.0,582.0,615.0,78.0,0.0,0,0.021,Very low,not a hot spot
+BGD.5.8.8.5_1,Sirajganj,Tarash,Naogaon,Union,474.0,430.0,487.0,535.0,105.0,0.0,0,0.056,Very low,not a hot spot
+BGD.5.8.8.6_1,Sirajganj,Tarash,Saguna,Union,576.0,538.0,570.0,597.0,59.0,0.0,0,0.027,Very low,not a hot spot
+BGD.5.8.8.7_1,Sirajganj,Tarash,Talam,Union,639.0,635.0,641.0,644.0,9.0,0.0,0,0.007,Very low,not a hot spot
+BGD.5.8.8.8_1,Sirajganj,Tarash,Tarash,Union,525.0,491.0,536.0,580.0,89.0,0.0,0,0.04,Very low,not a hot spot
+BGD.5.8.9.1_1,Sirajganj,Ullah Para,Bangala,Union,524.0,479.95,533.0,584.0,104.05,0.0,0,0.041,Very low,not a hot spot
+BGD.5.8.9.2_1,Sirajganj,Ullah Para,Bara Pangashi,Union,520.0,478.95,535.5,591.0,112.05,0.0,0,0.042,Very low,not a hot spot
+BGD.5.8.9.3_1,Sirajganj,Ullah Para,Barahar,Union,427.0,369.95,432.0,491.0,121.05,0.0,0,0.069,Very low,not a hot spot
+BGD.5.8.9.4_1,Sirajganj,Ullah Para,Durganagar,Union,292.0,252.95,321.0,397.0,144.05,0.0,0,0.117,Low,not a hot spot
+BGD.5.8.9.5_1,Sirajganj,Ullah Para,Hatikumrul,Union,439.0,361.95,426.0,497.0,135.05,0.0,0,0.065,Very low,not a hot spot
+BGD.5.8.9.6_1,Sirajganj,Ullah Para,Mohanpur,Union,495.0,421.0,500.0,554.0,133.0,0.0,0,0.05,Very low,not a hot spot
+BGD.5.8.9.7_1,Sirajganj,Ullah Para,Pancha Krushi,Union,340.0,284.0,347.0,417.0,133.0,0.0,0,0.095,Very low,not a hot spot
+BGD.5.8.9.8_1,Sirajganj,Ullah Para,Purnimaganti,Union,515.0,461.0,512.0,555.0,94.0,0.0,0,0.044,Very low,not a hot spot
+BGD.5.8.9.9_1,Sirajganj,Ullah Para,Ramkrishnapur,Union,560.0,516.0,568.0,603.05,87.05,0.0,0,0.031,Very low,not a hot spot
+BGD.5.8.9.10_1,Sirajganj,Ullah Para,Salanga,Union,590.0,551.95,589.0,613.05,61.1,0.0,0,0.022,Very low,not a hot spot
+BGD.5.8.9.11_1,Sirajganj,Ullah Para,Salap,Union,378.0,294.95,382.0,486.0,191.05,0.0,0,0.083,Very low,not a hot spot
+BGD.5.8.9.12_1,Sirajganj,Ullah Para,Udhunia,Union,613.0,573.0,614.0,637.0,64.0,0.0,0,0.015,Very low,not a hot spot
+BGD.5.8.9.13_1,Sirajganj,Ullah Para,Ullah Para,Union,434.0,324.0,413.5,507.05,183.05,0.0,0,0.066,Very low,not a hot spot
+BGD.5.8.9.14_1,Sirajganj,Ullah Para,Ullah Para Paurashava,Paurashava,288.0,148.0,243.5,401.1,253.1,0.016,0,0.118,Low,not a hot spot

@@ -1,0 +1,655 @@
+GID_4,NAME_2,NAME_3,NAME_4,years_in_hottest20,n_seasons,hot_2026,LSTd_2026,LSTd_mean
+BGD.5.8.7.7_1,Sirajganj,Sirajganj Sadar,Mechhra,15,15,1,35.87,38.3
+BGD.5.8.6.14_1,Sirajganj,Shahjadpur,Sonatani,15,15,1,37.2,39.22
+BGD.5.7.9.5_1,Rajshahi,Paba,Harian,15,15,1,39.4,39.05
+BGD.5.7.12.2_1,Rajshahi,Shah Makhdum,Ward No-18 (part),15,15,1,37.37,37.86
+BGD.5.7.11.1_1,Rajshahi,Rajpara,Ward No-01,15,15,1,36.87,37.37
+BGD.5.7.11.2_1,Rajshahi,Rajpara,Ward No-03,15,15,1,38.53,38.92
+BGD.5.7.11.3_1,Rajshahi,Rajpara,Ward No-05,15,15,1,38.02,38.88
+BGD.5.7.9.6_1,Rajshahi,Paba,Haripur,15,15,1,38.38,38.38
+BGD.5.7.11.4_1,Rajshahi,Rajpara,Ward No-06,15,15,1,38.3,38.86
+BGD.5.7.3.3_1,Rajshahi,Boalia,Ward No-10 (part),15,15,1,37.43,39.35
+BGD.5.7.3.4_1,Rajshahi,Boalia,Ward No-11,15,15,1,37.66,39.15
+BGD.5.7.3.8_1,Rajshahi,Boalia,Ward No-15,15,15,1,38.23,38.85
+BGD.5.7.3.9_1,Rajshahi,Boalia,Ward No-16,15,15,1,38.28,38.63
+BGD.5.7.3.6_1,Rajshahi,Boalia,Ward No-13,15,15,1,37.73,39.15
+BGD.5.7.11.6_1,Rajshahi,Rajpara,Ward No-10 (part),15,15,1,37.88,38.96
+BGD.5.4.4.3_1,Natore,Lalpur,Bilmaria,15,15,1,39.43,40.89
+BGD.5.6.7.3_1,Pabna,Pabna Sadar,Char Tarapur,15,15,1,37.2,38.66
+BGD.5.6.2.9_1,Pabna,Bera,Puran Bharenga,15,15,1,36.21,37.77
+BGD.5.6.2.5_1,Pabna,Bera,Jatsakhni,15,15,1,36.12,37.05
+BGD.5.6.2.7_1,Pabna,Bera,Masundia,15,15,1,35.57,37.01
+BGD.5.6.7.7_1,Pabna,Pabna Sadar,Hemayetpur,15,15,1,37.28,37.87
+BGD.5.6.6.8_1,Pabna,Ishwardi,Silimpur,15,15,1,35.94,37.26
+BGD.5.6.7.2_1,Pabna,Pabna Sadar,Bharara,15,15,1,37.7,38.14
+BGD.5.6.6.7_1,Pabna,Ishwardi,Sara,15,15,1,37.21,38.15
+BGD.5.6.6.5_1,Pabna,Ishwardi,Pakshi,15,15,1,36.51,37.03
+BGD.5.7.1.8_1,Rajshahi,Bagha,Pakuria,15,15,1,37.89,38.01
+BGD.5.6.6.3_1,Pabna,Ishwardi,Lakshmikundi,15,15,1,38.19,39.29
+BGD.5.6.7.11_1,Pabna,Pabna Sadar,Sadullahpur,15,15,1,38.32,37.74
+BGD.5.7.1.6_1,Rajshahi,Bagha,Gargari,15,15,1,36.75,39.01
+BGD.5.6.9.11_1,Pabna,Sujanagar,Tantibanda,15,15,1,39.12,38.49
+BGD.5.6.9.10_1,Pabna,Sujanagar,Sujanagar Paurashava,15,15,1,37.15,37.89
+BGD.5.6.9.9_1,Pabna,Sujanagar,Sujanagar,15,15,1,38.41,38.84
+BGD.5.6.9.8_1,Pabna,Sujanagar,Satbaria,15,15,1,36.68,38.24
+BGD.5.6.9.1_1,Pabna,Sujanagar,Ahammedpur,15,15,1,36.37,37.38
+BGD.5.6.9.2_1,Pabna,Sujanagar,Dulai,15,15,1,38.37,37.85
+BGD.5.6.9.7_1,Pabna,Sujanagar,Sagarkandi,15,15,1,37.56,38.54
+BGD.5.6.9.5_1,Pabna,Sujanagar,Nazirganj,15,15,1,37.86,37.52
+BGD.5.4.4.10_1,Natore,Lalpur,Lalpur,15,15,1,39.52,40.25
+BGD.5.4.4.11_1,Natore,Lalpur,Walia,15,15,1,36.26,37.55
+BGD.5.4.4.9_1,Natore,Lalpur,Kadam Chilan,15,15,1,35.59,37.05
+BGD.5.4.4.2_1,Natore,Lalpur,Arjunpur Boromhati,15,15,1,36.19,38.19
+BGD.5.5.4.12_1,Nawabganj,Nawabganj Sadar,Narayanpur,15,15,1,38.3,38.78
+BGD.5.5.4.1_1,Nawabganj,Nawabganj Sadar,Alatuli,15,15,1,40.52,39.15
+BGD.5.4.4.4_1,Natore,Lalpur,Changdhupail,15,15,1,36.67,37.73
+BGD.5.5.5.11_1,Nawabganj,Shibganj,Panka,15,15,1,37.07,39.24
+BGD.5.4.4.7_1,Natore,Lalpur,Gopalpur (Lalpur) Paurashav,15,15,1,37.16,38.27
+BGD.5.4.4.8_1,Natore,Lalpur,Ishwardi,15,15,1,38.37,39.02
+BGD.5.7.3.10_1,Rajshahi,Boalia,Ward No-18 (part),15,15,1,38.22,38.67
+BGD.5.7.3.7_1,Rajshahi,Boalia,Ward No-14,15,15,1,37.94,38.33
+BGD.5.7.3.12_1,Rajshahi,Boalia,Ward No-20,15,15,1,37.22,38.97
+BGD.5.7.3.11_1,Rajshahi,Boalia,Ward No-19,15,15,1,37.58,37.91
+BGD.5.8.2.5_1,Sirajganj,Chauhali,Omarpur,14,15,1,37.2,39.29
+BGD.5.4.4.1_1,Natore,Lalpur,Arbab,14,15,1,36.39,37.62
+BGD.5.7.7.1_1,Rajshahi,Matihar,Ward No-28,14,15,1,35.62,37.41
+BGD.5.7.3.1_1,Rajshahi,Boalia,Ward No-08,14,15,1,37.68,38.73
+BGD.5.8.2.2_1,Sirajganj,Chauhali,Gharjan,14,15,0,34.56,37.38
+BGD.5.7.6.9_1,Rajshahi,Godagari,Mohanpur,14,15,1,36.69,37.4
+BGD.5.6.6.6_1,Pabna,Ishwardi,Sahapur,14,15,1,35.83,37.07
+BGD.5.6.6.2_1,Pabna,Ishwardi,Ishwardi Paurashava,14,15,1,36.2,36.82
+BGD.5.6.2.3_1,Pabna,Bera,Dhalar Char,14,15,0,35.17,37.85
+BGD.5.5.5.16_1,Nawabganj,Shibganj,Uzirpur,14,15,1,42.03,39.28
+BGD.5.6.8.7_1,Pabna,Santhia,Kashinathpur,14,15,1,36.73,36.94
+BGD.5.6.8.2_1,Pabna,Santhia,Bhulbaria,14,15,1,37.58,37.21
+BGD.5.7.3.13_1,Rajshahi,Boalia,Ward No-21,14,15,1,36.95,38.81
+BGD.5.6.8.1_1,Pabna,Santhia,Ataikola,13,15,1,37.88,37.23
+BGD.5.7.9.4_1,Rajshahi,Paba,Haragram,13,15,1,35.9,36.47
+BGD.5.7.7.3_1,Rajshahi,Matihar,Ward No-30,13,15,1,36.05,36.7
+BGD.5.5.5.7_1,Nawabganj,Shibganj,Kansat,13,15,0,34.59,36.69
+BGD.5.7.3.17_1,Rajshahi,Boalia,Ward No-25,13,15,0,33.71,38.22
+BGD.5.7.3.19_1,Rajshahi,Boalia,Ward No-27,13,15,1,36.04,37.32
+BGD.5.7.3.18_1,Rajshahi,Boalia,Ward No-26,13,15,1,36.35,36.73
+BGD.5.7.12.1_1,Rajshahi,Shah Makhdum,Ward No-17,13,15,1,36.36,36.75
+BGD.5.8.2.7_1,Sirajganj,Chauhali,Sthal,13,15,0,33.43,37.24
+BGD.5.3.9.2_1,Naogaon,Porsha,Ganguria,12,15,0,33.86,36.77
+BGD.5.1.2.1_1,Bogra,Bogra Sadar,Bogra Paurashava,12,15,1,38.01,37.24
+BGD.5.3.9.6_1,Naogaon,Porsha,Tentulia,12,15,0,34.48,36.84
+BGD.5.6.7.5_1,Pabna,Pabna Sadar,Dogachhi,12,15,1,36.12,36.62
+BGD.5.6.7.10_1,Pabna,Pabna Sadar,Pabna Paurashava,12,15,1,37.72,37.18
+BGD.5.6.1.4_1,Pabna,Atgharia,Ekdanta,12,15,1,37.02,36.65
+BGD.5.4.1.6_1,Natore,Bagati Para,Panka,12,15,1,36.19,37.09
+BGD.5.3.11.4_1,Naogaon,Sapahar,Sapahar,12,15,0,34.17,37.27
+BGD.5.7.3.5_1,Rajshahi,Boalia,Ward No-12,12,15,0,35.27,37.96
+BGD.5.7.6.2_1,Rajshahi,Godagari,Char Ashariadaha,12,15,1,35.74,36.85
+BGD.5.6.1.3_1,Pabna,Atgharia,Debottar,12,15,1,36.14,36.72
+BGD.5.8.1.2_1,Sirajganj,Belkuchi,Belkuchi,12,15,0,35.4,37.04
+BGD.5.6.2.2_1,Pabna,Bera,Chakla,12,15,1,36.52,36.83
+BGD.5.7.9.2_1,Rajshahi,Paba,Damkur,11,15,0,35.15,36.58
+BGD.5.7.4.6_1,Rajshahi,Charghat,Sardah,11,15,1,35.41,36.48
+BGD.5.7.3.16_1,Rajshahi,Boalia,Ward No-24,11,15,0,32.53,37.54
+BGD.5.4.2.9_1,Natore,Baraigram,Nagar,11,15,1,35.86,36.52
+BGD.5.6.8.4_1,Pabna,Santhia,Dhulauri,11,15,1,37.43,36.75
+BGD.5.6.8.3_1,Pabna,Santhia,Dhopadaha,11,15,1,37.2,36.63
+BGD.5.4.5.1_1,Natore,Natore Sadar,Bara Harishpur,11,15,0,35.14,36.38
+BGD.5.6.2.10_1,Pabna,Bera,Ruppur,11,15,1,35.7,36.83
+BGD.5.6.4.4_1,Pabna,Chatmohar,Danthia Bamangram,11,15,1,36.13,36.58
+BGD.5.7.3.14_1,Rajshahi,Boalia,Ward No-22,11,15,0,34.2,37.66
+BGD.5.7.3.2_1,Rajshahi,Boalia,Ward No-09,11,15,0,35.36,37.72
+BGD.5.6.8.5_1,Pabna,Santhia,Gaurigram,11,15,1,37.12,36.64
+BGD.5.6.9.4_1,Pabna,Sujanagar,Manikhat,11,15,1,38.55,37.55
+BGD.5.3.8.8_1,Naogaon,Patnitala,Nirmail,10,15,0,34.12,36.98
+BGD.5.5.4.6_1,Nawabganj,Nawabganj Sadar,Char Bagdanga,10,15,0,34.96,36.74
+BGD.5.6.7.1_1,Pabna,Pabna Sadar,Ataikola,10,15,1,37.84,36.8
+BGD.5.5.4.10_1,Nawabganj,Nawabganj Sadar,Jhilim,10,15,0,35.38,36.25
+BGD.5.4.1.2_1,Natore,Bagati Para,Bagatipara Paurashava,10,15,0,35.15,36.47
+BGD.5.6.2.8_1,Pabna,Bera,Nutan Bharenga,10,15,1,36.6,36.0
+BGD.5.5.4.5_1,Nawabganj,Nawabganj Sadar,Char Anupnagar,10,15,0,34.99,36.56
+BGD.5.4.4.5_1,Natore,Lalpur,Duaria,10,15,0,34.8,36.9
+BGD.5.7.7.2_1,Rajshahi,Matihar,Ward No-29,10,15,0,31.77,36.46
+BGD.5.4.1.4_1,Natore,Bagati Para,Fhaguradiar,10,15,0,35.18,36.67
+BGD.5.8.1.3_1,Sirajganj,Belkuchi,Belkuchi Paurashava,9,15,0,34.58,37.26
+BGD.5.1.8.2_1,Bogra,Sariakandi,Bohail,9,15,0,33.48,35.29
+BGD.5.8.4.6_1,Sirajganj,Kazipur,Khas Rajbari,9,15,1,36.39,36.11
+BGD.5.7.13.1_1,Rajshahi,Tanore,Badhair,9,15,1,36.15,36.37
+BGD.5.7.6.8_1,Rajshahi,Godagari,Matikata,9,15,0,34.97,36.54
+BGD.5.7.9.8_1,Rajshahi,Paba,Katakhali Paurashava,9,15,1,35.79,36.48
+BGD.5.7.3.15_1,Rajshahi,Boalia,Ward No-23,9,15,0,31.93,37.09
+BGD.5.6.9.3_1,Pabna,Sujanagar,Hatkhali,9,15,1,37.42,36.59
+BGD.5.6.8.8_1,Pabna,Santhia,Khatu Para,9,15,1,36.95,36.47
+BGD.5.3.9.1_1,Naogaon,Porsha,Chhaor,9,15,0,33.87,36.45
+BGD.5.4.5.12_1,Natore,Natore Sadar,Natore Paurashava,9,15,1,36.18,36.38
+BGD.5.6.2.4_1,Pabna,Bera,Haturia Nakalia,9,15,1,35.68,36.79
+BGD.5.8.4.13_1,Sirajganj,Kazipur,Tekani,8,15,0,35.11,36.68
+BGD.5.8.4.9_1,Sirajganj,Kazipur,Natuar Para,8,15,1,36.85,36.05
+BGD.5.4.2.4_1,Natore,Baraigram,Chandi,8,15,1,35.89,36.29
+BGD.5.4.1.1_1,Natore,Bagati Para,Bagati Para,8,15,0,34.56,36.39
+BGD.5.7.1.7_1,Rajshahi,Bagha,Manigram,8,15,1,37.36,36.48
+BGD.5.1.8.13_1,Bogra,Sariakandi,Sariakandi Paurashava,8,15,1,35.76,35.95
+BGD.5.8.2.6_1,Sirajganj,Chauhali,Sadia Chandpur,8,15,0,33.53,37.18
+BGD.5.7.9.9_1,Rajshahi,Paba,Noahata Paurashava,8,15,1,35.64,36.34
+BGD.5.1.8.8_1,Bogra,Sariakandi,Karnibari,8,15,0,34.17,35.67
+BGD.5.8.6.6_1,Sirajganj,Shahjadpur,Kaijuri,8,15,1,35.73,36.64
+BGD.5.8.2.1_1,Sirajganj,Chauhali,Bagutia,8,15,1,36.1,36.19
+BGD.5.8.7.5_1,Sirajganj,Sirajganj Sadar,Kaoakola,7,15,1,37.35,32.99
+BGD.5.7.6.10_1,Rajshahi,Godagari,Pakri,7,15,1,36.51,36.29
+BGD.5.5.5.14_1,Nawabganj,Shibganj,Shibganj Paurashava,7,15,0,34.78,36.15
+BGD.5.5.4.15_1,Nawabganj,Nawabganj Sadar,Sundarpur,7,15,0,35.35,36.3
+BGD.5.7.11.5_1,Rajshahi,Rajpara,Ward No-07,7,15,0,34.27,36.32
+BGD.5.1.12.8_1,Bogra,Sonatola,Tekani Chukainagar,7,15,0,31.89,35.82
+BGD.5.5.3.4_1,Nawabganj,Nachole,Nachole Paurashava,7,15,1,35.54,36.12
+BGD.5.6.4.5_1,Pabna,Chatmohar,Failjana,6,15,1,36.31,36.01
+BGD.5.5.4.9_1,Nawabganj,Nawabganj Sadar,Islampur,6,15,0,34.81,35.87
+BGD.5.6.8.11_1,Pabna,Santhia,Santhia Paurashava,6,15,1,36.84,36.29
+BGD.5.4.1.3_1,Natore,Bagati Para,Dayarampur,6,15,0,34.71,36.12
+BGD.5.1.8.3_1,Bogra,Sariakandi,Chaluabari,6,15,0,31.2,36.07
+BGD.5.4.1.5_1,Natore,Bagati Para,Jamnagar,6,15,0,34.82,36.22
+BGD.5.3.8.12_1,Naogaon,Patnitala,Shihara,6,15,0,33.62,35.7
+BGD.5.7.1.2_1,Rajshahi,Bagha,Arani Paurashava,5,15,1,35.78,36.18
+BGD.5.7.1.1_1,Rajshahi,Bagha,Arani,5,15,0,35.12,36.11
+BGD.5.5.2.6_1,Nawabganj,Gomastapur,Parbatipur,5,15,0,33.81,35.68
+BGD.5.8.7.11_1,Sirajganj,Sirajganj Sadar,Sirajganj Paurashava,5,15,1,36.86,35.21
+BGD.5.6.7.6_1,Pabna,Pabna Sadar,Gayeshpur,5,15,1,36.66,35.94
+BGD.5.6.7.8_1,Pabna,Pabna Sadar,Malanchi,5,15,1,35.88,36.08
+BGD.5.6.8.6_1,Pabna,Santhia,Karanja,5,15,1,36.44,36.06
+BGD.5.1.8.12_1,Bogra,Sariakandi,Sariakandi,5,15,0,34.5,35.67
+BGD.5.8.2.4_1,Sirajganj,Chauhali,Khas Pukuria,5,15,0,34.95,35.65
+BGD.5.7.4.4_1,Rajshahi,Charghat,Nimpara,5,15,0,35.0,36.05
+BGD.5.1.10.9_1,Bogra,Sherpur,Sherpur Paurashava,5,15,1,35.82,35.73
+BGD.5.7.6.6_1,Rajshahi,Godagari,Gogram,5,15,0,34.49,35.94
+BGD.5.7.4.3_1,Rajshahi,Charghat,Charghat Paurashava,5,15,0,33.8,35.59
+BGD.5.6.1.5_1,Pabna,Atgharia,Lakshmipur,5,15,1,36.56,36.03
+BGD.5.6.2.6_1,Pabna,Bera,Kytola,5,15,0,34.12,35.06
+BGD.5.8.7.9_1,Sirajganj,Sirajganj Sadar,Saidabad,5,15,0,35.12,36.07
+BGD.5.5.5.12_1,Nawabganj,Shibganj,Satrujitpur,5,15,1,35.55,36.0
+BGD.5.4.2.5_1,Natore,Baraigram,Gopalpur,5,15,0,34.76,35.97
+BGD.5.5.3.5_1,Nawabganj,Nachole,Nizampur,4,15,0,34.67,35.76
+BGD.5.7.13.8_1,Rajshahi,Tanore,Talanda,4,15,1,35.7,34.6
+BGD.5.7.4.7_1,Rajshahi,Charghat,Yusufpur,4,15,1,36.34,35.89
+BGD.5.8.1.1_1,Sirajganj,Belkuchi,Bara Dhul,4,15,0,34.65,36.47
+BGD.5.7.13.7_1,Rajshahi,Tanore,Saranjai,4,15,1,35.54,34.57
+BGD.5.7.1.5_1,Rajshahi,Bagha,Bausa,4,15,0,34.3,35.61
+BGD.5.8.4.10_1,Sirajganj,Kazipur,Nishchintapur,4,15,0,33.98,35.4
+BGD.5.4.5.2_1,Natore,Natore Sadar,Bipra Belgharia,4,15,0,34.66,35.72
+BGD.5.6.5.6_1,Pabna,Faridpur,Hadal,4,15,1,36.12,35.8
+BGD.5.4.4.6_1,Natore,Lalpur,Durduria,3,15,0,34.53,35.5
+BGD.5.6.6.4_1,Pabna,Ishwardi,Muladuli,3,15,0,34.08,35.69
+BGD.5.6.9.6_1,Pabna,Sujanagar,Raninagar,3,15,1,35.45,35.71
+BGD.5.4.2.6_1,Natore,Baraigram,Joari,3,15,0,34.58,35.83
+BGD.5.7.8.6_1,Rajshahi,Mohanpur,Maugachhi,3,15,1,35.93,35.73
+BGD.5.8.7.4_1,Sirajganj,Sirajganj Sadar,Kalia Haripur,3,15,1,35.63,34.59
+BGD.5.1.2.7_1,Bogra,Bogra Sadar,Nishindara,3,15,1,35.74,35.35
+BGD.5.8.2.3_1,Sirajganj,Chauhali,Khas Kaulia,3,15,0,33.6,34.49
+BGD.5.5.4.4_1,Nawabganj,Nawabganj Sadar,Chapai Nababganj Paurashava,3,15,1,35.52,35.74
+BGD.5.6.4.3_1,Pabna,Chatmohar,Chhaikhola,3,15,0,34.69,35.74
+BGD.5.5.5.6_1,Nawabganj,Shibganj,Ghorapakhia,3,15,1,36.04,36.05
+BGD.5.7.9.1_1,Rajshahi,Paba,Baragachhi,3,15,1,35.66,35.95
+BGD.5.4.5.9_1,Natore,Natore Sadar,Lakshmipur Kholabaria,3,15,0,34.21,35.71
+BGD.5.5.4.14_1,Nawabganj,Nawabganj Sadar,Shahjahanpur,3,15,0,33.49,35.48
+BGD.5.7.6.7_1,Rajshahi,Godagari,Kakanhat Paurashava,2,15,1,35.72,35.38
+BGD.5.7.4.1_1,Rajshahi,Charghat,Bhaya Lakshmipur,2,15,0,34.71,35.54
+BGD.5.7.4.2_1,Rajshahi,Charghat,Charghat,2,15,0,34.79,35.64
+BGD.5.1.8.9_1,Bogra,Sariakandi,Kazla,2,15,0,32.98,35.22
+BGD.5.7.13.5_1,Rajshahi,Tanore,Mundumala Paurashava,2,15,1,36.23,35.75
+BGD.5.7.6.3_1,Rajshahi,Godagari,Deopara,2,15,0,34.42,35.48
+BGD.5.7.6.4_1,Rajshahi,Godagari,Godagari,2,15,0,35.15,35.56
+BGD.5.6.4.10_1,Pabna,Chatmohar,Mulgram,2,15,1,35.5,35.73
+BGD.5.4.5.11_1,Natore,Natore Sadar,Naldanga Paurashava,2,15,1,35.52,35.75
+BGD.5.4.5.14_1,Natore,Natore Sadar,Tebaria,2,15,0,34.82,35.84
+BGD.5.4.5.4_1,Natore,Natore Sadar,Chhatni,2,15,0,34.8,35.79
+BGD.5.3.11.6_1,Naogaon,Sapahar,Tilna,2,15,0,33.16,35.36
+BGD.5.8.4.7_1,Sirajganj,Kazipur,Maijbari,2,15,0,35.23,35.55
+BGD.5.8.4.12_1,Sirajganj,Kazipur,Subhagachha,2,15,1,36.72,35.81
+BGD.5.4.2.1_1,Natore,Baraigram,Banpara Paurashava,1,15,0,35.2,35.79
+BGD.5.5.4.11_1,Nawabganj,Nawabganj Sadar,Maharajpur,1,15,0,34.64,35.4
+BGD.5.5.5.5_1,Nawabganj,Shibganj,Durlabhpur,1,15,0,33.35,34.75
+BGD.5.6.8.10_1,Pabna,Santhia,Nandanpur,1,15,1,35.63,35.21
+BGD.5.7.1.3_1,Rajshahi,Bagha,Bagha Paurashava,1,15,0,34.92,35.48
+BGD.5.6.8.9_1,Pabna,Santhia,Nagdemra,1,15,1,35.67,34.86
+BGD.5.4.5.6_1,Natore,Natore Sadar,Halsa,1,15,0,34.09,35.37
+BGD.5.4.5.7_1,Natore,Natore Sadar,Kafuria,1,15,0,33.83,35.43
+BGD.5.4.3.6_1,Natore,Gurudaspur,Moshinda,1,15,0,34.43,34.93
+BGD.5.7.10.2_1,Rajshahi,Puthia,Belpukuria,1,15,0,35.22,35.65
+BGD.5.5.4.13_1,Nawabganj,Nawabganj Sadar,Ranihati,1,15,0,35.18,35.45
+BGD.5.5.4.3_1,Nawabganj,Nawabganj Sadar,Baragharia,1,15,0,34.59,35.37
+BGD.5.1.3.1_1,Bogra,Dhunat,Bhandarbari,1,15,0,32.95,33.35
+BGD.5.1.8.6_1,Bogra,Sariakandi,Hat Sherpur,1,15,0,33.39,35.58
+BGD.5.8.6.5_1,Sirajganj,Shahjadpur,Jalalpur,1,15,0,34.26,34.83
+BGD.5.7.4.5_1,Rajshahi,Charghat,Salua,1,15,0,34.87,35.59
+BGD.5.8.1.7_1,Sirajganj,Belkuchi,Rajapur,1,15,0,34.76,35.31
+BGD.5.7.13.6_1,Rajshahi,Tanore,Pachandar,1,15,0,35.29,34.24
+BGD.5.6.7.9_1,Pabna,Pabna Sadar,Maligachha,1,15,0,34.6,35.13
+BGD.5.1.7.3_1,Bogra,Nandigram,Burail,0,15,0,32.25,31.5
+BGD.5.7.2.13_1,Rajshahi,Baghmara,Maria,0,15,0,33.87,33.74
+BGD.5.7.2.12_1,Rajshahi,Baghmara,Kachhari Kayali Para,0,15,0,32.7,32.59
+BGD.5.2.1.3_1,Joypurhat,Akkelpur,Raikali,0,15,0,32.19,31.88
+BGD.5.2.1.2_1,Joypurhat,Akkelpur,Gopinathpur,0,15,0,32.11,31.47
+BGD.5.1.5.10_1,Bogra,Gabtali,Nepaltali,0,15,0,31.7,31.5
+BGD.5.1.5.11_1,Bogra,Gabtali,Rameshwarpur,0,15,0,31.6,31.48
+BGD.5.2.1.1_1,Joypurhat,Akkelpur,Akkelpur Paurashava,0,15,0,33.22,32.83
+BGD.5.1.12.7_1,Bogra,Sonatola,Sonatola Paurashava,0,15,0,31.64,31.7
+BGD.5.1.7.2_1,Bogra,Nandigram,Bhatra,0,15,0,31.59,30.99
+BGD.5.2.2.7_1,Joypurhat,Joypurhat Sadar,Jamalpur,0,15,0,32.49,32.28
+BGD.5.2.2.6_1,Joypurhat,Joypurhat Sadar,Dogachhi,0,15,0,32.48,32.88
+BGD.5.2.2.5_1,Joypurhat,Joypurhat Sadar,Dhalahar,0,15,0,31.94,32.9
+BGD.5.2.2.4_1,Joypurhat,Joypurhat Sadar,Chak Barkat,0,15,0,31.69,32.41
+BGD.5.2.2.3_1,Joypurhat,Joypurhat Sadar,Bhadsa,0,15,0,32.6,32.91
+BGD.5.2.2.2_1,Joypurhat,Joypurhat Sadar,Bambu,0,15,0,31.74,31.21
+BGD.5.2.2.1_1,Joypurhat,Joypurhat Sadar,Amdai,0,15,0,31.81,31.21
+BGD.5.2.1.6_1,Joypurhat,Akkelpur,Tilakpur,0,15,0,32.64,32.02
+BGD.5.2.3.5_1,Joypurhat,Kalai,Udaypur,0,15,0,32.56,31.94
+BGD.5.1.5.12_1,Bogra,Gabtali,Sonarai,0,15,0,31.63,31.47
+BGD.5.1.6.1_1,Bogra,Kahaloo,Bir Kedar,0,15,0,33.06,32.42
+BGD.5.1.12.6_1,Bogra,Sonatola,Sonatala,0,15,0,31.71,31.6
+BGD.5.7.6.1_1,Rajshahi,Godagari,Basudebpur,0,15,0,33.83,34.36
+BGD.5.7.5.8_1,Rajshahi,Durgapur,Noapara,0,15,0,34.3,34.21
+BGD.5.7.8.1_1,Rajshahi,Mohanpur,Bakshimail,0,15,0,34.45,34.37
+BGD.5.7.6.11_1,Rajshahi,Godagari,Rishikul,0,15,0,33.92,33.97
+BGD.5.7.6.5_1,Rajshahi,Godagari,Godagari Paurashava,0,15,0,34.61,34.43
+BGD.5.7.5.1_1,Rajshahi,Durgapur,Deluabari,0,15,0,34.01,34.31
+BGD.5.7.2.11_1,Rajshahi,Baghmara,Jogi Para,0,15,0,33.43,33.21
+BGD.5.7.2.10_1,Rajshahi,Baghmara,Jhikra,0,15,0,33.48,33.28
+BGD.5.7.5.2_1,Rajshahi,Durgapur,Dharmapur (Pananagar),0,15,0,33.67,34.12
+BGD.5.7.2.9_1,Rajshahi,Baghmara,Hamir Kutsha,0,15,0,33.9,33.37
+BGD.5.7.2.8_1,Rajshahi,Baghmara,Gobinda Para,0,15,0,32.59,32.83
+BGD.5.7.2.14_1,Rajshahi,Baghmara,Nardas,0,15,0,32.7,32.89
+BGD.5.7.2.6_1,Rajshahi,Baghmara,Ganipur,0,15,0,34.32,34.55
+BGD.5.7.2.5_1,Rajshahi,Baghmara,Dwippur,0,15,0,32.65,32.69
+BGD.5.7.2.4_1,Rajshahi,Baghmara,Bhabanigonj Paurashava,0,15,0,33.78,33.61
+BGD.5.7.5.3_1,Rajshahi,Durgapur,Durgapur Paurashava,0,15,0,34.26,34.73
+BGD.5.7.2.18_1,Rajshahi,Baghmara,Tahirpur Paurashava,0,15,0,34.29,34.36
+BGD.5.2.3.4_1,Joypurhat,Kalai,Punat,0,15,0,32.47,31.71
+BGD.5.7.2.17_1,Rajshahi,Baghmara,Subhadanga,0,15,0,33.59,33.48
+BGD.5.7.5.4_1,Rajshahi,Durgapur,Jhaluka,0,15,0,34.05,34.74
+BGD.5.7.5.5_1,Rajshahi,Durgapur,Joynagar,0,15,0,34.98,35.22
+BGD.5.7.2.16_1,Rajshahi,Baghmara,Sreepur,0,15,0,33.87,34.24
+BGD.5.7.2.15_1,Rajshahi,Baghmara,Sonadanga,0,15,0,32.72,33.28
+BGD.5.7.2.7_1,Rajshahi,Baghmara,Goalkandi,0,15,0,33.51,33.47
+BGD.5.2.5.7_1,Joypurhat,Panchbibi,Kusumba,0,15,0,32.29,30.98
+BGD.5.2.5.6_1,Joypurhat,Panchbibi,Dharanji,0,15,0,32.66,33.58
+BGD.5.2.5.5_1,Joypurhat,Panchbibi,Balighata,0,15,0,32.75,32.5
+BGD.5.2.5.4_1,Joypurhat,Panchbibi,Bagjana,0,15,0,32.45,32.14
+BGD.5.2.5.3_1,Joypurhat,Panchbibi,Aymarasulpur,0,15,0,32.61,33.52
+BGD.5.3.2.1_1,Naogaon,Badalgachhi,Adhaipur,0,15,0,33.16,34.19
+BGD.5.3.1.8_1,Naogaon,Atrai,Sahagola,0,15,0,32.13,31.79
+BGD.5.3.1.7_1,Naogaon,Atrai,Panchupur,0,15,0,31.96,31.86
+BGD.5.3.1.6_1,Naogaon,Atrai,Maniari,0,15,0,31.01,30.79
+BGD.5.3.1.5_1,Naogaon,Atrai,Kalikapur,0,15,0,32.53,32.46
+BGD.5.3.1.4_1,Naogaon,Atrai,Hatkalu Para,0,15,0,32.54,32.61
+BGD.5.3.1.3_1,Naogaon,Atrai,Bisha,0,15,0,31.66,31.44
+BGD.5.3.1.2_1,Naogaon,Atrai,Bhopara,0,15,0,31.35,31.41
+BGD.5.2.2.9_1,Joypurhat,Joypurhat Sadar,Mohammadabad,0,15,0,33.36,33.56
+BGD.5.3.2.8_1,Naogaon,Badalgachhi,Pahar Pur,0,15,0,32.86,32.73
+BGD.5.3.2.7_1,Naogaon,Badalgachhi,Mithapur,0,15,0,33.2,33.2
+BGD.5.3.2.6_1,Naogaon,Badalgachhi,Mathurapur,0,15,0,32.8,33.28
+BGD.5.3.2.5_1,Naogaon,Badalgachhi,Kola,0,15,0,32.83,33.06
+BGD.5.3.2.4_1,Naogaon,Badalgachhi,Bilasbari,0,15,0,32.96,33.47
+BGD.5.3.2.3_1,Naogaon,Badalgachhi,Balubhara,0,15,0,32.72,33.78
+BGD.5.3.2.2_1,Naogaon,Badalgachhi,Badalgachhi,0,15,0,31.45,31.65
+BGD.5.1.12.5_1,Bogra,Sonatola,Pakulla,0,15,0,32.42,34.04
+BGD.5.1.12.4_1,Bogra,Sonatola,Madhupur,0,15,0,31.65,31.29
+BGD.5.1.12.3_1,Bogra,Sonatola,Jorgachha,0,15,0,31.52,31.53
+BGD.5.1.12.2_1,Bogra,Sonatola,Digdair,0,15,0,31.31,31.26
+BGD.5.1.12.1_1,Bogra,Sonatola,Balua,0,15,0,31.06,31.18
+BGD.5.1.11.13_1,Bogra,Shibganj,Shibganj Paurashava,0,15,0,32.76,32.86
+BGD.5.3.3.1_1,Naogaon,Dhamoirhat,Agra Digun,0,15,0,32.07,32.29
+BGD.5.2.3.3_1,Joypurhat,Kalai,Matrai,0,15,0,32.23,31.32
+BGD.5.2.3.2_1,Joypurhat,Kalai,Kalai Paurashava,0,15,0,33.21,32.07
+BGD.5.2.3.1_1,Joypurhat,Kalai,Ahmmedabad,0,15,0,32.55,31.48
+BGD.5.2.2.10_1,Joypurhat,Joypurhat Sadar,Puranapail,0,15,0,32.26,31.62
+BGD.5.1.6.2_1,Bogra,Kahaloo,Durgapur,0,15,0,31.76,31.52
+BGD.5.2.2.8_1,Joypurhat,Joypurhat Sadar,Joypurhat Paurashava,0,15,0,33.9,33.83
+BGD.5.1.9.8_1,Bogra,Shajahanpur,Madla,0,15,0,33.21,32.58
+BGD.5.1.9.7_1,Bogra,Shajahanpur,Khotta Para,0,15,0,32.89,32.47
+BGD.5.1.9.6_1,Bogra,Shajahanpur,Kharna,0,15,0,32.88,32.19
+BGD.5.1.9.5_1,Bogra,Shajahanpur,Gohail,0,15,0,32.3,31.69
+BGD.5.1.9.4_1,Bogra,Shajahanpur,Chopinagar,0,15,0,32.69,32.15
+BGD.5.1.9.3_1,Bogra,Shajahanpur,Asekpur,0,15,0,33.19,32.27
+BGD.5.1.9.2_1,Bogra,Shajahanpur,Aria,0,15,0,33.92,33.76
+BGD.5.2.5.8_1,Joypurhat,Panchbibi,Mohamadpur,0,15,0,31.64,30.59
+BGD.5.1.10.5_1,Bogra,Sherpur,Khanpur,0,15,0,32.43,31.87
+BGD.5.1.10.4_1,Bogra,Sherpur,Khamarkandi,0,15,0,31.84,31.33
+BGD.5.7.2.3_1,Rajshahi,Baghmara,Basu Para,0,15,0,33.21,33.44
+BGD.5.7.2.2_1,Rajshahi,Baghmara,Bara Bihanali,0,15,0,33.17,32.8
+BGD.5.7.2.1_1,Rajshahi,Baghmara,Auch Para,0,15,0,33.66,33.33
+BGD.5.7.1.4_1,Rajshahi,Bagha,Bajubagha,0,15,0,33.75,34.65
+BGD.5.6.5.3_1,Pabna,Faridpur,Demra,0,15,0,35.34,35.0
+BGD.5.6.5.2_1,Pabna,Faridpur,Bri-lahiribari,0,15,0,33.53,33.06
+BGD.5.6.5.1_1,Pabna,Faridpur,Banwarinagar,0,15,0,34.26,33.79
+BGD.5.6.4.12_1,Pabna,Chatmohar,Parshadanga,0,15,0,35.33,35.24
+BGD.5.6.4.11_1,Pabna,Chatmohar,Nimaichara,0,15,0,32.83,32.95
+BGD.5.6.4.9_1,Pabna,Chatmohar,Mothurapur,0,15,0,34.41,34.49
+BGD.5.6.4.8_1,Pabna,Chatmohar,Haripur,0,15,0,33.9,34.82
+BGD.5.1.9.1_1,Bogra,Shajahanpur,Amrool,0,15,0,32.32,31.47
+BGD.5.1.5.9_1,Bogra,Gabtali,Nasipur,0,15,0,32.1,31.31
+BGD.5.1.2.2_1,Bogra,Bogra Sadar,Erulia,0,15,0,33.54,32.64
+BGD.5.8.4.11_1,Sirajganj,Kazipur,Sonamukhi,0,15,0,32.23,31.57
+BGD.5.8.4.8_1,Sirajganj,Kazipur,Mansur Nagar,0,15,0,32.86,34.54
+BGD.5.8.5.9_1,Sirajganj,Royganj,Royganj Paurashava,0,15,0,33.07,31.96
+BGD.5.8.5.8_1,Sirajganj,Royganj,Pangashi,0,15,0,32.0,31.48
+BGD.5.1.3.9_1,Bogra,Dhunat,Kaler Para,0,15,0,32.29,31.36
+BGD.5.1.3.8_1,Bogra,Dhunat,Gosainbari,0,15,0,32.79,31.86
+BGD.5.1.3.7_1,Bogra,Dhunat,Gopalnagar,0,15,0,32.58,31.61
+BGD.5.1.3.6_1,Bogra,Dhunat,Elangi,0,15,0,31.9,31.32
+BGD.5.1.3.5_1,Bogra,Dhunat,Dhunat Paurashava,0,15,0,32.48,31.93
+BGD.5.1.3.4_1,Bogra,Dhunat,Dhunat,0,15,0,32.32,31.44
+BGD.5.1.11.5_1,Bogra,Shibganj,Kichak,0,15,0,32.57,31.9
+BGD.5.1.4.7_1,Bogra,Dhupchanchia,Zianagar,0,15,0,31.93,31.34
+BGD.5.1.4.6_1,Bogra,Dhupchanchia,Talora,0,15,0,32.37,31.93
+BGD.5.1.4.5_1,Bogra,Dhupchanchia,Gunahar,0,15,0,31.94,31.86
+BGD.5.1.4.4_1,Bogra,Dhupchanchia,Gobindapur,0,15,0,32.34,31.9
+BGD.5.1.4.3_1,Bogra,Dhupchanchia,Dhupchanchia Paurashava,0,15,0,32.95,32.75
+BGD.5.1.4.2_1,Bogra,Dhupchanchia,Dhupchanchia,0,15,0,32.48,32.08
+BGD.5.1.4.1_1,Bogra,Dhupchanchia,Chamrul,0,15,0,31.84,31.53
+BGD.5.1.2.3_1,Bogra,Bogra Sadar,Fapore,0,15,0,33.86,33.23
+BGD.5.1.5.8_1,Bogra,Gabtali,Naruamala,0,15,0,32.12,31.64
+BGD.5.1.5.7_1,Bogra,Gabtali,Mahishaban,0,15,0,32.32,31.46
+BGD.5.1.5.6_1,Bogra,Gabtali,Kagail,0,15,0,31.74,32.26
+BGD.5.7.13.4_1,Rajshahi,Tanore,Kamargaon,0,15,0,33.8,32.57
+BGD.5.1.5.4_1,Bogra,Gabtali,Gabtali,0,15,0,32.45,31.76
+BGD.5.1.5.1_1,Bogra,Gabtali,Balia Dighi,0,15,0,32.43,31.58
+BGD.5.7.13.3_1,Rajshahi,Tanore,Kalma,0,15,0,33.81,33.53
+BGD.5.7.13.2_1,Rajshahi,Tanore,Chanduria,0,15,0,34.03,33.76
+BGD.5.1.7.1_1,Bogra,Nandigram,Bhatgram,0,15,0,31.97,31.32
+BGD.5.1.6.10_1,Bogra,Kahaloo,Urail,0,15,0,32.46,31.9
+BGD.5.1.6.9_1,Bogra,Kahaloo,Paikar,0,15,0,32.44,31.76
+BGD.5.1.6.8_1,Bogra,Kahaloo,Narahatta,0,15,0,32.85,32.07
+BGD.5.1.6.7_1,Bogra,Kahaloo,Malancha,0,15,0,31.95,31.45
+BGD.5.1.6.6_1,Bogra,Kahaloo,Kalai Majh Para,0,15,0,32.52,32.14
+BGD.5.1.8.5_1,Bogra,Sariakandi,Fulbari,0,15,0,32.44,32.02
+BGD.5.1.8.4_1,Bogra,Sariakandi,Chandan Baisha,0,15,0,32.47,32.97
+BGD.5.1.8.1_1,Bogra,Sariakandi,Bhelabari,0,15,0,32.78,32.46
+BGD.5.1.7.6_1,Bogra,Nandigram,Thalta Majhgram,0,15,0,31.7,31.33
+BGD.5.1.7.5_1,Bogra,Nandigram,Nandigram Paurashava,0,15,0,32.17,31.37
+BGD.5.8.1.5_1,Sirajganj,Belkuchi,Daulatpur,0,15,0,34.14,33.85
+BGD.5.1.8.11_1,Bogra,Sariakandi,Narchi,0,15,0,32.1,31.8
+BGD.5.1.8.10_1,Bogra,Sariakandi,Kutubpur,0,15,0,33.03,32.74
+BGD.5.1.8.7_1,Bogra,Sariakandi,Kamalpur,0,15,0,32.64,32.59
+BGD.5.1.1.7_1,Bogra,Adamdighi,Shantahar,0,15,0,31.78,31.37
+BGD.5.1.3.2_1,Bogra,Dhunat,Chaukibari,0,15,0,32.04,31.27
+BGD.5.1.2.12_1,Bogra,Bogra Sadar,Shakharia,0,15,0,32.56,33.09
+BGD.5.1.2.4_1,Bogra,Bogra Sadar,Gokul,0,15,0,32.68,32.86
+BGD.5.1.2.10_1,Bogra,Bogra Sadar,Sekherkola,0,15,0,32.24,32.82
+BGD.5.1.2.9_1,Bogra,Bogra Sadar,Rajapur,0,15,0,33.05,33.0
+BGD.5.1.2.8_1,Bogra,Bogra Sadar,Noongola,0,15,0,32.64,32.05
+BGD.5.1.3.11_1,Bogra,Dhunat,Nimgachhi,0,15,0,32.64,31.84
+BGD.5.1.3.10_1,Bogra,Dhunat,Mathurapur,0,15,0,32.6,31.42
+BGD.5.8.1.6_1,Sirajganj,Belkuchi,Dhukaria Bera,0,15,0,33.73,32.35
+BGD.5.1.7.4_1,Bogra,Nandigram,Nandigram,0,15,0,31.61,31.09
+BGD.5.7.10.1_1,Rajshahi,Puthia,Baneshwar,0,15,0,34.82,34.98
+BGD.5.7.5.7_1,Rajshahi,Durgapur,Maria,0,15,0,34.15,34.49
+BGD.5.7.5.6_1,Rajshahi,Durgapur,Kismat Gankair,0,15,0,33.51,33.76
+BGD.5.1.10.3_1,Bogra,Sherpur,Garidaha,0,15,0,33.31,33.02
+BGD.5.1.10.2_1,Bogra,Sherpur,Bishalpur,0,15,0,31.77,31.01
+BGD.5.1.10.1_1,Bogra,Sherpur,Bhabanipur,0,15,0,32.05,31.49
+BGD.5.1.9.11_1,Bogra,Shajahanpur,Sultanganj (Part),0,15,0,34.36,34.74
+BGD.5.1.9.10_1,Bogra,Shajahanpur,Paurashava,0,15,0,35.37,34.98
+BGD.5.1.9.9_1,Bogra,Shajahanpur,Majhira,0,15,0,34.05,33.84
+BGD.5.1.11.2_1,Bogra,Shibganj,Bihar,0,15,0,32.41,31.98
+BGD.5.1.11.1_1,Bogra,Shibganj,Atmul,0,15,0,32.67,31.53
+BGD.5.1.10.11_1,Bogra,Sherpur,Sughat,0,15,0,32.32,31.74
+BGD.5.1.10.10_1,Bogra,Sherpur,Shimabari,0,15,0,32.88,32.01
+BGD.5.1.5.3_1,Bogra,Gabtali,Durgahata,0,15,0,32.02,31.39
+BGD.5.1.10.7_1,Bogra,Sherpur,Mirzapur,0,15,0,32.54,31.69
+BGD.5.1.10.6_1,Bogra,Sherpur,Kusumbi,0,15,0,33.32,32.47
+BGD.5.1.11.10_1,Bogra,Shibganj,Roynagar,0,15,0,32.16,32.82
+BGD.5.1.11.9_1,Bogra,Shibganj,Pirab,0,15,0,32.04,31.34
+BGD.5.1.11.8_1,Bogra,Shibganj,Mokamtala,0,15,0,33.02,33.71
+BGD.5.1.11.7_1,Bogra,Shibganj,Majhihatta,0,15,0,32.18,31.6
+BGD.5.1.11.6_1,Bogra,Shibganj,Maidanhata,0,15,0,32.24,32.3
+BGD.5.1.11.12_1,Bogra,Shibganj,Shibganj,0,15,0,32.93,33.27
+BGD.5.1.11.4_1,Bogra,Shibganj,Deuli,0,15,0,32.02,32.57
+BGD.5.1.11.3_1,Bogra,Shibganj,Buriganj,0,15,0,32.39,31.39
+BGD.5.1.6.5_1,Bogra,Kahaloo,Kahaloo Paurashava,0,15,0,32.65,32.3
+BGD.5.1.6.4_1,Bogra,Kahaloo,Kahaloo,0,15,0,32.06,31.73
+BGD.5.1.6.3_1,Bogra,Kahaloo,Jamgaon,0,15,0,31.83,31.39
+BGD.5.1.10.8_1,Bogra,Sherpur,Shah- Bandegi,0,15,0,33.43,33.04
+BGD.5.1.5.2_1,Bogra,Gabtali,Dakshinpara Union,0,15,0,31.11,31.35
+BGD.5.1.1.5_1,Bogra,Adamdighi,Nasratpur,0,15,0,31.99,31.82
+BGD.5.1.1.4_1,Bogra,Adamdighi,Kundagram,0,15,0,31.53,31.36
+BGD.5.1.1.3_1,Bogra,Adamdighi,Chhatiangram,0,15,0,32.68,32.12
+BGD.5.1.1.2_1,Bogra,Adamdighi,Champapur,0,15,0,31.82,31.25
+BGD.5.8.1.4_1,Sirajganj,Belkuchi,Bhangabari,0,15,0,33.8,32.69
+BGD.5.8.3.2_1,Sirajganj,Kamarkhanda,Jamtail,0,15,0,32.68,31.89
+BGD.5.8.3.1_1,Sirajganj,Kamarkhanda,Bhadraghat,0,15,0,32.93,32.4
+BGD.5.8.4.5_1,Sirajganj,Kazipur,Kazipur Paurashava,0,15,0,32.4,31.82
+BGD.5.8.4.4_1,Sirajganj,Kazipur,Kazipur,0,15,0,33.55,34.71
+BGD.5.8.4.3_1,Sirajganj,Kazipur,Gandail,0,15,0,33.15,32.42
+BGD.5.8.4.2_1,Sirajganj,Kazipur,Char Girish,0,15,0,33.84,35.03
+BGD.5.8.4.1_1,Sirajganj,Kazipur,Chalitadanga,0,15,0,32.08,31.46
+BGD.5.7.10.3_1,Rajshahi,Puthia,Bhalukgachhi,0,15,0,34.06,34.52
+BGD.5.8.3.3_1,Sirajganj,Kamarkhanda,Jhawail,0,15,0,32.8,31.96
+BGD.5.7.8.7_1,Rajshahi,Mohanpur,Royghati,0,15,0,33.24,32.58
+BGD.5.7.8.5_1,Rajshahi,Mohanpur,Kesharhat Paurashava,0,15,0,33.6,33.08
+BGD.5.7.8.4_1,Rajshahi,Mohanpur,Jahanabad,0,15,0,34.45,34.22
+BGD.5.7.8.3_1,Rajshahi,Mohanpur,Ghasigram,0,15,0,33.84,33.06
+BGD.5.7.8.2_1,Rajshahi,Mohanpur,Dhurail,0,15,0,34.2,33.79
+BGD.5.7.9.10_1,Rajshahi,Paba,Parila,0,15,0,34.78,35.4
+BGD.5.7.9.7_1,Rajshahi,Paba,Hujuri Para,0,15,0,34.44,35.15
+BGD.5.7.9.3_1,Rajshahi,Paba,Darshan Para,0,15,0,33.43,33.83
+BGD.5.7.10.7_1,Rajshahi,Puthia,Silmaria,0,15,0,33.49,33.83
+BGD.5.7.10.6_1,Rajshahi,Puthia,Puthia Paurashava,0,15,0,33.91,34.95
+BGD.5.7.10.5_1,Rajshahi,Puthia,Puthia,0,15,0,33.86,34.73
+BGD.5.7.10.4_1,Rajshahi,Puthia,Jeopara,0,15,0,33.82,35.15
+BGD.5.8.3.4_1,Sirajganj,Kamarkhanda,Roy Daulatpur,0,15,0,32.99,32.07
+BGD.5.3.10.1_1,Naogaon,Raninagar,Bargachha,0,15,0,31.16,30.62
+BGD.5.3.9.5_1,Naogaon,Porsha,Nithpur,0,15,0,31.51,32.2
+BGD.5.3.9.4_1,Naogaon,Porsha,Masidpur,0,15,0,30.66,31.22
+BGD.5.3.9.3_1,Naogaon,Porsha,Ghatnagar,0,15,0,32.5,33.95
+BGD.5.3.11.1_1,Naogaon,Sapahar,Aihai,0,15,0,31.77,32.61
+BGD.5.3.10.8_1,Naogaon,Raninagar,Raninagar,0,15,0,32.0,31.47
+BGD.5.3.10.7_1,Naogaon,Raninagar,Parail,0,15,0,31.2,30.87
+BGD.5.3.10.6_1,Naogaon,Raninagar,Mirat,0,15,0,31.7,31.55
+BGD.5.3.10.5_1,Naogaon,Raninagar,Kashimpur,0,15,0,33.35,32.98
+BGD.5.3.10.4_1,Naogaon,Raninagar,Kaligram,0,15,0,31.66,30.92
+BGD.5.3.10.3_1,Naogaon,Raninagar,Gona,0,15,0,31.56,31.27
+BGD.5.3.10.2_1,Naogaon,Raninagar,Ekdala,0,15,0,31.35,30.93
+BGD.5.6.5.7_1,Pabna,Faridpur,Pungali,0,15,0,32.68,32.89
+BGD.5.3.11.3_1,Naogaon,Sapahar,Pathari,0,15,0,31.78,32.45
+BGD.5.3.11.2_1,Naogaon,Sapahar,Goala,0,15,0,32.4,33.76
+BGD.5.4.2.3_1,Natore,Baraigram,Baraigram Paurashava,0,15,0,34.48,35.16
+BGD.5.4.2.2_1,Natore,Baraigram,Baraigram,0,15,0,34.17,35.14
+BGD.5.3.6.8_1,Naogaon,Naogaon Sadar,Hashaighari,0,15,0,32.26,31.74
+BGD.5.3.6.7_1,Naogaon,Naogaon Sadar,Hapania,0,15,0,33.13,32.82
+BGD.5.3.6.6_1,Naogaon,Naogaon Sadar,Dubalhati,0,15,0,31.4,30.84
+BGD.5.3.6.5_1,Naogaon,Naogaon Sadar,Chandipur,0,15,0,32.75,32.85
+BGD.5.3.6.4_1,Naogaon,Naogaon Sadar,Boalia,0,15,0,33.14,32.78
+BGD.5.3.6.3_1,Naogaon,Naogaon Sadar,Barshail,0,15,0,33.41,33.94
+BGD.5.3.6.2_1,Naogaon,Naogaon Sadar,Balihar,0,15,0,31.77,31.69
+BGD.5.3.6.1_1,Naogaon,Naogaon Sadar,Baktiarpur,0,15,0,33.11,33.71
+BGD.5.3.7.3_1,Naogaon,Niamatpur,Chandan Nagar,0,15,0,30.96,31.32
+BGD.5.3.11.5_1,Naogaon,Sapahar,Shiranti,0,15,0,33.19,35.05
+BGD.5.3.7.8_1,Naogaon,Niamatpur,Sreemantapur,0,15,0,32.16,32.32
+BGD.5.3.7.7_1,Naogaon,Niamatpur,Rasulpur,0,15,0,33.24,34.14
+BGD.5.3.7.6_1,Naogaon,Niamatpur,Parail,0,15,0,32.29,32.87
+BGD.5.3.7.5_1,Naogaon,Niamatpur,Niamatpur,0,15,0,31.45,32.27
+BGD.5.3.7.4_1,Naogaon,Niamatpur,Hajinagar,0,15,0,31.55,33.01
+BGD.5.3.8.11_1,Naogaon,Patnitala,Patnitala,0,15,0,31.76,31.88
+BGD.5.3.8.10_1,Naogaon,Patnitala,Patichara,0,15,0,31.74,31.78
+BGD.5.3.8.9_1,Naogaon,Patnitala,Nozipur Paurashava,0,15,0,32.64,32.7
+BGD.5.3.8.7_1,Naogaon,Patnitala,Nazipur,0,15,0,31.34,31.58
+BGD.5.3.8.6_1,Naogaon,Patnitala,Matindhar,0,15,0,31.02,31.02
+BGD.5.3.8.5_1,Naogaon,Patnitala,Krishnapur,0,15,0,31.41,31.53
+BGD.5.3.8.4_1,Naogaon,Patnitala,Ghoshnagar,0,15,0,30.78,30.79
+BGD.5.3.3.9_1,Naogaon,Dhamoirhat,Omar,0,15,0,30.68,31.18
+BGD.5.4.5.3_1,Natore,Natore Sadar,Brahmapur,0,15,0,34.58,34.29
+BGD.5.3.3.7_1,Naogaon,Dhamoirhat,Jahanpur,0,15,0,31.55,32.5
+BGD.5.3.3.6_1,Naogaon,Dhamoirhat,Isabpur,0,15,0,31.96,32.51
+BGD.5.3.3.5_1,Naogaon,Dhamoirhat,Dhamoirhat Paurashava,0,15,0,31.32,31.7
+BGD.5.3.3.4_1,Naogaon,Dhamoirhat,Dhamoirhat,0,15,0,31.17,32.01
+BGD.5.3.3.3_1,Naogaon,Dhamoirhat,Aranagar,0,15,0,31.09,31.07
+BGD.5.3.3.2_1,Naogaon,Dhamoirhat,Alampur,0,15,0,31.31,31.87
+BGD.5.3.4.8_1,Naogaon,Mahadebpur,Roygaon,0,15,0,31.12,30.88
+BGD.5.3.4.7_1,Naogaon,Mahadebpur,Mahadebpur,0,15,0,31.99,31.94
+BGD.5.4.3.7_1,Natore,Gurudaspur,Nazirpur,0,15,0,33.47,34.21
+BGD.5.4.3.5_1,Natore,Gurudaspur,Khubjipur,0,15,0,33.16,33.14
+BGD.5.4.5.10_1,Natore,Natore Sadar,Madhnagar,0,15,0,33.18,32.44
+BGD.5.4.5.8_1,Natore,Natore Sadar,Khajuria,0,15,0,31.66,31.51
+BGD.5.4.5.5_1,Natore,Natore Sadar,Dighapatia,0,15,0,33.88,35.04
+BGD.5.3.3.8_1,Naogaon,Dhamoirhat,Khelna,0,15,0,31.5,31.93
+BGD.5.8.8.5_1,Sirajganj,Tarash,Naogaon,0,15,0,32.19,31.76
+BGD.5.8.5.7_1,Sirajganj,Royganj,Nalka,0,15,0,32.29,31.77
+BGD.5.8.5.6_1,Sirajganj,Royganj,Ghurka,0,15,0,32.33,31.74
+BGD.5.8.5.5_1,Sirajganj,Royganj,Dhubil,0,15,0,31.92,31.27
+BGD.5.8.5.4_1,Sirajganj,Royganj,Dhangara,0,15,0,32.44,31.4
+BGD.5.8.5.3_1,Sirajganj,Royganj,Dhamainagar,0,15,0,31.99,31.24
+BGD.5.8.5.2_1,Sirajganj,Royganj,Chandaikona,0,15,0,33.0,31.97
+BGD.5.8.6.7_1,Sirajganj,Shahjadpur,Kayempur,0,15,0,32.38,31.76
+BGD.5.8.6.4_1,Sirajganj,Shahjadpur,Habibulla Nagar,0,15,0,32.96,32.24
+BGD.5.8.6.3_1,Sirajganj,Shahjadpur,Garadaha,0,15,0,33.02,32.54
+BGD.5.8.6.2_1,Sirajganj,Shahjadpur,Gala,0,15,0,32.91,32.76
+BGD.5.8.6.1_1,Sirajganj,Shahjadpur,Beltail,0,15,0,33.25,32.27
+BGD.5.3.7.2_1,Naogaon,Niamatpur,Bhabicha,0,15,0,31.2,31.45
+BGD.5.1.1.6_1,Bogra,Adamdighi,Santahar Paurashava,0,15,0,33.67,33.47
+BGD.5.8.7.1_1,Sirajganj,Sirajganj Sadar,Baghbati,0,15,0,32.94,32.05
+BGD.5.8.6.12_1,Sirajganj,Shahjadpur,Rupabati,0,15,0,33.03,32.57
+BGD.5.8.6.11_1,Sirajganj,Shahjadpur,Potajia,0,15,0,32.88,32.52
+BGD.5.8.6.10_1,Sirajganj,Shahjadpur,Porjana,0,15,0,33.34,32.89
+BGD.5.8.6.9_1,Sirajganj,Shahjadpur,Narnia,0,15,0,32.74,32.13
+BGD.5.8.6.8_1,Sirajganj,Shahjadpur,Khukni,0,15,0,34.0,33.6
+BGD.5.7.13.9_1,Rajshahi,Tanore,Tanore Paurashava,0,15,0,34.26,33.18
+BGD.5.8.6.13_1,Sirajganj,Shahjadpur,Shahjadpur Paurashava,0,15,0,33.16,32.83
+BGD.5.8.9.7_1,Sirajganj,Ullah Para,Pancha Krushi,0,15,0,33.07,32.51
+BGD.5.1.2.11_1,Bogra,Bogra Sadar,Shabgram,0,15,0,33.87,33.11
+BGD.5.1.1.1_1,Bogra,Adamdighi,Adam Dighi,0,15,0,31.78,31.52
+BGD.5.8.9.14_1,Sirajganj,Ullah Para,Ullah Para Paurashava,0,15,0,33.39,32.92
+BGD.5.8.5.10_1,Sirajganj,Royganj,Sonakhara,0,15,0,31.99,31.34
+BGD.5.8.8.4_1,Sirajganj,Tarash,Magura Binod,0,15,0,32.4,32.03
+BGD.5.8.8.3_1,Sirajganj,Tarash,Madhainagar,0,15,0,31.52,30.99
+BGD.5.8.8.2_1,Sirajganj,Tarash,Deshigram,0,15,0,31.34,30.87
+BGD.5.8.8.1_1,Sirajganj,Tarash,Baruhas,0,15,0,31.83,31.09
+BGD.5.8.7.10_1,Sirajganj,Sirajganj Sadar,Shialkul,0,15,0,32.96,32.23
+BGD.5.8.9.6_1,Sirajganj,Ullah Para,Mohanpur,0,15,0,32.27,31.74
+BGD.5.8.9.5_1,Sirajganj,Ullah Para,Hatikumrul,0,15,0,32.53,31.98
+BGD.5.8.9.4_1,Sirajganj,Ullah Para,Durganagar,0,15,0,32.42,32.08
+BGD.5.8.9.3_1,Sirajganj,Ullah Para,Barahar,0,15,0,32.59,32.06
+BGD.5.8.9.2_1,Sirajganj,Ullah Para,Bara Pangashi,0,15,0,31.69,31.37
+BGD.5.8.9.1_1,Sirajganj,Ullah Para,Bangala,0,15,0,32.12,31.37
+BGD.5.8.8.8_1,Sirajganj,Tarash,Tarash,0,15,0,32.07,31.3
+BGD.5.8.8.7_1,Sirajganj,Tarash,Talam,0,15,0,31.48,30.91
+BGD.5.8.8.6_1,Sirajganj,Tarash,Saguna,0,15,0,32.59,31.94
+BGD.5.8.9.12_1,Sirajganj,Ullah Para,Udhunia,0,15,0,31.93,31.44
+BGD.5.8.9.11_1,Sirajganj,Ullah Para,Salap,0,15,0,33.29,32.13
+BGD.5.8.9.10_1,Sirajganj,Ullah Para,Salanga,0,15,0,31.95,31.22
+BGD.5.8.9.9_1,Sirajganj,Ullah Para,Ramkrishnapur,0,15,0,32.02,31.34
+BGD.5.8.9.8_1,Sirajganj,Ullah Para,Purnimaganti,0,15,0,32.14,31.6
+BGD.5.1.5.5_1,Bogra,Gabtali,Gabtali Paurashava,0,15,0,32.56,31.79
+BGD.5.8.7.8_1,Sirajganj,Sirajganj Sadar,Ratankandi,0,15,0,33.03,32.15
+BGD.5.1.2.5_1,Bogra,Bogra Sadar,Lahiri Para,0,15,0,31.91,32.67
+BGD.5.8.7.6_1,Sirajganj,Sirajganj Sadar,Khoksabari,0,15,0,33.63,33.86
+BGD.5.1.2.6_1,Bogra,Bogra Sadar,Namuja,0,15,0,32.03,32.08
+BGD.5.8.5.1_1,Sirajganj,Royganj,Brahmagachha,0,15,0,32.59,31.5
+BGD.5.8.7.3_1,Sirajganj,Sirajganj Sadar,Chhangachha,0,15,0,32.99,33.34
+BGD.5.8.7.2_1,Sirajganj,Sirajganj Sadar,Bahuli,0,15,0,32.4,31.87
+BGD.5.8.9.13_1,Sirajganj,Ullah Para,Ullah Para,0,15,0,32.48,31.98
+BGD.5.3.4.4_1,Naogaon,Mahadebpur,Enayetpur,0,15,0,31.57,31.5
+BGD.5.3.4.3_1,Naogaon,Mahadebpur,Cheragpur,0,15,0,31.41,31.29
+BGD.5.3.4.2_1,Naogaon,Mahadebpur,Chandas,0,15,0,31.69,31.91
+BGD.5.3.4.1_1,Naogaon,Mahadebpur,Bhimpur,0,15,0,31.93,31.49
+BGD.5.3.5.6_1,Naogaon,Manda,Kanso Para,0,15,0,32.55,33.11
+BGD.5.3.5.5_1,Naogaon,Manda,Kalikapur,0,15,0,32.72,33.15
+BGD.5.3.5.4_1,Naogaon,Manda,Ganeshpur,0,15,0,32.76,33.13
+BGD.5.3.5.3_1,Naogaon,Manda,Bishnupur,0,15,0,32.84,33.44
+BGD.5.3.5.2_1,Naogaon,Manda,Bharso,0,15,0,30.54,31.29
+BGD.5.3.5.1_1,Naogaon,Manda,Bhalain,0,15,0,32.11,32.01
+BGD.5.3.4.10_1,Naogaon,Mahadebpur,Uttargram,0,15,0,32.12,32.2
+BGD.5.3.4.9_1,Naogaon,Mahadebpur,Safapur,0,15,0,32.84,33.17
+BGD.5.3.8.1_1,Naogaon,Patnitala,Akbarpur,0,15,0,31.45,31.25
+BGD.5.3.5.13_1,Naogaon,Manda,Prasadpur,0,15,0,32.24,32.65
+BGD.5.3.5.12_1,Naogaon,Manda,Paranpur,0,15,0,31.65,31.82
+BGD.5.3.5.11_1,Naogaon,Manda,Nurullabad,0,15,0,32.89,33.28
+BGD.5.3.5.10_1,Naogaon,Manda,Manda,0,15,0,32.27,32.78
+BGD.5.3.5.9_1,Naogaon,Manda,Mainani,0,15,0,32.49,33.1
+BGD.5.3.5.8_1,Naogaon,Manda,Kusumba,0,15,0,32.86,33.53
+BGD.5.3.5.7_1,Naogaon,Manda,Kashab,0,15,0,32.17,32.17
+BGD.5.2.5.2_1,Joypurhat,Panchbibi,Atapur,0,15,0,31.92,31.04
+BGD.5.2.5.1_1,Joypurhat,Panchbibi,Aolai,0,15,0,31.48,30.6
+BGD.5.2.4.5_1,Joypurhat,Khetlal,Mamudpur,0,15,0,32.14,31.49
+BGD.5.2.4.4_1,Joypurhat,Khetlal,Khetlal,0,15,0,32.29,31.43
+BGD.5.2.4.3_1,Joypurhat,Khetlal,Batara,0,15,0,32.79,31.66
+BGD.5.2.4.2_1,Joypurhat,Khetlal,Barail,0,15,0,32.08,31.19
+BGD.5.3.5.14_1,Naogaon,Manda,Tentulia,0,15,0,32.34,32.19
+BGD.5.1.11.11_1,Bogra,Shibganj,Saidpur,0,15,0,31.27,31.67
+BGD.5.2.1.5_1,Joypurhat,Akkelpur,Sonamukhi,0,15,0,32.84,32.38
+BGD.5.2.1.4_1,Joypurhat,Akkelpur,Rukindipur,0,15,0,33.23,32.91
+BGD.5.6.6.1_1,Pabna,Ishwardi,Dashuria,0,15,0,33.69,34.82
+BGD.5.1.3.3_1,Bogra,Dhunat,Chikashi,0,15,0,32.27,31.28
+BGD.5.6.5.5_1,Pabna,Faridpur,Faridpur Paurashava,0,15,0,34.22,33.88
+BGD.5.6.5.4_1,Pabna,Faridpur,Faridpur,0,15,0,34.54,33.91
+BGD.5.6.7.4_1,Pabna,Pabna Sadar,Dapunia,0,15,0,34.05,35.06
+BGD.5.6.1.6_1,Pabna,Atgharia,Majh Para,0,15,0,33.84,33.67
+BGD.5.6.1.2_1,Pabna,Atgharia,Chandba,0,15,0,33.82,34.29
+BGD.5.6.1.1_1,Pabna,Atgharia,Atgharia Paurashava,0,15,0,33.79,35.19
+BGD.5.5.5.15_1,Nawabganj,Shibganj,Shyampur,0,15,0,33.45,34.54
+BGD.5.6.2.1_1,Pabna,Bera,Bera Paurashava,0,15,0,35.22,34.9
+BGD.5.3.4.5_1,Naogaon,Mahadebpur,Hatur,0,15,0,31.58,31.67
+BGD.5.6.3.5_1,Pabna,Bhangura,Khan Marich,0,15,0,31.82,31.66
+BGD.5.6.3.4_1,Pabna,Bhangura,Dil Pasar,0,15,0,32.25,31.48
+BGD.5.6.3.3_1,Pabna,Bhangura,Bhangura Paurashava,0,15,0,34.53,34.68
+BGD.5.6.3.2_1,Pabna,Bhangura,Bhangura,0,15,0,33.23,33.16
+BGD.5.6.3.1_1,Pabna,Bhangura,Ashta Manisha,0,15,0,32.56,32.5
+BGD.5.6.4.7_1,Pabna,Chatmohar,Handial,0,15,0,32.42,32.33
+BGD.5.6.4.6_1,Pabna,Chatmohar,Gunaigachha,0,15,0,34.47,35.25
+BGD.5.6.4.2_1,Pabna,Chatmohar,Chatmohar Paurashava,0,15,0,35.04,34.96
+BGD.5.6.4.1_1,Pabna,Chatmohar,Bilchalan,0,15,0,34.06,34.84
+BGD.5.6.3.7_1,Pabna,Bhangura,Parbhanguria,0,15,0,34.17,34.2
+BGD.5.5.4.2_1,Nawabganj,Nawabganj Sadar,Balidanga,0,15,0,33.1,33.85
+BGD.5.5.3.3_1,Nawabganj,Nachole,Nachole,0,15,0,33.8,34.1
+BGD.5.3.4.6_1,Naogaon,Mahadebpur,Khajur,0,15,0,31.93,31.98
+BGD.5.6.3.6_1,Pabna,Bhangura,Munotosh,0,15,0,34.05,34.79
+BGD.5.5.2.1_1,Nawabganj,Gomastapur,Alinagar,0,15,0,32.62,33.52
+BGD.5.5.1.4_1,Nawabganj,Bholahat,Jambaria,0,15,0,32.9,34.71
+BGD.5.5.1.3_1,Nawabganj,Bholahat,Gohalbari,0,15,0,31.74,32.88
+BGD.5.5.1.2_1,Nawabganj,Bholahat,Daldali,0,15,0,32.15,33.23
+BGD.5.5.1.1_1,Nawabganj,Bholahat,Bholahat,0,15,0,32.89,34.36
+BGD.5.4.6.13_1,Natore,Singra,Tajpur,0,15,0,31.51,31.49
+BGD.5.5.3.2_1,Nawabganj,Nachole,Kasba,0,15,0,34.22,35.46
+BGD.5.5.3.1_1,Nawabganj,Nachole,Fatehpur,0,15,0,32.85,33.85
+BGD.5.5.2.9_1,Nawabganj,Gomastapur,Rohanpur,0,15,0,32.1,33.08
+BGD.5.5.2.8_1,Nawabganj,Gomastapur,Rahanpur Paurashava,0,15,0,33.06,33.59
+BGD.5.5.2.7_1,Nawabganj,Gomastapur,Radhanagar,0,15,0,31.29,32.43
+BGD.5.5.2.5_1,Nawabganj,Gomastapur,Gomastapur,0,15,0,32.57,32.95
+BGD.5.5.2.4_1,Nawabganj,Gomastapur,Chowdala,0,15,0,33.55,34.63
+BGD.5.2.4.1_1,Joypurhat,Khetlal,Alampur,0,15,0,31.93,31.18
+BGD.5.4.3.3_1,Natore,Gurudaspur,Dharabarisha,0,15,0,34.2,34.86
+BGD.5.4.3.2_1,Natore,Gurudaspur,Chapila,0,15,0,33.13,34.07
+BGD.5.4.3.1_1,Natore,Gurudaspur,Biaghat,0,15,0,32.75,33.79
+BGD.5.4.2.8_1,Natore,Baraigram,Majgaon,0,15,0,34.79,35.67
+BGD.5.4.2.7_1,Natore,Baraigram,Jonail,0,15,0,34.17,35.26
+BGD.5.3.7.1_1,Naogaon,Niamatpur,Bahadurpur,0,15,0,33.03,32.4
+BGD.5.3.6.13_1,Naogaon,Naogaon Sadar,Tilakpur,0,15,0,33.11,33.62
+BGD.5.3.6.12_1,Naogaon,Naogaon Sadar,Sekherpur,0,15,0,31.53,31.09
+BGD.5.3.6.11_1,Naogaon,Naogaon Sadar,Sailgachhi,0,15,0,31.68,31.9
+BGD.5.3.6.10_1,Naogaon,Naogaon Sadar,Naogaon Paurashava,0,15,0,33.54,33.45
+BGD.5.3.6.9_1,Naogaon,Naogaon Sadar,Kirtipur,0,15,0,33.24,34.07
+BGD.5.3.8.3_1,Naogaon,Patnitala,Dibar,0,15,0,33.05,34.53
+BGD.5.3.8.2_1,Naogaon,Patnitala,Amair,0,15,0,31.51,31.69
+BGD.5.4.3.4_1,Natore,Gurudaspur,Gurudaspur Paurashava,0,15,0,34.24,35.05
+BGD.5.2.3.6_1,Joypurhat,Kalai,Zindarpur,0,15,0,32.03,31.3
+BGD.5.3.1.1_1,Naogaon,Atrai,Ahsanganj,0,15,0,33.06,32.6
+BGD.5.2.5.9_1,Joypurhat,Panchbibi,Panchbibi Paurashava,0,15,0,33.6,33.89
+BGD.5.5.4.8_1,Nawabganj,Nawabganj Sadar,Gobratala,0,15,0,32.07,32.98
+BGD.5.5.4.7_1,Nawabganj,Nawabganj Sadar,Debinagar,0,15,0,34.16,34.63
+BGD.5.5.5.4_1,Nawabganj,Shibganj,Dhainagar,0,15,0,33.14,34.93
+BGD.5.5.5.3_1,Nawabganj,Shibganj,Daipukuria,0,15,0,32.89,34.76
+BGD.5.5.5.2_1,Nawabganj,Shibganj,Chak Kirti,0,15,0,32.96,34.59
+BGD.5.5.5.1_1,Nawabganj,Shibganj,Binodpur,0,15,0,33.21,34.35
+BGD.5.5.5.13_1,Nawabganj,Shibganj,Shahbajpur,0,15,0,33.03,34.63
+BGD.5.5.5.10_1,Nawabganj,Shibganj,Naya Naobhanga,0,15,0,34.51,35.64
+BGD.5.5.5.9_1,Nawabganj,Shibganj,Mobarakpur,0,15,0,32.97,34.8
+BGD.5.5.5.8_1,Nawabganj,Shibganj,Manakosa,0,15,0,32.44,33.81
+BGD.5.5.2.2_1,Nawabganj,Gomastapur,Bhangabaria,0,15,0,32.46,33.27
+BGD.5.4.6.3_1,Natore,Singra,Chhatar Dighi,0,15,0,31.25,30.83
+BGD.5.4.6.2_1,Natore,Singra,Chaugram,0,15,0,30.97,30.82
+BGD.5.4.6.1_1,Natore,Singra,Chamari,0,15,0,33.25,34.01
+BGD.5.4.5.13_1,Natore,Natore Sadar,Piprul,0,15,0,34.2,34.31
+BGD.5.4.6.12_1,Natore,Singra,Sukash,0,15,0,31.68,31.0
+BGD.5.4.6.11_1,Natore,Singra,Singra Paurashava,0,15,0,32.59,32.2
+BGD.5.4.6.10_1,Natore,Singra,Sherkole,0,15,0,32.18,32.38
+BGD.5.4.6.9_1,Natore,Singra,Ramananda Khajura,0,15,0,31.06,30.76
+BGD.5.4.6.8_1,Natore,Singra,Lalore,0,15,0,32.46,33.31
+BGD.5.4.6.7_1,Natore,Singra,Kalam,0,15,0,32.97,33.18
+BGD.5.4.6.6_1,Natore,Singra,Italy,0,15,0,31.42,30.87
+BGD.5.4.6.5_1,Natore,Singra,Hatiandaha,0,15,0,33.16,34.31
+BGD.5.5.2.3_1,Nawabganj,Gomastapur,Boalia,0,15,0,32.31,33.26
+BGD.5.4.6.4_1,Natore,Singra,Dahia,0,15,0,31.57,31.12

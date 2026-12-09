@@ -1,0 +1,74 @@
+District,Upazila,Population_2022,Quintile_2022,HCR_upper_2022_pct,SE_2022,Quintile_2010,HCR_upper_2010_pct,SE_2010,Upazila_StudyDataset
+Bogura,Adamdighi,203653,Very Low (Q1),9.4,4.8,Low (Q2),24.3,4.2,Adamdighi
+Bogura,Bogura Sadar,619584,Very Low (Q1),6.9,1.1,Low (Q2),22.0,2.9,Bogra Sadar
+Bogura,Dhunat,305280,Low (Q2),11.1,3.7,High (Q4),42.7,5.6,Dhunat
+Bogura,Dupchachia,191034,Very Low (Q1),7.0,5.5,Low (Q2),25.9,5.7,Dhupchanchia
+Bogura,Gabtali,340500,Low (Q2),14.5,3.5,Low (Q2),30.2,4.4,Gabtali
+Bogura,Kahaloo,232354,Low (Q2),10.2,2.4,Low (Q2),24.4,4.7,Kahaloo
+Bogura,Nandigram,197429,Low (Q2),12.2,6.9,Moderate (Q3),32.6,5.5,Nandigram
+Bogura,Sariakandi,274313,Very High (Q5),30.1,4.2,High (Q4),46.0,4.5,Sariakandi
+Bogura,Shajahanpur,321601,Very Low (Q1),4.5,2.0,Low (Q2),24.2,5.6,Shajahanpur
+Bogura,Sherpur,377535,Moderate (Q3),17.0,4.3,Moderate (Q3),33.6,7.1,Sherpur
+Bogura,Shibganj,397401,Low (Q2),10.0,2.9,Moderate (Q3),33.0,4.4,Shibganj
+Bogura,Sonatala,191233,Moderate (Q3),15.6,9.7,Moderate (Q3),34.9,4.1,Sonatola
+Joypurhat,Akkelpur,142453,Low (Q2),11.0,3.3,Moderate (Q3),34.5,5.8,Akkelpur
+Joypurhat,Joypurhat Sadar,305288,Moderate (Q3),15.7,5.6,Low (Q2),31.6,3.7,Joypurhat Sadar
+Joypurhat,Kalai,144692,High (Q4),22.3,2.8,Moderate (Q3),41.0,3.5,Kalai
+Joypurhat,Khetlal,110148,Moderate (Q3),15.3,7.5,Moderate (Q3),35.4,7.4,Khetlal
+Joypurhat,Panchbibi,235529,Low (Q2),12.5,3.5,Moderate (Q3),34.9,4.6,Panchbibi
+Naogaon,Atrai,199340,Moderate (Q3),16.7,9.4,Low (Q2),25.6,4.0,Atrai
+Naogaon,Badalgachhi,205188,High (Q4),25.7,3.6,Very Low (Q1),20.3,5.3,Badalgachhi
+Naogaon,Dhamoirhat,191550,Moderate (Q3),15.3,8.2,Low (Q2),23.7,3.9,Dhamoirhat
+Naogaon,Manda,377730,Low (Q2),12.2,2.5,Low (Q2),21.7,3.5,Manda
+Naogaon,Mahadebpur,303069,Moderate (Q3),16.5,9.2,Low (Q2),23.2,4.4,Mahadebpur
+Naogaon,Naogaon Sadar,431886,Very Low (Q1),7.3,2.7,Low (Q2),22.2,4.0,Naogaon Sadar
+Naogaon,Niamatpur,267524,Low (Q2),12.7,4.1,Low (Q2),23.4,2.8,Niamatpur
+Naogaon,Patnitala,246650,Moderate (Q3),17.9,3.5,Low (Q2),21.5,6.6,Patnitala
+Naogaon,Porsha,141195,High (Q4),23.2,8.9,Very Low (Q1),20.0,6.7,Porsha
+Naogaon,Raninagar,188634,Moderate (Q3),16.6,8.5,Very Low (Q1),16.7,4.1,Raninagar
+Naogaon,Sapahar,179151,Very High (Q5),32.2,4.7,Low (Q2),25.3,6.1,Sapahar
+Natore,Bagatipara,137075,High (Q4),21.6,10.1,High (Q4),49.6,4.6,Bagati Para
+Natore,Baraigram,305580,High (Q4),23.7,4.6,Moderate (Q3),39.9,4.7,Baraigram
+Natore,Gurudaspur,229210,Very High (Q5),40.2,5.8,Very High (Q5),50.5,6.6,Gurudaspur
+Natore,Lalpur,303782,High (Q4),23.1,11.4,High (Q4),47.1,5.1,Lalpur
+Natore,Naldanga,134133,Moderate (Q3),16.5,4.8,High (Q4),49.3,4.6,
+Natore,Natore Sadar,343908,High (Q4),22.2,11.4,Moderate (Q3),40.5,4.2,Natore Sadar
+Natore,Singra,374370,High (Q4),22.4,4.0,High (Q4),45.6,6.0,Singra
+Chapainawabganj,Bholahat,112715,Very High (Q5),31.9,5.5,Low (Q2),26.3,7.2,Bholahat
+Chapainawabganj,Gomastapur,300418,Very High (Q5),36.6,14.2,Moderate (Q3),32.1,4.8,Gomastapur
+Chapainawabganj,Nachole,165910,Moderate (Q3),19.9,6.0,Low (Q2),29.8,7.5,Nachole
+Chapainawabganj,Chapainawabganj Sadar,573178,High (Q4),27.2,3.3,Low (Q2),31.9,4.0,Nawabganj Sadar
+Chapainawabganj,Shibganj,664254,Very High (Q5),44.6,4.9,Moderate (Q3),33.0,4.4,Shibganj
+Pabna,Atgharia,176663,Low (Q2),11.6,6.3,High (Q4),44.3,4.6,Atgharia
+Pabna,Bera,298608,Moderate (Q3),17.7,3.4,High (Q4),47.4,6.2,Bera
+Pabna,Bhangura,134879,Low (Q2),13.9,7.3,High (Q4),41.2,6.9,Bhangura
+Pabna,Chatmohar,329279,Moderate (Q3),15.3,3.2,Moderate (Q3),36.6,5.5,Chatmohar
+Pabna,Faridpur,139141,Low (Q2),12.3,4.0,Moderate (Q3),37.9,7.1,Faridpur
+Pabna,Ishwardi,378350,Low (Q2),11.9,4.7,Low (Q2),31.7,4.0,Ishwardi
+Pabna,Pabna Sadar,685156,Very Low (Q1),7.2,1.9,Moderate (Q3),40.8,3.8,Pabna Sadar
+Pabna,Santhia,407301,Low (Q2),12.3,3.5,Low (Q2),30.3,4.7,Santhia
+Pabna,Sujanagar,302873,Low (Q2),13.6,7.4,High (Q4),48.0,5.9,Sujanagar
+Rajshahi,Bagha,194242,Low (Q2),12.7,3.9,Moderate (Q3),33.9,4.0,Bagha
+Rajshahi,Bagmara,371140,Low (Q2),13.5,3.4,Low (Q2),30.0,4.8,Baghmara
+Rajshahi,Boalia,177894,Very Low (Q1),5.3,1.2,Moderate (Q3),32.7,4.6,Boalia
+Rajshahi,Chandrima,58144,Low (Q2),10.8,5.8,Moderate (Q3),35.5,5.5,
+Rajshahi,Charghat,222754,Low (Q2),13.1,7.2,Moderate (Q3),35.5,6.6,Charghat
+Rajshahi,Durgapur,196570,Moderate (Q3),15.4,2.9,Moderate (Q3),40.1,4.2,Durgapur
+Rajshahi,Godagari,372994,High (Q4),23.9,3.8,Moderate (Q3),38.0,3.6,Godagari
+Rajshahi,Kashiadanga,42410,Very Low (Q1),9.7,2.4,Moderate (Q3),34.4,6.3,
+Rajshahi,Matihar,59116,Moderate (Q3),15.7,2.7,Moderate (Q3),37.0,4.7,Matihar
+Rajshahi,Mohanpur,185120,Low (Q2),14.4,8.9,Moderate (Q3),35.0,4.4,Mohanpur
+Rajshahi,Paba,361328,Moderate (Q3),19.3,3.7,Moderate (Q3),37.5,4.3,Paba
+Rajshahi,Puthia,222489,Low (Q2),13.5,7.6,Low (Q2),31.4,6.3,Puthia
+Rajshahi,Rajpara,106376,Low (Q2),12.7,1.8,Low (Q2),24.0,4.6,Rajpara
+Rajshahi,Shah Makhdum,34954,Very Low (Q1),9.5,5.2,High (Q4),41.2,4.7,Shah Makhdum
+Rajshahi,Tanore,211001,Moderate (Q3),19.1,4.0,Moderate (Q3),40.7,4.1,Tanore
+Sirajganj,Belkuchi,390526,High (Q4),23.9,2.4,Very High (Q5),51.2,5.4,Belkuchi
+Sirajganj,Chouhali,136727,Low (Q2),14.5,6.4,Very High (Q5),61.7,8.9,Chauhali
+Sirajganj,Kamarkhanda,152314,Very Low (Q1),8.3,5.0,High (Q4),48.7,8.4,Kamarkhanda
+Sirajganj,Kazipur,278279,Moderate (Q3),18.3,2.3,Very High (Q5),56.4,4.1,Kazipur
+Sirajganj,Rayganj,340876,Very Low (Q1),3.6,2.8,Very High (Q5),56.5,8.4,Royganj
+Sirajganj,Shahjadpur,592610,Moderate (Q3),15.7,2.0,Very High (Q5),54.2,5.2,Shahjadpur
+Sirajganj,Sirajganj Sadar,608583,Very Low (Q1),3.8,2.2,High (Q4),48.1,5.0,Sirajganj Sadar
+Sirajganj,Tarash,209096,Very Low (Q1),3.7,2.1,Very High (Q5),59.0,6.1,Tarash
+Sirajganj,Ullapara,580839,Very Low (Q1),7.9,2.1,High (Q4),48.7,6.0,Ullah Para

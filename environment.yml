@@ -1,0 +1,19 @@
+name: rajshahi-heat-risk
+channels: [conda-forge]
+dependencies:
+  - python=3.13
+  - numpy=2.5
+  - pandas=3.0
+  - scipy=1.18
+  - geopandas=1.2
+  - shapely=2.2
+  - pyproj=3.8
+  - pyogrio=0.13
+  - matplotlib=3.11
+  - mapclassify=2.11
+  - libpysal=4.15
+  - esda=2.10
+  - openpyxl=3.1
+  - xlrd=2.0
+  - poppler          # pdftotext, only for 01_rebuild_bbs2022_dataset.py
+  - requests

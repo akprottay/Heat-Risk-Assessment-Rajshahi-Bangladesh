@@ -1,0 +1,7 @@
+indicator_set,component,share_var_logHR,r2_with_HR,spearman_H_E,r2_normalised
+"baseline (E = PD, BD)",H,0.679,0.645,0.164,0.667
+"baseline (E = PD, BD)",E,0.115,0.191,0.164,0.198
+"baseline (E = PD, BD)",V,0.206,0.131,0.164,0.135
+"original set (E = PD, BD, NDBI)",H,0.544,0.735,0.736,0.557
+"original set (E = PD, BD, NDBI)",E,0.317,0.412,0.736,0.312
+"original set (E = PD, BD, NDBI)",V,0.139,0.173,0.736,0.131

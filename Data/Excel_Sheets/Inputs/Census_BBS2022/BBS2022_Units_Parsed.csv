@@ -1,0 +1,664 @@
+bbs_id,District,Upazila,Parent,Level,Name,HH,Pop,HHS,HQ,DT,NWR,WU,LR,FE,EP
+2,Bogura,Adamdighi Upazila,,Paurashava,Santahar Paurashava,9532,35009,3.61,33.76,3.7,37.23,0.08,77.97,67.44,0.48
+12,Bogura,Adamdighi Upazila,,Union,Adamdighi Union,9122,33670,3.64,65.04,1.89,30.31,0.14,76.29,71.89,0.65
+13,Bogura,Adamdighi Upazila,,Union,Chanpapur Union,6998,24798,3.53,83.5,0.68,27.79,0.0,71.11,77.99,0.63
+14,Bogura,Adamdighi Upazila,,Union,Chhatiangram Union,9407,32396,3.43,72.66,1.19,29.74,0.01,74.9,71.03,0.96
+15,Bogura,Adamdighi Upazila,,Union,Kundagram Union,7214,25699,3.52,78.42,1.41,29.79,0.04,69.13,71.47,0.58
+16,Bogura,Adamdighi Upazila,,Union,Nasratpur Union,7913,28881,3.63,74.49,0.61,29.96,0.03,72.1,74.11,0.81
+17,Bogura,Adamdighi Upazila,,Union,Santahar Union,7045,26344,3.73,65.62,0.28,31.02,0.06,70.55,73.13,0.45
+19,Bogura,Bogura Sadar Upazila,,Paurashava,Bogura Paurashava,110052,422969,3.65,13.14,7.6,40.36,0.06,86.43,64.38,0.21
+40,Bogura,Bogura Sadar Upazila,,Union,Erulia Union,8596,31581,3.61,58.73,1.8,32.0,0.0,74.79,77.22,0.65
+41,Bogura,Bogura Sadar Upazila,,Union,Fanpore Union,3802,14550,3.71,51.95,3.27,31.61,0.0,77.82,71.85,0.53
+42,Bogura,Bogura Sadar Upazila,,Union,Gokul Union,8157,30520,3.71,56.52,1.41,32.14,0.0,73.16,61.96,0.74
+43,Bogura,Bogura Sadar Upazila,,Union,Lahiripara Union,7936,29653,3.72,62.32,0.7,31.96,0.01,68.14,68.97,0.62
+44,Bogura,Bogura Sadar Upazila,,Union,Namuja Union,7048,25650,3.62,74.38,0.81,29.03,0.1,65.29,75.18,0.9
+45,Bogura,Bogura Sadar Upazila,,Union,Nishindara Union,4245,17956,3.72,32.08,15.29,40.89,0.0,81.05,67.57,0.39
+46,Bogura,Bogura Sadar Upazila,,Union,Noongola Union,5838,21801,3.72,64.65,0.58,30.81,0.0,71.8,74.97,0.74
+47,Bogura,Bogura Sadar Upazila,,Union,Razapur Union,2725,10305,3.69,61.58,2.8,32.08,0.0,68.04,72.05,1.36
+48,Bogura,Bogura Sadar Upazila,,Union,Sabgram Union,5105,19661,3.82,53.29,1.0,31.62,0.0,71.65,72.01,0.67
+49,Bogura,Bogura Sadar Upazila,,Union,Shakharia Union,4326,16376,3.79,59.28,0.2,33.43,0.02,67.21,69.35,0.76
+50,Bogura,Bogura Sadar Upazila,,Union,Sheikherkola Union,4289,16768,3.77,59.71,4.03,32.05,0.0,71.08,63.49,0.73
+52,Bogura,Dhunat Upazila,,Paurashava,Dhunat Paurashava,4281,16505,3.79,42.37,2.9,35.31,0.0,72.31,70.87,0.68
+62,Bogura,Dhunat Upazila,,Union,Bhandarbari Union,5028,17682,3.51,79.86,0.27,36.53,0.0,52.53,81.21,0.88
+63,Bogura,Dhunat Upazila,,Union,Chikashi Union,7790,28409,3.63,79.78,0.84,34.37,0.0,53.98,83.96,0.99
+64,Bogura,Dhunat Upazila,,Union,Choukibari Union,9345,31791,3.39,81.41,0.58,30.64,0.0,57.94,80.38,0.73
+65,Bogura,Dhunat Upazila,,Union,Dhunat Union,8206,30997,3.74,77.02,1.17,31.69,0.01,57.77,80.0,0.79
+66,Bogura,Dhunat Upazila,,Union,Elangi Union,6234,23062,3.68,83.0,0.59,31.79,0.02,57.23,75.23,0.67
+67,Bogura,Dhunat Upazila,,Union,Gopalnagar Union,8107,28976,3.57,83.83,0.39,32.81,0.0,50.13,81.66,0.77
+68,Bogura,Dhunat Upazila,,Union,Gosaibari Union,9020,33120,3.67,78.34,0.11,34.2,0.09,51.78,73.96,1.21
+69,Bogura,Dhunat Upazila,,Union,Kalerpara Union,7762,28335,3.64,82.81,0.53,32.09,0.06,56.23,76.1,1.3
+70,Bogura,Dhunat Upazila,,Union,Mathurapur Union,9200,33895,3.67,80.61,0.58,32.01,0.04,54.7,79.45,0.52
+71,Bogura,Dhunat Upazila,,Union,Nimgachhi Union,9531,34749,3.62,78.4,0.85,33.04,0.0,57.99,79.81,0.59
+73,Bogura,Dupchachia Upazila,,Paurashava,Dupchachia Paurashava,7858,28700,3.6,30.34,2.54,34.54,0.0,78.72,62.89,0.75
+83,Bogura,Dupchachia Upazila,,Paurashava,Talora Paurashava,5324,20667,3.52,61.02,9.71,34.95,0.04,77.02,70.07,1.19
+93,Bogura,Dupchachia Upazila,,Union,Chamrul Union,8627,29389,3.39,81.06,0.63,29.2,0.03,66.2,72.5,0.8
+94,Bogura,Dupchachia Upazila,,Union,Dupchachia Union,5753,20832,3.58,73.45,1.26,28.49,0.02,68.65,65.83,0.84
+95,Bogura,Dupchachia Upazila,,Union,Gobindapur Union,9138,32428,3.52,71.54,1.05,30.07,0.03,70.6,71.35,1.01
+96,Bogura,Dupchachia Upazila,,Union,Gunahar Union,8164,27894,3.4,77.89,0.7,29.06,0.03,63.14,73.59,0.71
+97,Bogura,Dupchachia Upazila,,Union,Talora Union,3810,13600,3.55,76.47,0.83,29.5,0.0,69.64,69.32,0.84
+98,Bogura,Dupchachia Upazila,,Union,Zianagar Union,6248,21565,3.42,80.12,0.97,28.88,0.16,64.36,71.93,1.31
+100,Bogura,Gabtali Upazila,,Paurashava,Gabtali Paurashava,6610,24620,3.71,54.74,0.86,37.15,0.0,75.42,71.23,0.49
+110,Bogura,Gabtali Upazila,,Union,Baliadighi Union,7482,27493,3.65,81.18,0.71,33.06,0.01,61.2,75.55,0.95
+111,Bogura,Gabtali Upazila,,Union,Dakkhinpara Union,5133,18808,3.62,71.39,1.48,32.05,0.02,65.66,70.44,0.55
+112,Bogura,Gabtali Upazila,,Union,Durgahata Union,9989,36838,3.68,75.3,0.54,34.67,0.0,57.99,81.73,0.63
+113,Bogura,Gabtali Upazila,,Union,Gabtali Union,4458,17057,3.77,67.89,1.79,35.78,0.0,71.76,77.74,0.77
+114,Bogura,Gabtali Upazila,,Union,Kagail Union,6730,25055,3.69,69.29,0.98,29.95,0.0,67.24,69.49,1.07
+115,Bogura,Gabtali Upazila,,Union,Mahishaban Union,9482,35316,3.68,68.62,1.38,32.46,0.0,62.86,82.14,0.64
+116,Bogura,Gabtali Upazila,,Union,Naruamala Union,7191,27215,3.72,68.38,1.8,32.19,0.0,68.74,68.92,0.57
+117,Bogura,Gabtali Upazila,,Union,Nashipur Union,6391,23608,3.59,74.17,3.24,35.15,0.02,62.85,77.74,0.69
+118,Bogura,Gabtali Upazila,,Union,Nepaltali Union,6908,24710,3.56,70.05,0.8,33.7,0.03,60.8,74.3,1.0
+119,Bogura,Gabtali Upazila,,Union,Rameshwarpur Union,7914,28735,3.59,60.74,1.4,33.11,0.0,63.72,78.42,0.71
+120,Bogura,Gabtali Upazila,,Union,Sonaray Union,8005,29246,3.63,68.09,0.94,33.46,0.01,60.66,73.54,1.11
+121,Bogura,Gabtali Upazila,,Union,Sukhanpukur Union,6989,26201,3.71,69.03,1.32,33.75,0.01,62.46,74.66,1.23
+123,Bogura,Kahaloo Upazila,,Paurashava,Kahaloo Paurashava,4310,15962,3.65,54.1,2.17,32.52,0.07,78.67,67.42,1.19
+133,Bogura,Kahaloo Upazila,,Union,Birkedar Union,7165,25840,3.57,67.5,1.7,29.05,0.0,73.01,74.49,0.97
+134,Bogura,Kahaloo Upazila,,Union,Durgapur Union,6577,24105,3.64,78.17,1.0,30.63,0.0,74.43,79.2,0.85
+135,Bogura,Kahaloo Upazila,,Union,Jamgram Union,7472,25816,3.43,85.83,0.86,27.68,0.0,70.52,84.69,0.34
+136,Bogura,Kahaloo Upazila,,Union,Kahaloo Union,5326,19452,3.64,82.3,0.45,29.58,0.0,70.26,76.43,0.98
+137,Bogura,Kahaloo Upazila,,Union,Kalai Union,5987,21315,3.55,80.29,0.59,28.29,0.0,69.13,69.16,0.65
+138,Bogura,Kahaloo Upazila,,Union,Malancha Union,8826,30358,3.42,75.86,0.92,27.82,0.02,70.04,81.96,0.48
+139,Bogura,Kahaloo Upazila,,Union,Murail Union,6550,24776,3.77,65.11,0.62,28.8,0.06,73.3,75.18,0.38
+140,Bogura,Kahaloo Upazila,,Union,Narahatta Union,6507,23503,3.6,65.79,0.58,30.34,0.06,71.05,71.85,0.4
+141,Bogura,Kahaloo Upazila,,Union,Paikar Union,6565,23458,3.55,73.18,0.86,31.19,0.0,65.51,75.6,0.43
+143,Bogura,Nandigram Upazila,,Paurashava,Nandigram Paurashava,5742,22275,3.73,65.98,4.72,33.11,0.0,73.49,74.23,0.7
+153,Bogura,Nandigram Upazila,,Union,Bhatgram Union,10873,40349,3.67,86.3,1.12,28.32,0.01,66.47,75.95,0.77
+154,Bogura,Nandigram Upazila,,Union,Bhatra Union,9667,37578,3.86,88.25,0.88,28.49,0.0,67.63,81.0,0.38
+155,Bogura,Nandigram Upazila,,Union,Burail Union,11287,41255,3.64,87.15,0.58,26.64,0.06,67.75,82.6,0.71
+156,Bogura,Nandigram Upazila,,Union,Nandigram Union,6044,23181,3.8,83.83,1.38,29.0,0.0,65.04,76.91,0.96
+157,Bogura,Nandigram Upazila,,Union,Thalta Majgram Union,10207,35656,3.45,89.03,1.32,28.18,0.06,69.16,82.44,0.64
+159,Bogura,Sariakandi Upazila,,Paurashava,Sariakandi Paurashava,5258,18818,3.51,47.14,2.32,34.72,0.0,66.48,76.56,0.38
+169,Bogura,Sariakandi Upazila,,Union,Bhelabari Union,5153,17866,3.45,71.9,0.45,33.83,0.25,61.64,82.34,0.95
+170,Bogura,Sariakandi Upazila,,Union,Bohail Union,6736,22300,3.31,93.22,0.17,26.5,0.31,47.44,93.14,0.42
+171,Bogura,Sariakandi Upazila,,Union,Chaluabari Union,5217,17024,3.26,98.71,0.19,26.47,0.25,48.2,93.3,5.03
+172,Bogura,Sariakandi Upazila,,Union,Chandanbaisha Union,5572,17697,3.16,87.3,0.6,31.13,0.07,64.75,83.4,2.01
+173,Bogura,Sariakandi Upazila,,Union,Fulbari Union,10587,36503,3.41,64.38,1.38,35.26,0.12,66.0,77.74,0.53
+174,Bogura,Sariakandi Upazila,,Union,Hat Sherpur Union,4974,16313,3.27,84.82,0.51,32.5,0.42,61.38,76.3,1.15
+175,Bogura,Sariakandi Upazila,,Union,Kajla Union,7048,24854,3.52,93.32,0.37,29.46,0.23,39.32,93.48,2.2
+176,Bogura,Sariakandi Upazila,,Union,Kamalpur Union,6498,21387,3.28,84.87,0.31,31.65,0.12,56.34,87.72,1.08
+177,Bogura,Sariakandi Upazila,,Union,Karnibari Union,7786,23055,2.94,85.26,0.75,30.41,0.03,54.82,85.78,1.88
+178,Bogura,Sariakandi Upazila,,Union,Kutubpur Union,7093,24463,3.43,71.49,0.6,35.93,0.17,63.19,81.89,1.16
+179,Bogura,Sariakandi Upazila,,Union,Narchi Union,5525,18591,3.36,70.18,0.16,36.38,0.24,58.75,79.89,0.56
+180,Bogura,Sariakandi Upazila,,Union,Sariakandi Union,5390,17328,3.2,77.21,0.56,34.18,0.26,60.05,73.55,1.04
+182,Bogura,Shajahanpur Upazila,,Paurashava,Bogura Paurashava,16360,63047,3.77,17.33,3.4,37.64,0.06,84.34,65.05,0.51
+186,Bogura,Shajahanpur Upazila,,Union,Amrul Union,7688,25947,3.36,77.63,0.39,29.25,0.08,64.34,79.53,0.72
+187,Bogura,Shajahanpur Upazila,,Union,Aria Union,11595,42076,3.6,43.92,1.5,35.58,0.07,77.79,71.85,0.77
+188,Bogura,Shajahanpur Upazila,,Union,Ashekpur Union,8768,33652,3.81,62.47,1.33,30.56,0.01,74.48,67.36,1.09
+189,Bogura,Shajahanpur Upazila,,Union,Bogura Cantonment Union,1386,11504,3.57,0.08,59.47,14.89,-0.0,99.18,23.85,0.08
+190,Bogura,Shajahanpur Upazila,,Union,Chopinagar Union,6728,24274,3.58,68.61,0.89,30.96,0.05,71.0,79.95,0.49
+191,Bogura,Shajahanpur Upazila,,Union,Gohail Union,8017,28314,3.52,80.12,0.68,26.71,0.04,67.28,82.77,0.65
+192,Bogura,Shajahanpur Upazila,,Union,Kharna Union,8840,31863,3.55,77.73,1.78,30.29,0.0,69.19,81.82,1.04
+193,Bogura,Shajahanpur Upazila,,Union,Khottapara Union,6732,25140,3.71,67.49,0.89,31.6,0.03,70.57,77.37,0.57
+194,Bogura,Shajahanpur Upazila,,Union,Madla Union,5428,20715,3.77,64.26,1.49,30.96,0.02,71.72,76.5,0.72
+195,Bogura,Shajahanpur Upazila,,Union,Majhira Union,7194,27144,3.73,40.53,1.48,36.48,0.01,82.69,71.1,0.31
+197,Bogura,Sherpur Upazila,,Paurashava,Sherpur Paurashava,8165,30058,3.58,10.14,4.45,37.84,0.0,85.12,61.79,0.29
+207,Bogura,Sherpur Upazila,,Union,Bhabanipur Union,8097,29958,3.62,73.51,2.79,29.21,0.06,62.62,76.08,1.47
+208,Bogura,Sherpur Upazila,,Union,Bishalpur Union,8437,31354,3.68,87.13,1.45,25.31,0.01,61.67,83.19,1.42
+209,Bogura,Sherpur Upazila,,Union,Garidaha Union,15691,56010,3.55,55.1,1.06,31.35,0.01,62.26,77.02,0.95
+210,Bogura,Sherpur Upazila,,Union,Khamarkandi Union,6630,23035,3.48,82.97,0.13,28.12,0.03,59.74,83.61,0.91
+211,Bogura,Sherpur Upazila,,Union,Khanpur Union,9043,34626,3.79,78.2,1.21,31.15,0.0,58.71,77.08,1.24
+212,Bogura,Sherpur Upazila,,Union,Kusumbi Union,12143,45015,3.66,71.12,1.55,30.26,0.0,61.7,80.58,1.36
+213,Bogura,Sherpur Upazila,,Union,Mirzapur Union,6823,24601,3.57,72.99,1.66,29.51,0.06,60.22,77.77,2.25
+214,Bogura,Sherpur Upazila,,Union,Shahbandagi Union,13681,51874,3.76,48.04,1.28,33.01,0.01,65.65,69.41,0.7
+215,Bogura,Sherpur Upazila,,Union,Simabari Union,7469,27952,3.72,66.75,1.18,30.43,0.01,62.03,79.78,0.71
+216,Bogura,Sherpur Upazila,,Union,Sughat Union,7747,29056,3.73,82.93,0.82,30.57,0.05,56.05,82.57,0.71
+218,Bogura,Shibganj Upazila,,Paurashava,Shibganj Paurashava,6416,23714,3.69,56.53,0.71,32.22,0.01,69.71,73.48,1.08
+228,Bogura,Shibganj Upazila,,Union,Atmul Union,10144,33026,3.22,76.78,1.23,29.01,0.05,61.53,77.49,0.6
+229,Bogura,Shibganj Upazila,,Union,Bihar Union,6334,22127,3.44,72.54,2.0,30.91,0.19,63.56,78.2,0.83
+230,Bogura,Shibganj Upazila,,Union,Buriganj Union,7624,24890,3.22,79.82,1.69,29.38,0.05,62.22,80.31,1.12
+231,Bogura,Shibganj Upazila,,Union,Deuli Union,8800,31334,3.56,69.27,0.22,31.43,0.0,61.16,74.96,0.82
+232,Bogura,Shibganj Upazila,,Union,Kichak Union,9964,34025,3.4,73.78,0.64,30.72,0.0,62.1,76.91,0.7
+233,Bogura,Shibganj Upazila,,Union,Majhihatta Union,6997,23684,3.37,83.12,0.75,26.53,0.0,63.84,77.69,0.92
+234,Bogura,Shibganj Upazila,,Union,Maydanhata Union,9822,33701,3.42,66.62,0.31,28.62,0.01,58.44,77.17,0.73
+235,Bogura,Shibganj Upazila,,Union,Mokamtala Union,10816,38936,3.59,56.15,0.67,32.69,0.07,66.74,74.5,0.85
+236,Bogura,Shibganj Upazila,,Union,Pirab Union,7451,24417,3.28,80.48,0.03,25.43,0.0,68.82,76.88,0.54
+237,Bogura,Shibganj Upazila,,Union,Raynagar Union,9654,35440,3.69,59.66,0.74,32.21,0.26,65.52,72.45,1.13
+238,Bogura,Shibganj Upazila,,Union,Shibganj Union,11606,41455,3.56,60.05,0.43,29.59,0.04,61.17,77.88,0.29
+239,Bogura,Shibganj Upazila,,Union,Syedpur Union,9490,33707,3.54,80.32,0.63,29.42,0.0,58.04,73.89,0.76
+241,Bogura,Sonatala Upazila,,Paurashava,Sonatala Paurashava,7188,26770,3.66,50.45,2.42,36.58,0.01,73.24,60.16,0.43
+251,Bogura,Sonatala Upazila,,Union,Balua Union,7143,25942,3.59,67.86,0.0,33.59,0.08,65.52,63.48,0.53
+252,Bogura,Sonatala Upazila,,Union,Digdair Union,8854,31193,3.5,72.18,0.01,33.25,0.01,60.15,77.93,0.91
+253,Bogura,Sonatala Upazila,,Union,Jorgachha Union,9876,36426,3.67,72.08,0.0,36.15,0.0,66.77,70.91,0.71
+254,Bogura,Sonatala Upazila,,Union,Madhupur Union,5677,20851,3.65,77.11,0.0,36.89,0.0,56.35,65.9,0.97
+255,Bogura,Sonatala Upazila,,Union,Pakulla Union,6525,23010,3.5,77.99,0.0,37.1,0.0,54.71,79.07,1.06
+256,Bogura,Sonatala Upazila,,Union,Sonatala Union,4204,15594,3.66,75.11,0.0,36.61,0.0,59.47,67.75,1.14
+257,Bogura,Sonatala Upazila,,Union,Tekani Chukainagar Union,3953,13677,3.46,89.16,0.0,35.19,0.0,51.95,82.3,1.95
+260,Joypurhat,Akkelpur Upazila,,Paurashava,Akkelpur Paurashava,7759,28166,3.54,43.88,3.4,34.15,0.05,74.39,67.67,1.42
+270,Joypurhat,Akkelpur Upazila,,Union,Gopinathpur Union,6975,24045,3.43,79.3,0.97,28.77,0.0,66.95,72.19,0.66
+271,Joypurhat,Akkelpur Upazila,,Union,Raykali Union,6953,23546,3.36,75.96,1.04,28.98,0.01,69.3,76.0,0.49
+272,Joypurhat,Akkelpur Upazila,,Union,Rukundipur Union,7592,27048,3.55,60.58,0.59,31.99,0.03,71.5,72.49,0.52
+273,Joypurhat,Akkelpur Upazila,,Union,Sonamukhi Union,4653,16296,3.48,68.98,0.77,29.62,0.0,70.57,80.03,0.28
+274,Joypurhat,Akkelpur Upazila,,Union,Tilakpur Union,7275,25592,3.48,64.33,1.95,32.32,0.12,71.1,76.06,1.15
+276,Joypurhat,Joypurhat Sadar Upazila,,Paurashava,Joypurhat Paurashava,21987,84921,3.6,16.46,8.78,38.26,0.04,83.93,61.22,0.72
+286,Joypurhat,Joypurhat Sadar Upazila,,Union,Amdai Union,6492,22858,3.52,82.92,0.16,27.72,0.0,73.66,74.97,0.83
+287,Joypurhat,Joypurhat Sadar Upazila,,Union,Bambu Union,7807,28302,3.59,64.38,1.27,29.8,0.01,74.46,68.75,0.98
+288,Joypurhat,Joypurhat Sadar Upazila,,Union,Bhadsa Union,10377,36286,3.49,58.31,0.47,28.82,0.03,68.72,69.3,0.87
+289,Joypurhat,Joypurhat Sadar Upazila,,Union,Chak Barkat Union,4940,16097,3.22,68.45,1.63,27.5,0.06,65.76,79.3,0.75
+290,Joypurhat,Joypurhat Sadar Upazila,,Union,Dhalahar Union,5437,18276,3.33,66.74,1.8,29.59,0.02,66.65,73.16,1.11
+291,Joypurhat,Joypurhat Sadar Upazila,,Union,Dogachhi Union,9868,35820,3.6,61.74,1.11,30.13,0.03,68.39,75.94,1.01
+292,Joypurhat,Joypurhat Sadar Upazila,,Union,Jamalpur Union,7157,26897,3.69,60.73,2.09,30.8,0.0,68.93,79.04,1.28
+293,Joypurhat,Joypurhat Sadar Upazila,,Union,Mohammadabad Union,5258,19413,3.66,50.87,1.2,29.92,0.0,71.97,70.51,2.48
+294,Joypurhat,Joypurhat Sadar Upazila,,Union,Puranapail Union,7178,26335,3.66,62.03,0.31,30.33,0.0,67.4,68.89,0.99
+296,Joypurhat,Kalai Upazila,,Paurashava,Kalai Paurashava,5156,17938,3.44,60.56,3.14,31.85,0.0,71.78,67.49,0.42
+306,Joypurhat,Kalai Upazila,,Union,Ahmmedabad Union,4319,15118,3.49,82.59,0.34,27.94,0.0,66.03,75.04,0.74
+307,Joypurhat,Kalai Upazila,,Union,Jindarpur Union,7566,25357,3.33,80.23,0.91,27.88,0.02,66.3,69.83,0.93
+308,Joypurhat,Kalai Upazila,,Union,Matrai Union,8576,29493,3.43,88.36,0.56,27.63,0.0,66.91,74.81,1.32
+309,Joypurhat,Kalai Upazila,,Union,Punat Union,8995,30433,3.37,83.02,0.34,27.95,0.0,64.74,74.5,1.01
+310,Joypurhat,Kalai Upazila,,Union,Udaypur Union,8086,27716,3.41,85.95,0.88,29.78,0.01,60.75,72.32,0.72
+312,Joypurhat,Khetlal Upazila,,Paurashava,Khetlal Paurashava,5971,20337,3.38,68.47,1.22,32.11,0.0,68.9,70.03,0.86
+322,Joypurhat,Khetlal Upazila,,Union,Alampur Union,6274,21191,3.38,83.5,0.35,27.4,0.01,65.86,70.62,1.01
+323,Joypurhat,Khetlal Upazila,,Union,Bara Tara Union,6498,22171,3.4,84.32,0.63,28.34,0.0,66.07,65.88,1.25
+324,Joypurhat,Khetlal Upazila,,Union,Barail Union,4686,15449,3.3,81.7,0.17,27.46,0.02,64.31,73.77,0.88
+325,Joypurhat,Khetlal Upazila,,Union,Mamudpur Union,6301,21158,3.34,76.34,0.6,27.81,0.0,65.98,73.63,0.94
+326,Joypurhat,Khetlal Upazila,,Union,Tulsiganga Union,3128,10560,3.36,81.93,0.97,29.27,0.0,62.76,69.12,0.51
+328,Joypurhat,Panchbibi Upazila,,Paurashava,Panchbibi Paurashava,7173,26577,3.58,31.77,4.5,32.87,0.0,78.62,64.89,1.09
+338,Joypurhat,Panchbibi Upazila,,Union,Aolai Union,8977,31489,3.5,84.72,0.45,28.79,0.12,67.56,78.13,0.66
+339,Joypurhat,Panchbibi Upazila,,Union,Atapur Union,6691,24924,3.58,73.2,4.2,32.93,0.04,75.11,72.95,0.82
+340,Joypurhat,Panchbibi Upazila,,Union,Ayma Rasulpur Union,8188,28840,3.5,64.57,1.11,30.19,0.01,63.78,70.96,0.96
+341,Joypurhat,Panchbibi Upazila,,Union,Bagjana Union,6462,24048,3.68,61.88,1.62,30.7,0.02,70.21,70.22,1.4
+342,Joypurhat,Panchbibi Upazila,,Union,Balighata Union,5861,20798,3.52,60.62,1.1,30.08,0.02,67.65,66.1,1.34
+343,Joypurhat,Panchbibi Upazila,,Union,Dharanji Union,8171,29111,3.55,70.25,0.57,29.13,0.0,69.31,72.66,1.3
+344,Joypurhat,Panchbibi Upazila,,Union,Kusumba Union,8116,28523,3.5,78.81,0.91,28.11,0.03,66.63,79.45,0.69
+345,Joypurhat,Panchbibi Upazila,,Union,Mohammadpur Union,7002,25302,3.58,78.8,1.26,28.92,0.1,67.27,73.53,1.26
+348,Naogaon,Atrai Upazila,,Union,Ahsanganj Union,7215,25748,3.55,63.5,0.68,31.12,0.03,61.33,80.19,0.51
+349,Naogaon,Atrai Upazila,,Union,Bhonpara Union,6746,24747,3.64,62.59,1.26,31.58,0.27,60.67,77.83,0.63
+350,Naogaon,Atrai Upazila,,Union,Bisha Union,7432,26314,3.53,68.96,0.6,29.03,0.13,64.16,79.49,0.51
+351,Naogaon,Atrai Upazila,,Union,Hatkalupara Union,6441,22768,3.52,49.6,0.48,28.28,0.31,59.4,71.3,0.72
+352,Naogaon,Atrai Upazila,,Union,Kalikapur Union,6298,22166,3.52,57.21,0.03,29.09,0.03,59.98,77.94,0.7
+353,Naogaon,Atrai Upazila,,Union,Maniari Union,6927,25468,3.63,77.93,1.66,29.65,0.12,62.71,81.62,0.36
+354,Naogaon,Atrai Upazila,,Union,Panchupur Union,8665,31777,3.62,53.09,1.9,31.87,0.09,66.45,73.03,0.63
+355,Naogaon,Atrai Upazila,,Union,Sahagola Union,6222,22471,3.57,60.08,1.35,31.69,0.06,63.58,73.37,0.44
+357,Naogaon,Badalgachhi Upazila,,Union,Adhaipur Union,7467,25937,3.45,63.51,0.74,28.85,0.03,62.94,69.7,1.07
+358,Naogaon,Badalgachhi Upazila,,Union,Badalgachhi Union,8933,31757,3.54,60.18,0.93,29.16,0.06,66.27,70.4,1.01
+359,Naogaon,Badalgachhi Upazila,,Union,Balubhara Union,5560,19705,3.52,65.26,0.71,27.8,0.0,66.7,75.14,0.92
+360,Naogaon,Badalgachhi Upazila,,Union,Bilashbari Union,7889,26931,3.4,66.58,0.53,29.6,0.0,64.87,76.72,1.51
+361,Naogaon,Badalgachhi Upazila,,Union,Kola Union,7114,24474,3.43,60.36,0.6,29.42,0.07,67.73,80.9,0.71
+362,Naogaon,Badalgachhi Upazila,,Union,Mathurapur Union,7038,24377,3.44,61.62,1.02,27.67,0.04,60.4,76.77,0.9
+363,Naogaon,Badalgachhi Upazila,,Union,Mithapur Union,7148,24946,3.48,57.84,0.25,30.6,0.21,65.75,79.36,0.5
+364,Naogaon,Badalgachhi Upazila,,Union,Paharpur Union,8212,28430,3.46,52.28,0.48,29.99,0.0,69.83,76.32,1.09
+366,Naogaon,Dhamoirhat Upazila,,Paurashava,Dhamoirhat Paurashava,4649,17456,3.68,51.09,2.99,32.74,0.0,74.74,69.49,0.2
+376,Naogaon,Dhamoirhat Upazila,,Union,Agra Dwigun Union,5503,19816,3.54,82.4,2.7,27.09,0.73,71.27,73.94,0.55
+377,Naogaon,Dhamoirhat Upazila,,Union,Alampur Union,7069,25018,3.53,82.09,0.49,28.54,0.1,73.89,79.89,0.81
+378,Naogaon,Dhamoirhat Upazila,,Union,Aranagar Union,7288,26940,3.68,84.23,0.82,30.16,0.07,66.98,80.2,0.77
+379,Naogaon,Dhamoirhat Upazila,,Union,Dhamoirhat Union,5914,20229,3.39,81.12,1.24,26.83,0.05,71.08,76.68,0.61
+380,Naogaon,Dhamoirhat Upazila,,Union,Isabpur Union,6798,23912,3.48,70.69,1.28,29.42,0.03,65.45,83.36,0.83
+381,Naogaon,Dhamoirhat Upazila,,Union,Jahanpur Union,7815,27126,3.44,70.01,1.2,29.47,0.0,64.25,79.22,0.92
+382,Naogaon,Dhamoirhat Upazila,,Union,Khelna Union,4961,17195,3.45,84.83,0.9,27.13,0.0,67.08,71.68,0.1
+383,Naogaon,Dhamoirhat Upazila,,Union,Umar Union,4707,16489,3.47,79.14,1.07,27.7,0.0,70.05,81.31,0.32
+385,Naogaon,Mahadebpur Upazila,,Union,Chandash Union,7768,26996,3.46,81.73,0.77,28.31,0.0,67.13,73.48,0.75
+386,Naogaon,Mahadebpur Upazila,,Union,Cheragpur Union,6895,24759,3.56,80.52,1.25,28.49,0.0,68.71,64.87,0.48
+387,Naogaon,Mahadebpur Upazila,,Union,Enayetpur Union,9153,31130,3.4,78.34,0.79,29.26,0.0,68.38,69.8,0.86
+388,Naogaon,Mahadebpur Upazila,,Union,Hatur Union,8076,28791,3.55,85.05,0.78,25.58,0.0,68.21,75.79,0.73
+389,Naogaon,Mahadebpur Upazila,,Union,Khajur Union,9676,33874,3.47,74.24,1.13,27.33,0.0,69.4,77.01,0.67
+390,Naogaon,Mahadebpur Upazila,,Union,Mahadebpur Union,12242,45737,3.63,52.04,4.38,31.13,0.02,75.94,68.47,0.49
+391,Naogaon,Mahadebpur Upazila,,Union,Raigaon Union,8650,31679,3.59,81.52,2.46,29.87,0.0,72.86,77.53,0.22
+392,Naogaon,Mahadebpur Upazila,,Union,Safapur Union,7737,27067,3.45,81.05,1.78,26.27,0.0,64.49,60.11,0.71
+393,Naogaon,Mahadebpur Upazila,,Union,Uttargram Union,8429,29998,3.51,79.0,1.76,28.61,0.0,68.92,65.83,0.76
+394,Naogaon,Mahadebpur Upazila,,Union,Vimpur Union,7991,28635,3.57,64.38,1.49,29.52,0.0,65.75,68.13,0.44
+396,Naogaon,Manda Upazila,,Union,Bhalain Union,6899,23824,3.44,79.83,0.6,27.55,0.03,62.51,81.76,0.96
+397,Naogaon,Manda Upazila,,Union,Bharsho Union,10635,36848,3.45,83.63,0.76,26.94,0.42,63.15,80.91,1.12
+398,Naogaon,Manda Upazila,,Union,Bishnupur Union,5810,20281,3.49,57.74,0.19,28.17,0.16,65.16,80.38,1.1
+399,Naogaon,Manda Upazila,,Union,Ganeshpur Union,8193,29827,3.56,69.52,2.53,29.35,0.0,64.48,80.47,1.68
+400,Naogaon,Manda Upazila,,Union,Kalikapur Union,7340,25252,3.44,72.33,0.15,26.61,1.24,61.5,82.18,0.93
+401,Naogaon,Manda Upazila,,Union,Kanshopara Union,6966,23874,3.42,60.46,0.11,26.71,0.0,60.67,81.38,1.03
+402,Naogaon,Manda Upazila,,Union,Kashab Union,5888,20397,3.44,49.23,0.77,27.84,0.0,65.54,75.75,0.82
+403,Naogaon,Manda Upazila,,Union,Kusumba Union,11137,38653,3.46,64.61,0.8,28.09,0.2,65.5,70.49,1.21
+404,Naogaon,Manda Upazila,,Union,Mainam Union,6944,23988,3.42,68.8,1.18,27.17,0.06,63.68,79.77,0.98
+405,Naogaon,Manda Upazila,,Union,Manda Union,9140,31269,3.39,64.39,1.48,27.62,0.06,65.24,69.76,1.51
+406,Naogaon,Manda Upazila,,Union,Nurullabad Union,8398,28341,3.37,63.35,0.21,27.81,0.04,63.45,75.19,1.16
+407,Naogaon,Manda Upazila,,Union,Paranpur Union,7943,26991,3.39,75.36,0.45,28.51,0.04,60.79,79.54,1.5
+408,Naogaon,Manda Upazila,,Union,Prasadpur Union,7188,24257,3.37,67.47,0.42,27.05,0.07,63.98,75.73,0.96
+409,Naogaon,Manda Upazila,,Union,Tentulia Union,7598,26786,3.52,77.06,0.28,26.87,0.52,70.5,75.15,0.74
+411,Naogaon,Naogaon Sadar Upazila,,Paurashava,Naogaon Paurashava,46801,178649,3.64,21.73,6.5,37.04,0.06,80.82,64.37,0.47
+421,Naogaon,Naogaon Sadar Upazila,,Union,Baktarpur Union,5079,19091,3.7,39.27,2.18,31.27,0.0,73.32,69.87,0.63
+422,Naogaon,Naogaon Sadar Upazila,,Union,Balihar Union,5075,18798,3.65,75.56,1.68,28.44,0.0,61.87,77.42,0.61
+423,Naogaon,Naogaon Sadar Upazila,,Union,Barshail Union,5512,20478,3.7,63.15,1.36,31.26,0.09,70.73,75.78,1.36
+424,Naogaon,Naogaon Sadar Upazila,,Union,Boalia Union,5374,20326,3.7,53.87,2.49,30.93,0.0,73.37,73.7,1.18
+425,Naogaon,Naogaon Sadar Upazila,,Union,Chandipur Union,7732,28768,3.7,60.46,0.7,31.12,0.01,68.93,63.6,1.08
+426,Naogaon,Naogaon Sadar Upazila,,Union,Dubalhati Union,5761,21223,3.68,60.61,0.55,30.07,0.03,60.29,67.2,0.92
+427,Naogaon,Naogaon Sadar Upazila,,Union,Hansaigari Union,6488,25640,3.89,52.29,1.85,30.73,0.0,56.61,83.15,0.37
+428,Naogaon,Naogaon Sadar Upazila,,Union,Hapania Union,7883,28740,3.58,47.22,3.86,32.47,0.0,63.48,77.42,0.62
+429,Naogaon,Naogaon Sadar Upazila,,Union,Kirtipur Union,5195,19064,3.66,55.26,0.43,31.52,0.31,68.39,70.35,0.93
+430,Naogaon,Naogaon Sadar Upazila,,Union,Shailgachhi Union,3752,13762,3.65,55.74,0.66,27.62,0.0,64.16,69.28,0.93
+431,Naogaon,Naogaon Sadar Upazila,,Union,Shikarpur Union,5258,19892,3.68,55.82,2.81,32.35,0.0,58.14,66.84,0.8
+432,Naogaon,Naogaon Sadar Upazila,,Union,Tilakpur Union,9107,33472,3.66,61.41,0.74,31.21,0.0,68.84,80.99,0.97
+434,Naogaon,Niamatpur Upazila,,Union,Bahadurpur Union,10491,37817,3.54,90.11,2.08,27.82,0.04,68.81,75.12,0.46
+435,Naogaon,Niamatpur Upazila,,Union,Bhabicha Union,9599,34034,3.54,89.32,0.51,26.63,0.0,67.91,80.93,0.58
+436,Naogaon,Niamatpur Upazila,,Union,Chandannagar Union,7760,28171,3.62,88.63,0.37,25.99,0.01,62.68,87.68,0.57
+437,Naogaon,Niamatpur Upazila,,Union,Hajinagar Union,8206,30966,3.71,91.25,1.92,27.48,0.0,67.57,77.77,1.14
+438,Naogaon,Niamatpur Upazila,,Union,Niamatpur Union,8550,31016,3.55,75.51,3.1,29.85,0.12,74.03,76.2,0.76
+439,Naogaon,Niamatpur Upazila,,Union,Parail Union,9170,33076,3.61,92.95,0.11,27.38,0.15,69.75,83.89,0.77
+440,Naogaon,Niamatpur Upazila,,Union,Rasulpur Union,10546,42863,4.06,91.0,0.31,29.58,0.0,69.6,77.45,1.34
+441,Naogaon,Niamatpur Upazila,,Union,Sreemantapur Union,9206,32509,3.52,90.58,0.41,28.15,0.36,70.06,75.6,0.51
+443,Naogaon,Patnitala Upazila,,Paurashava,Nazipur Paurashava,7567,27830,3.53,22.57,5.54,33.88,0.01,86.09,61.9,0.44
+453,Naogaon,Patnitala Upazila,,Union,Akbarpur Union,6312,22192,3.49,82.17,1.05,27.22,0.0,75.37,77.25,0.67
+454,Naogaon,Patnitala Upazila,,Union,Amair Union,6136,20991,3.4,84.05,0.62,28.49,0.0,65.97,76.35,0.26
+455,Naogaon,Patnitala Upazila,,Union,Dibar Union,4761,17965,3.69,90.37,2.48,30.11,4.43,72.71,78.86,0.57
+456,Naogaon,Patnitala Upazila,,Union,Ghoshnagar Union,6376,22518,3.5,80.35,1.26,28.76,0.0,73.02,65.89,0.41
+457,Naogaon,Patnitala Upazila,,Union,Krishnapur Union,6789,23984,3.52,87.07,0.58,28.84,0.0,66.12,75.98,0.58
+458,Naogaon,Patnitala Upazila,,Union,Matiandar Union,5834,21202,3.61,85.33,0.99,26.97,0.0,73.15,75.34,0.57
+459,Naogaon,Patnitala Upazila,,Union,Nazipur Union,3607,12857,3.55,76.31,0.51,29.14,0.0,75.32,68.07,1.14
+460,Naogaon,Patnitala Upazila,,Union,Nirmail Union,3980,14854,3.7,92.62,1.22,27.27,2.95,66.33,78.11,0.4
+461,Naogaon,Patnitala Upazila,,Union,Patichara Union,5973,21246,3.52,76.71,1.22,26.45,0.0,77.33,65.35,0.22
+462,Naogaon,Patnitala Upazila,,Union,Patnitala Union,6171,22643,3.62,82.09,1.51,28.84,0.0,71.5,71.66,0.5
+463,Naogaon,Patnitala Upazila,,Union,Shihara Union,5722,22447,3.89,91.59,1.01,28.2,14.53,66.92,81.38,0.49
+465,Naogaon,Porsha Upazila,,Union,Chhaor Union,5130,19328,3.72,89.51,1.6,28.56,2.72,65.65,84.39,0.78
+466,Naogaon,Porsha Upazila,,Union,Ganguria Union,4663,18176,3.66,86.33,6.72,29.65,7.72,74.3,76.58,0.28
+467,Naogaon,Porsha Upazila,,Union,Ghatnagar Union,6028,22912,3.66,89.35,3.89,27.41,1.7,76.02,84.99,0.53
+468,Naogaon,Porsha Upazila,,Union,Mashidpur Union,6224,21908,3.52,89.21,0.14,25.01,0.07,69.02,78.43,0.45
+469,Naogaon,Porsha Upazila,,Union,Nitpur Union,8873,39253,4.39,77.77,1.05,30.92,0.02,65.93,76.92,0.31
+470,Naogaon,Porsha Upazila,,Union,Tentulia Union,6129,25444,3.71,81.45,11.64,33.36,9.55,72.79,85.62,1.04
+472,Naogaon,Raninagar Upazila,,Union,Baragachha Union,6149,22663,3.66,81.64,0.94,28.25,0.13,66.79,69.96,0.75
+473,Naogaon,Raninagar Upazila,,Union,Ekdala Union,7404,28254,3.72,80.65,2.68,29.53,0.0,67.62,83.2,0.62
+474,Naogaon,Raninagar Upazila,,Union,Gona Union,5677,20847,3.58,51.44,2.94,33.1,0.18,60.61,73.62,1.01
+475,Naogaon,Raninagar Upazila,,Union,Kaligram Union,7846,27773,3.46,75.64,2.59,31.19,0.01,60.65,77.28,0.4
+476,Naogaon,Raninagar Upazila,,Union,Kashimpur Union,5496,21027,3.75,52.07,2.73,31.81,0.09,63.89,74.41,1.8
+477,Naogaon,Raninagar Upazila,,Union,Mirat Union,5642,20151,3.56,52.06,0.58,28.18,1.01,63.28,74.18,1.44
+478,Naogaon,Raninagar Upazila,,Union,Parail Union,7111,26122,3.66,79.46,0.64,28.55,0.07,73.14,74.14,0.32
+479,Naogaon,Raninagar Upazila,,Union,Raninagar Union,6887,25389,3.65,47.93,1.68,31.24,0.19,70.89,76.14,0.98
+481,Naogaon,Sapahar Upazila,,Union,Aihai Union,6154,23046,3.72,91.73,1.07,28.66,0.0,66.2,85.32,0.57
+482,Naogaon,Sapahar Upazila,,Union,Goala Union,10446,41976,3.89,93.05,3.78,30.17,0.01,62.15,75.3,0.41
+483,Naogaon,Sapahar Upazila,,Union,Patari Union,7124,27362,3.8,87.78,1.32,30.32,0.01,60.07,89.33,0.23
+484,Naogaon,Sapahar Upazila,,Union,Sapahar Union,9447,36663,3.72,61.49,5.52,32.61,1.58,79.56,71.74,0.28
+485,Naogaon,Sapahar Upazila,,Union,Shiranti Union,7901,31362,3.88,90.9,2.57,29.43,0.23,69.42,78.48,0.27
+486,Naogaon,Sapahar Upazila,,Union,Tilna Union,6646,24408,3.59,90.59,2.65,28.83,3.33,75.01,73.04,0.34
+489,Natore,Bagatipara Upazila,,Paurashava,Bagatipara Paurashava,2998,10727,3.57,44.78,1.35,32.13,0.0,80.62,66.92,0.44
+499,Natore,Bagatipara Upazila,,Union,Bagatipara Union,5654,19920,3.49,64.54,1.1,27.69,0.0,68.76,68.0,0.74
+500,Natore,Bagatipara Upazila,,Union,Dayarampur Union,8944,35653,3.7,53.8,8.27,32.55,0.0,76.38,70.07,0.21
+501,Natore,Bagatipara Upazila,,Union,Faguar Diar Union,4747,17534,3.69,67.59,0.27,30.13,0.0,67.18,81.02,0.38
+502,Natore,Bagatipara Upazila,,Union,Jamnagar Union,8314,29146,3.49,65.65,0.72,28.84,0.01,68.37,75.08,0.66
+503,Natore,Bagatipara Upazila,,Union,Panka Union,7794,27719,3.55,63.86,0.19,29.21,0.0,69.36,76.78,0.42
+505,Natore,Baraigram Upazila,,Paurashava,Banpara Paurashava,8703,32378,3.67,40.57,2.85,33.14,0.0,78.34,65.24,0.35
+518,Natore,Baraigram Upazila,,Paurashava,Baraigram Paurashava,5452,19677,3.55,60.4,2.35,32.42,0.0,73.79,68.12,0.57
+528,Natore,Baraigram Upazila,,Union,Baraigram Union,11345,40228,3.54,80.94,0.18,30.86,0.0,63.13,82.79,0.52
+529,Natore,Baraigram Upazila,,Union,Chandai Union,6774,24279,3.58,76.24,0.33,29.85,0.06,62.48,82.3,0.9
+530,Natore,Baraigram Upazila,,Union,Gopalpur Union,8090,30470,3.71,59.35,1.87,32.56,0.0,71.24,76.14,0.55
+531,Natore,Baraigram Upazila,,Union,Joari Union,11379,41844,3.66,67.17,0.92,30.56,0.0,68.52,74.99,0.44
+532,Natore,Baraigram Upazila,,Union,Jonail Union,10243,37664,3.65,72.44,1.02,31.76,0.01,67.79,78.27,0.84
+533,Natore,Baraigram Upazila,,Union,Majhgaon Union,10039,35859,3.57,72.5,0.26,30.02,0.0,64.57,81.85,0.98
+534,Natore,Baraigram Upazila,,Union,Nagar Union,12362,46524,3.75,76.59,0.77,31.24,0.0,66.42,81.48,0.56
+536,Natore,Gurudaspur Upazila,,Paurashava,Gurudaspur Paurashava,9743,37881,3.74,39.45,5.04,34.74,-0.0,74.45,71.82,0.84
+546,Natore,Gurudaspur Upazila,,Union,Biaghat Union,7151,25685,3.59,78.19,0.59,30.66,0.0,57.27,78.78,8.31
+547,Natore,Gurudaspur Upazila,,Union,Chapila Union,9976,36317,3.55,77.7,2.87,31.6,0.04,61.64,81.99,1.34
+548,Natore,Gurudaspur Upazila,,Union,Dharabarisha Union,9963,35793,3.55,74.94,1.37,28.31,0.01,65.89,71.96,0.78
+549,Natore,Gurudaspur Upazila,,Union,Khubjipur Union,5075,19549,3.72,68.52,3.54,35.0,0.0,61.49,74.63,8.14
+550,Natore,Gurudaspur Upazila,,Union,Mashinda Union,10026,35863,3.57,73.71,0.43,29.53,0.0,61.67,72.3,0.94
+551,Natore,Gurudaspur Upazila,,Union,Najirpur Union,12021,43254,3.56,75.08,1.59,29.48,0.0,61.97,80.34,0.75
+553,Natore,Lalpur Upazila,,Paurashava,Paurashava,6218,22564,3.6,39.38,1.44,33.67,0.0,74.55,59.25,0.44
+563,Natore,Lalpur Upazila,,Union,Arbab Union,8436,30682,3.63,68.23,0.28,29.91,0.0,73.49,69.98,0.83
+564,Natore,Lalpur Upazila,,Union,Arjunpur Baramhati Union,4054,15622,3.85,58.45,0.01,29.09,0.0,67.71,64.75,0.1
+565,Natore,Lalpur Upazila,,Union,Bil Maria Union,5739,21473,3.73,47.71,0.34,32.91,0.0,64.57,72.32,2.56
+566,Natore,Lalpur Upazila,,Union,Chong Dhupail Union,9544,34654,3.62,57.31,0.8,30.8,0.0,68.13,72.98,0.49
+567,Natore,Lalpur Upazila,,Union,Duaria Union,7393,28500,3.84,67.05,0.33,32.66,0.0,68.4,70.99,0.42
+568,Natore,Lalpur Upazila,,Union,Durduria Union,8006,28433,3.55,48.85,0.0,30.41,0.04,66.0,75.51,0.5
+569,Natore,Lalpur Upazila,,Union,Ishwardi Union,8094,31882,3.93,50.23,0.32,32.55,0.0,68.32,67.13,0.16
+570,Natore,Lalpur Upazila,,Union,Kadim Chilan Union,6182,22712,3.64,68.48,1.12,30.35,0.0,63.15,73.54,0.15
+571,Natore,Lalpur Upazila,,Union,Lalpur Union,9318,35910,3.81,37.76,1.8,33.18,0.0,65.71,68.34,0.43
+572,Natore,Lalpur Upazila,,Union,Walia Union,9092,33925,3.69,56.77,2.0,33.78,0.06,68.9,67.69,0.58
+574,Natore,Naldanga Upazila,,Paurashava,Naldanga Paurashava,3171,11602,3.64,60.37,1.3,30.63,0.0,71.73,73.33,0.6
+584,Natore,Naldanga Upazila,,Union,Bipra Belgharia Union,8866,31534,3.55,74.1,0.43,29.21,0.0,67.16,71.36,0.59
+585,Natore,Naldanga Upazila,,Union,Brahmapur Union,6063,21327,3.51,77.97,0.67,27.97,0.0,65.41,74.22,0.48
+586,Natore,Naldanga Upazila,,Union,Khajura Union,5446,19846,3.6,66.3,1.48,32.4,0.0,63.76,76.18,0.18
+587,Natore,Naldanga Upazila,,Union,Madhnagar Union,5734,20350,3.53,72.26,0.76,31.04,0.0,67.03,76.62,0.44
+588,Natore,Naldanga Upazila,,Union,Piprul Union,8229,30659,3.7,72.37,0.99,30.12,0.0,65.73,76.01,0.38
+590,Natore,Natore Sadar Upazila,,Paurashava,Natore Paurashava,23104,87067,3.7,10.59,4.04,35.37,0.1,85.38,60.38,0.27
+600,Natore,Natore Sadar Upazila,,Union,Bara Harishpur Union,11897,45757,3.66,58.52,5.23,31.3,0.0,69.77,72.94,0.73
+601,Natore,Natore Sadar Upazila,,Union,Chhatni Union,10752,39537,3.65,64.83,0.86,29.19,0.0,67.31,74.8,0.4
+602,Natore,Natore Sadar Upazila,,Union,Dighapatia Union,10876,40135,3.67,61.77,1.45,29.93,0.04,64.73,76.6,0.69
+603,Natore,Natore Sadar Upazila,,Union,Halsa Union,7786,29116,3.69,76.29,1.73,30.42,0.0,61.61,73.84,0.48
+604,Natore,Natore Sadar Upazila,,Union,Kafuria Union,9968,36795,3.62,61.45,2.21,30.64,0.03,69.23,79.37,0.7
+605,Natore,Natore Sadar Upazila,,Union,Lakkhipur Kholabaria Union,8992,33201,3.68,72.75,0.59,32.6,0.05,64.27,79.27,0.43
+606,Natore,Natore Sadar Upazila,,Union,Tebaria Union,11242,41359,3.64,54.37,1.64,31.17,0.04,69.94,71.26,0.42
+608,Natore,Singra Upazila,,Paurashava,Singra Paurashava,10127,39863,3.75,35.28,5.8,35.88,0.03,73.14,71.38,0.53
+621,Natore,Singra Upazila,,Union,Chamari Union,8907,32680,3.65,76.92,0.75,28.91,0.0,60.17,75.67,0.27
+622,Natore,Singra Upazila,,Union,Chhatardighi Union,6741,24612,3.59,81.22,1.9,29.76,0.0,58.45,86.22,0.28
+623,Natore,Singra Upazila,,Union,Chougram Union,5763,21181,3.6,77.74,2.35,29.98,0.0,65.69,77.1,0.28
+624,Natore,Singra Upazila,,Union,Dahia Union,8676,33205,3.8,90.08,0.91,30.94,0.0,53.99,77.66,0.52
+625,Natore,Singra Upazila,,Union,Hatiandaha Union,8236,30941,3.73,76.61,0.8,28.58,0.0,61.62,75.46,0.94
+626,Natore,Singra Upazila,,Union,Italy Union,8041,30805,3.82,85.79,0.58,30.17,0.0,60.57,82.58,0.35
+627,Natore,Singra Upazila,,Union,Kalam Union,7708,29518,3.72,75.58,3.62,32.02,0.0,60.33,76.88,0.68
+628,Natore,Singra Upazila,,Union,Lalore Union,7130,27304,3.76,71.82,2.09,28.73,0.0,61.13,74.64,0.59
+629,Natore,Singra Upazila,,Union,Ramananda Khajura Union,8064,30430,3.76,86.68,0.78,27.54,0.0,60.51,81.51,0.29
+630,Natore,Singra Upazila,,Union,Sherkol Union,8702,32299,3.68,65.83,1.12,29.01,0.0,62.8,76.16,0.45
+631,Natore,Singra Upazila,,Union,Sukash Union,9514,36005,3.78,87.46,0.49,26.15,0.01,63.4,75.95,0.5
+632,Natore,Singra Upazila,,Union,Tazpur Union,3353,12473,3.66,71.62,2.04,27.41,0.0,60.11,81.43,0.33
+635,Nawabganj,Bholahat Upazila,,Union,Bholahat Union,7272,29022,3.98,51.94,0.75,33.79,0.07,73.26,75.25,0.65
+636,Nawabganj,Bholahat Upazila,,Union,Daldali Union,8473,31890,3.73,67.37,1.05,32.53,0.68,68.02,70.76,3.18
+637,Nawabganj,Bholahat Upazila,,Union,Gohalbari Union,8148,31712,3.89,60.3,0.08,34.14,2.79,69.48,83.43,1.31
+638,Nawabganj,Bholahat Upazila,,Union,Jambaria Union,5076,20690,4.08,65.25,0.11,30.4,0.34,67.2,73.51,3.43
+640,Nawabganj,Chapainawabganj Sadar Upazila,,Paurashava,Chapainawabganj Paurashava,49602,201005,3.95,9.91,3.16,37.74,1.02,81.23,68.89,0.41
+656,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Alatuli Union,1741,7428,4.25,95.68,0.67,35.69,0.0,60.33,88.69,2.13
+657,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Baliadanga Union,11224,43533,3.87,35.31,0.64,30.64,0.06,69.04,70.22,2.33
+658,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Barogharia Union,6744,27661,4.03,20.31,4.12,35.85,0.16,73.03,70.87,2.1
+659,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Char Anupnagar Union,3662,15060,4.11,62.45,0.25,31.14,1.37,64.55,71.35,3.4
+660,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Char Bagdanga Union,5353,25428,4.74,74.76,0.29,36.17,0.0,55.46,88.12,0.9
+661,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Debinagar Union,6947,31118,4.42,81.49,1.52,34.44,0.0,63.77,81.92,3.09
+662,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Gobratala Union,8227,31753,3.82,53.56,1.15,29.6,0.11,66.56,69.86,2.66
+663,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Islampur Union,6819,29901,4.39,69.05,0.29,34.72,0.22,56.58,85.49,1.32
+664,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Jhilim Union,7819,31621,3.97,56.89,2.51,30.65,0.21,65.08,76.81,3.35
+665,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Maharajpur Union,7625,29654,3.87,38.08,0.73,34.48,0.81,68.44,73.25,2.25
+666,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Narayanpur Union,3338,15413,4.61,87.83,0.39,38.65,0.03,44.5,94.08,3.36
+667,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Ranihati Union,8415,33596,3.96,42.41,0.93,35.47,0.31,71.43,73.63,1.71
+668,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Shahjahanpur Union,5099,24313,4.77,84.31,0.18,37.83,0.02,45.83,92.96,1.69
+669,Nawabganj,Chapainawabganj Sadar Upazila,,Union,Sundarpur Union,8430,35991,4.27,58.74,0.01,35.47,0.02,60.53,88.91,1.79
+671,Nawabganj,Gomastapur Upazila,,Paurashava,Rahanpur Paurashava,9635,39173,4.0,30.82,2.71,34.31,0.01,76.36,70.45,1.07
+681,Nawabganj,Gomastapur Upazila,,Union,Alinagar Union,4361,17053,3.88,63.11,0.85,32.54,0.71,65.72,71.36,2.96
+682,Nawabganj,Gomastapur Upazila,,Union,Bangabari Union,7236,27084,3.74,75.47,0.2,31.82,0.17,64.19,72.06,4.03
+683,Nawabganj,Gomastapur Upazila,,Union,Boalia Union,7634,29698,3.88,70.1,0.54,30.75,0.0,62.92,76.79,2.47
+684,Nawabganj,Gomastapur Upazila,,Union,Choudala Union,9458,38920,4.11,60.28,0.12,30.85,0.96,62.41,77.5,3.35
+685,Nawabganj,Gomastapur Upazila,,Union,Gomastapur Union,11176,44697,3.97,62.76,0.74,32.0,0.15,64.22,77.33,5.84
+686,Nawabganj,Gomastapur Upazila,,Union,Parbatipur Union,10360,39943,3.81,90.55,1.92,30.11,0.01,65.29,78.7,2.32
+687,Nawabganj,Gomastapur Upazila,,Union,Radhanagar Union,11005,44934,4.04,90.22,1.25,31.6,0.0,65.23,80.06,2.13
+688,Nawabganj,Gomastapur Upazila,,Union,Rahanpur Union,5549,22682,4.0,75.31,2.76,30.43,0.04,61.19,68.38,4.28
+690,Nawabganj,Nachole Upazila,,Paurashava,Nachole Paurashava,5284,21930,4.02,49.24,4.5,39.77,0.06,78.77,69.47,0.94
+700,Nawabganj,Nachole Upazila,,Union,Fatepur Union,9613,37668,3.92,69.43,0.21,30.84,0.03,63.75,71.38,2.45
+701,Nawabganj,Nachole Upazila,,Union,Kasba Union,9371,37602,4.0,84.36,0.69,30.64,-0.0,67.39,78.33,1.96
+702,Nawabganj,Nachole Upazila,,Union,Nachole Union,10113,38427,3.79,83.92,0.42,30.93,0.0,66.95,79.38,1.25
+703,Nawabganj,Nachole Upazila,,Union,Nezampur Union,8304,32051,3.85,81.57,0.86,30.42,0.03,74.09,71.14,1.8
+705,Nawabganj,Shibganj Upazila,,Paurashava,Shibganj Paurashava,12752,52006,4.04,25.76,1.5,36.93,0.29,73.3,72.63,2.24
+715,Nawabganj,Shibganj Upazila,,Union,Binodpur Union,10250,47721,4.66,54.83,0.04,34.69,0.1,63.97,77.29,0.76
+716,Nawabganj,Shibganj Upazila,,Union,Chak Kirti Union,10394,41410,3.98,61.75,0.19,30.01,1.35,63.47,82.47,2.58
+717,Nawabganj,Shibganj Upazila,,Union,Daipukhuria Union,11415,46125,4.04,73.34,0.35,31.22,0.13,59.34,77.23,0.83
+718,Nawabganj,Shibganj Upazila,,Union,Dhainagar Union,11184,43652,3.89,62.21,0.45,30.89,0.14,63.81,81.52,4.06
+719,Nawabganj,Shibganj Upazila,,Union,Durlabhpur Union,13592,59023,4.34,55.44,0.17,37.1,0.03,63.09,84.51,1.52
+720,Nawabganj,Shibganj Upazila,,Union,Ghorapakhia Union,5084,20239,3.96,40.51,0.52,37.79,0.36,63.69,72.67,1.85
+721,Nawabganj,Shibganj Upazila,,Union,Kansat Union,11590,48123,4.14,35.78,0.3,32.73,0.01,67.7,80.57,0.9
+722,Nawabganj,Shibganj Upazila,,Union,Manakasha Union,13780,60929,4.41,64.04,0.55,38.07,0.0,62.22,84.44,0.23
+723,Nawabganj,Shibganj Upazila,,Union,Mobarakpur Union,8581,35161,4.1,59.19,0.15,29.89,0.12,63.54,74.52,2.69
+724,Nawabganj,Shibganj Upazila,,Union,Nayalabhanga Union,11946,46956,3.91,40.59,0.53,34.3,0.0,66.77,80.76,2.51
+725,Nawabganj,Shibganj Upazila,,Union,Panka Union,5320,24762,4.65,86.01,0.11,32.9,0.0,57.27,90.93,2.9
+726,Nawabganj,Shibganj Upazila,,Union,Satrajitpur Union,6135,24568,3.99,43.46,0.47,35.24,0.18,69.63,74.3,1.62
+727,Nawabganj,Shibganj Upazila,,Union,Shahabajpur Union,14240,61351,4.3,52.46,0.29,32.46,0.25,63.3,87.61,1.46
+728,Nawabganj,Shibganj Upazila,,Union,Shyampur Union,10728,45914,4.28,49.16,0.1,33.49,0.0,66.72,84.4,0.89
+729,Nawabganj,Shibganj Upazila,,Union,Ujirpur Union,1924,8937,4.65,63.57,0.0,32.54,0.05,69.06,77.54,3.07
+732,Pabna,Atgharia Upazila,,Paurashava,Atgharia Paurashava,4267,16744,3.82,38.55,3.89,33.6,0.02,72.34,62.88,0.5
+742,Pabna,Atgharia Upazila,,Union,Chandbha Union,7813,29456,3.74,53.95,1.08,31.62,0.05,65.67,67.75,0.21
+743,Pabna,Atgharia Upazila,,Union,Debottar Union,6417,25135,3.91,58.25,0.32,31.85,0.0,64.21,73.65,0.47
+744,Pabna,Atgharia Upazila,,Union,Ekdanta Union,10530,41381,3.88,62.74,1.41,33.23,0.04,62.31,79.28,0.5
+745,Pabna,Atgharia Upazila,,Union,Lakkhipur Union,7076,27062,3.81,68.4,0.38,33.38,0.0,56.71,84.73,0.3
+746,Pabna,Atgharia Upazila,,Union,Majpara Union,10240,38804,3.78,65.33,0.42,30.9,0.01,63.62,71.44,0.38
+748,Pabna,Bera Upazila,,Paurashava,Bera Paurashava,15258,63337,4.11,41.77,1.37,38.79,0.08,69.86,73.76,0.84
+759,Pabna,Bera Upazila,,Union,Chakla Union,4322,17166,3.97,70.18,0.19,34.42,0.0,57.7,79.67,0.0
+760,Pabna,Bera Upazila,,Union,Dhalarchar Union,5012,21356,4.26,78.47,0.15,32.4,0.0,41.4,81.42,0.42
+761,Pabna,Bera Upazila,,Union,Haturia Nakalia Union,8811,37443,4.23,67.98,0.75,38.91,0.44,59.77,73.8,1.3
+762,Pabna,Bera Upazila,,Union,Jatsakhini Union,15386,60315,3.88,54.42,1.6,35.89,0.06,65.94,74.79,0.34
+763,Pabna,Bera Upazila,,Union,Kaiitola Union,3841,15599,4.04,62.27,1.01,36.11,0.44,58.24,76.12,0.37
+764,Pabna,Bera Upazila,,Union,Mashumdia Union,6175,25764,4.14,59.06,0.95,36.38,0.0,53.5,70.63,0.49
+765,Pabna,Bera Upazila,,Union,Natun Bharenga Union,5363,23321,4.35,71.43,0.74,36.5,0.02,56.7,81.33,0.13
+766,Pabna,Bera Upazila,,Union,Puran Bharenga Union,3466,14949,4.32,78.88,0.64,35.15,0.0,55.23,74.81,1.08
+767,Pabna,Bera Upazila,,Union,Ruppur Union,5451,22244,4.08,58.37,0.04,34.87,0.02,59.57,78.48,0.39
+769,Pabna,Bhangura Upazila,,Paurashava,Bhangura Paurashava,5868,23720,3.96,32.83,3.23,37.49,0.03,75.55,62.25,0.29
+779,Pabna,Bhangura Upazila,,Union,Ashtamanisha Union,4839,19534,4.0,67.66,1.14,32.2,0.0,63.06,71.16,0.25
+780,Pabna,Bhangura Upazila,,Union,Bhangura Union,4921,20194,4.1,64.32,0.49,34.14,0.82,61.9,70.39,0.43
+781,Pabna,Bhangura Upazila,,Union,Dilpashar Union,3905,16096,4.1,72.24,0.76,34.48,0.08,55.6,83.22,0.28
+782,Pabna,Bhangura Upazila,,Union,Khanmarich Union,7373,28885,3.91,79.05,0.43,34.17,0.12,51.98,76.14,0.14
+783,Pabna,Bhangura Upazila,,Union,Mandatosh Union,2323,9154,3.94,72.28,0.68,34.57,0.39,67.81,69.49,0.22
+784,Pabna,Bhangura Upazila,,Union,Par Bhangura Union,4705,18993,3.99,69.43,1.53,34.76,0.7,64.21,74.51,0.15
+786,Pabna,Chatmohar Upazila,,Paurashava,Chatmohar Paurashava,5247,19357,3.57,15.9,5.29,36.63,0.08,85.21,57.23,0.12
+796,Pabna,Chatmohar Upazila,,Union,Bilchalan Union,5004,19526,3.84,64.32,1.85,32.79,0.06,66.71,71.32,0.62
+797,Pabna,Chatmohar Upazila,,Union,Chhaikola Union,8160,30751,3.75,75.76,0.77,34.51,0.02,60.35,75.14,0.49
+798,Pabna,Chatmohar Upazila,,Union,Dantia Bamangram Union,9774,34438,3.49,74.66,1.14,28.56,0.26,69.35,71.55,0.11
+799,Pabna,Chatmohar Upazila,,Union,Failjana Union,9823,35472,3.58,68.47,1.18,31.98,0.07,58.5,80.14,0.59
+800,Pabna,Chatmohar Upazila,,Union,Gunaigachha Union,4191,14304,3.41,69.78,0.2,33.22,0.02,65.01,70.95,0.41
+801,Pabna,Chatmohar Upazila,,Union,Handial Union,8003,30439,3.8,77.84,0.49,34.37,0.0,53.5,74.0,0.31
+802,Pabna,Chatmohar Upazila,,Union,Haripur Union,10303,36503,3.52,71.74,0.93,32.56,1.42,66.66,68.79,0.43
+803,Pabna,Chatmohar Upazila,,Union,Mathurapur Union,5899,21048,3.43,55.43,4.29,34.05,0.07,79.89,63.74,0.14
+804,Pabna,Chatmohar Upazila,,Union,Mulgram Union,10440,39430,3.71,67.16,2.18,33.69,0.13,65.2,75.11,0.38
+805,Pabna,Chatmohar Upazila,,Union,Nimaichara Union,7425,28551,3.84,76.33,0.29,34.4,0.0,57.33,70.85,0.38
+806,Pabna,Chatmohar Upazila,,Union,Parshwadanga Union,6657,24421,3.66,71.53,0.57,32.7,0.42,62.15,77.69,0.47
+808,Pabna,Faridpur Upazila,,Paurashava,Faridpur Paurashava,3858,15709,3.96,29.17,3.88,38.32,0.05,75.52,64.09,0.18
+818,Pabna,Faridpur Upazila,,Union,Banwarinagar Union,3644,15032,4.11,57.51,0.75,33.04,0.36,61.27,66.85,0.41
+819,Pabna,Faridpur Upazila,,Union,Bri Lahiribari Union,4046,16126,3.97,63.78,0.66,35.53,0.15,67.11,75.42,0.25
+820,Pabna,Faridpur Upazila,,Union,Demra Union,4881,18517,3.78,62.83,0.68,30.96,0.02,62.57,71.09,0.14
+821,Pabna,Faridpur Upazila,,Union,Faridpur Union,6053,24583,4.06,68.76,0.26,34.19,0.5,61.21,69.13,0.27
+822,Pabna,Faridpur Upazila,,Union,Hadal Union,5424,21472,3.95,76.43,0.51,32.87,0.43,58.71,78.99,0.37
+823,Pabna,Faridpur Upazila,,Union,Pungali Union,7513,28960,3.85,68.69,0.46,33.95,0.23,55.2,76.16,0.31
+825,Pabna,Ishwardi Upazila,,Paurashava,Ishwardi Paurashava,21101,81139,3.76,17.36,3.51,34.75,0.25,81.07,65.3,0.42
+835,Pabna,Ishwardi Upazila,,Union,Dashuria Union,9057,34542,3.78,48.57,1.42,30.62,0.04,69.13,71.01,0.51
+836,Pabna,Ishwardi Upazila,,Union,Lakkhikundi Union,6697,27786,4.14,48.59,0.48,30.75,0.01,64.81,76.37,0.24
+837,Pabna,Ishwardi Upazila,,Union,Muladuli Union,11640,45792,3.93,50.91,0.55,31.69,0.12,70.15,74.41,0.97
+838,Pabna,Ishwardi Upazila,,Union,Pakshi Union,13638,51193,3.66,22.82,5.38,30.14,0.28,79.42,52.29,0.5
+839,Pabna,Ishwardi Upazila,,Union,Sahapur Union,14629,59793,3.84,44.39,7.23,32.47,1.0,71.76,66.21,0.44
+840,Pabna,Ishwardi Upazila,,Union,Salimpur Union,14519,58087,3.96,44.95,1.53,30.4,0.0,75.34,68.24,0.25
+841,Pabna,Ishwardi Upazila,,Union,Sara Union,7987,32070,3.99,44.14,0.96,30.82,0.75,77.33,58.37,0.49
+843,Pabna,Pabna Sadar Upazila,,Paurashava,Pabna Paurashava,44718,176005,3.71,7.94,9.97,42.39,0.2,87.99,60.51,0.12
+859,Pabna,Pabna Sadar Upazila,,Union,Ataikula Union,12828,49925,3.86,53.2,1.14,33.84,0.39,59.86,71.52,0.65
+860,Pabna,Pabna Sadar Upazila,,Union,Bharara Union,17103,62872,3.67,46.47,0.5,32.88,0.23,53.77,79.38,0.41
+861,Pabna,Pabna Sadar Upazila,,Union,Char Tarapur Union,8669,34130,3.93,50.25,0.16,34.19,0.0,53.55,83.34,0.25
+862,Pabna,Pabna Sadar Upazila,,Union,Dapunia Union,10389,40014,3.82,47.69,1.07,31.81,0.13,61.74,71.07,0.3
+863,Pabna,Pabna Sadar Upazila,,Union,Dogachhi Union,25111,102582,3.99,37.47,2.9,34.21,0.04,65.97,72.23,0.47
+864,Pabna,Pabna Sadar Upazila,,Union,Gayeshpur Union,12516,49399,3.88,45.63,2.18,33.29,0.06,60.92,76.61,0.52
+865,Pabna,Pabna Sadar Upazila,,Union,Hemayetpur Union,16733,69456,4.09,42.23,1.8,33.55,0.58,65.07,75.15,0.39
+866,Pabna,Pabna Sadar Upazila,,Union,Malanchi Union,9932,38107,3.79,39.26,2.03,33.98,0.02,66.11,73.54,0.44
+867,Pabna,Pabna Sadar Upazila,,Union,Maligachha Union,13727,52669,3.79,38.39,1.83,32.9,0.75,66.37,73.99,0.54
+868,Pabna,Pabna Sadar Upazila,,Union,Sadullapur Union,9240,36429,3.91,53.37,1.16,33.66,0.27,56.63,79.72,0.52
+870,Pabna,Santhia Upazila,,Paurashava,Santhia Paurashava,10692,41249,3.85,59.32,0.95,35.9,0.2,64.44,77.1,0.44
+880,Pabna,Santhia Upazila,,Union,Bhulbaria Union,8318,32393,3.89,69.03,0.5,32.71,0.81,59.06,75.04,0.6
+881,Pabna,Santhia Upazila,,Union,Dhopadaha Union,7656,29751,3.87,61.35,0.84,33.81,0.05,61.31,69.93,0.38
+882,Pabna,Santhia Upazila,,Union,Dhulauri Union,9093,34878,3.82,71.26,0.79,33.25,0.02,56.86,76.09,0.81
+883,Pabna,Santhia Upazila,,Union,Gourigram Union,6712,24724,3.69,70.91,0.15,32.14,0.73,60.5,79.14,0.84
+884,Pabna,Santhia Upazila,,Union,Karanja Union,10188,41129,3.98,61.44,1.57,35.39,0.03,61.19,79.9,0.36
+885,Pabna,Santhia Upazila,,Union,Kashinathpur Union,14237,54464,3.82,56.15,0.77,33.63,0.06,63.17,74.19,0.41
+886,Pabna,Santhia Upazila,,Union,Khetupara Union,10651,39799,3.72,56.45,0.59,33.6,0.07,57.29,73.03,0.56
+887,Pabna,Santhia Upazila,,Union,Nagdemra Union,9596,38727,4.04,58.92,0.11,33.72,0.19,59.82,82.5,0.22
+888,Pabna,Santhia Upazila,,Union,Nandanpur Union,8414,32591,3.83,59.73,1.7,34.02,0.11,61.06,72.42,0.41
+889,Pabna,Santhia Upazila,,Union,R- Ataikula Union,10408,41062,3.92,45.7,1.07,34.31,0.07,68.01,70.76,0.38
+891,Pabna,Sujanagar Upazila,,Paurashava,Sujanagar Paurashava,7391,29733,3.99,38.25,1.65,35.87,0.25,65.42,70.98,0.48
+901,Pabna,Sujanagar Upazila,,Union,Ahammadpur Union,10570,40428,3.79,55.92,1.62,34.2,0.08,63.13,73.6,0.39
+902,Pabna,Sujanagar Upazila,,Union,Bhayna Union,5450,22003,4.04,50.41,0.1,36.58,0.02,60.95,75.52,0.5
+903,Pabna,Sujanagar Upazila,,Union,Dulai Union,7157,27594,3.85,48.44,0.6,34.91,0.04,61.95,72.07,0.39
+904,Pabna,Sujanagar Upazila,,Union,Hatkhali Union,4921,19873,3.99,62.02,1.29,33.09,0.0,59.79,70.0,0.1
+905,Pabna,Sujanagar Upazila,,Union,Manikhat Union,8276,32823,3.91,46.68,1.45,37.8,0.0,64.2,74.25,0.19
+906,Pabna,Sujanagar Upazila,,Union,Nazirganj Union,6403,25094,3.91,51.7,0.43,34.5,0.0,59.32,70.88,0.39
+907,Pabna,Sujanagar Upazila,,Union,Raninagar Union,5056,19778,3.91,67.81,0.35,31.52,0.02,62.3,76.02,0.18
+908,Pabna,Sujanagar Upazila,,Union,Sagarkandi Union,8951,35768,3.97,60.31,0.9,35.26,0.24,49.81,70.06,0.38
+909,Pabna,Sujanagar Upazila,,Union,Satbaria Union,7519,29739,3.95,49.77,0.35,35.76,0.01,61.15,68.7,0.61
+910,Pabna,Sujanagar Upazila,,Union,Tantibanda Union,5958,22743,3.82,56.58,0.15,33.55,0.03,62.19,64.96,0.37
+914,Rajshahi,Boalia Thana,,Ward,Ward No. 09,3020,14541,3.93,0.76,28.8,51.25,0.46,93.09,76.67,0.0
+915,Rajshahi,Boalia Thana,,Ward,Ward No. 10,2456,11379,3.66,0.55,29.24,48.78,0.23,95.17,63.23,0.05
+916,Rajshahi,Boalia Thana,,Ward,Ward No. 11,2649,13739,3.83,1.22,38.5,57.32,0.22,93.28,74.01,0.0
+917,Rajshahi,Boalia Thana,,Ward,Ward No. 12,2601,13651,3.82,0.43,35.38,45.61,2.04,95.44,60.52,0.09
+918,Rajshahi,Boalia Thana,,Ward,Ward No. 13,2547,10188,3.63,1.04,18.07,48.73,0.53,92.5,63.57,0.09
+919,Rajshahi,Boalia Thana,,Ward,Ward No. 14 (Part),3619,14255,3.63,0.62,13.98,47.32,1.36,95.78,45.18,0.35
+920,Rajshahi,Boalia Thana,,Ward,Ward No. 15 (Part),4151,15839,3.61,2.44,11.09,43.28,0.49,90.52,59.94,0.0
+921,Rajshahi,Boalia Thana,,Ward,Ward No. 16,5640,22983,3.65,1.46,12.13,32.34,0.14,87.27,56.94,0.16
+922,Rajshahi,Boalia Thana,,Ward,Ward No. 18 (Part),1042,3861,3.55,3.01,8.34,50.8,1.3,93.98,51.33,0.0
+923,Rajshahi,Boalia Thana,,Ward,Ward No. 20,2289,9099,3.68,1.81,10.63,46.12,0.28,90.2,60.02,0.0
+924,Rajshahi,Boalia Thana,,Ward,Ward No. 21,2779,10357,3.72,2.65,3.07,40.54,0.22,87.69,58.03,0.0
+925,Rajshahi,Boalia Thana,,Ward,Ward No. 22,2500,9633,3.71,0.22,10.6,40.62,0.82,94.37,46.45,0.0
+926,Rajshahi,Boalia Thana,,Ward,Ward No. 23,2583,9963,3.77,3.01,5.51,35.66,0.28,85.43,63.15,0.0
+927,Rajshahi,Boalia Thana,,Ward,Ward No. 24,4369,16359,3.64,11.04,4.7,34.47,0.32,80.69,66.32,0.12
+928,Rajshahi,Boalia Thana,,Ward,Ward No. 25,3464,14125,3.76,2.18,14.39,42.84,0.53,90.16,61.77,0.06
+929,Rajshahi,Boalia Thana,,Ward,Ward No. 27,5827,23495,3.6,2.35,14.67,44.42,0.43,91.57,54.96,0.88
+931,Rajshahi,Chandrima Thana,,Ward,Ward No. 15 (Part),83,486,4.48,6.0,53.33,58.8,0.0,88.18,71.63,0.0
+932,Rajshahi,Chandrima Thana,,Ward,Ward No. 18 (Part),1834,7088,3.66,10.13,7.67,38.29,0.78,81.64,59.68,0.11
+933,Rajshahi,Chandrima Thana,,Ward,Ward No. 19,7412,28881,3.79,11.98,4.45,37.39,0.23,80.4,65.51,1.75
+934,Rajshahi,Chandrima Thana,,Ward,Ward No. 26,6557,26501,3.78,6.47,10.15,41.57,0.38,87.27,61.82,0.32
+936,Rajshahi,Kashiadanga Thana,,Ward,Ward No. 01,4891,19328,3.9,8.52,2.16,37.1,1.22,81.61,62.65,0.33
+937,Rajshahi,Kashiadanga Thana,,Ward,Ward No. 02,6178,24510,3.86,10.05,4.03,37.73,0.33,81.95,65.43,0.56
+939,Rajshahi,Matihar Thana,,Ward,Ward No. 28,6911,28360,3.74,11.62,17.07,42.23,0.28,83.79,62.68,0.11
+940,Rajshahi,Matihar Thana,,Ward,Ward No. 29,4104,17182,4.18,23.78,0.65,36.78,0.05,69.19,74.41,0.17
+941,Rajshahi,Matihar Thana,,Ward,Ward No. 30,5206,32031,3.83,14.01,42.13,53.99,0.67,89.96,60.14,1.1
+943,Rajshahi,Rajpara Thana,,Ward,Ward No. 03,6992,26413,3.69,2.35,4.68,40.67,0.25,90.02,56.71,0.51
+944,Rajshahi,Rajpara Thana,,Ward,Ward No. 04,3278,12539,3.78,2.84,2.35,47.69,1.94,88.5,57.23,0.09
+945,Rajshahi,Rajpara Thana,,Ward,Ward No. 05,4569,17322,3.73,2.08,2.4,46.03,0.62,92.38,51.31,0.04
+946,Rajshahi,Rajpara Thana,,Ward,Ward No. 06,4309,17114,3.73,2.83,9.93,44.16,0.25,88.46,60.62,0.36
+947,Rajshahi,Rajpara Thana,,Ward,Ward No. 07,2876,15247,3.86,6.73,30.11,46.17,0.76,84.15,63.37,0.0
+948,Rajshahi,Rajpara Thana,,Ward,Ward No. 08,2529,10453,3.83,0.75,12.41,42.13,0.92,96.15,51.22,0.0
+949,Rajshahi,Rajpara Thana,,Ward,Ward No. 14 (Part),4687,17690,3.64,1.38,4.85,42.22,0.2,88.04,56.64,0.04
+951,Rajshahi,Shah Makhdum Thana,,Ward,Ward No. 17,8035,31445,3.64,8.23,10.52,41.91,0.27,85.48,67.04,0.36
+952,Rajshahi,Shah Makhdum Thana,,Ward,Ward No. 18 (Part),1900,7231,3.64,8.16,5.7,40.84,0.43,86.07,62.01,0.75
+954,Rajshahi,Bagha Upazila,,Paurashava,Arani Paurashava,4787,17815,3.71,51.89,0.71,32.12,0.12,67.14,73.06,1.03
+964,Rajshahi,Bagha Upazila,,Paurashava,Bagha Paurashava,10718,39288,3.62,40.72,1.71,35.12,0.03,70.36,77.4,0.76
+974,Rajshahi,Bagha Upazila,,Union,Arani Union,3105,11263,3.63,64.17,0.1,31.11,0.93,61.49,79.66,0.81
+975,Rajshahi,Bagha Upazila,,Union,Bajubagha Union,4135,14314,3.46,52.83,0.08,32.25,0.0,67.24,78.8,0.46
+976,Rajshahi,Bagha Upazila,,Union,Bausa Union,8641,30797,3.54,60.94,1.19,31.21,0.85,66.67,77.01,0.73
+977,Rajshahi,Bagha Upazila,,Union,Chak Rajapur Union,2719,10798,3.98,96.24,0.07,32.76,0.0,43.85,90.46,1.4
+978,Rajshahi,Bagha Upazila,,Union,Gargari Union,4727,17695,3.7,46.66,1.22,32.69,0.0,67.66,77.59,0.36
+979,Rajshahi,Bagha Upazila,,Union,Manigram Union,8977,31989,3.55,57.65,0.46,30.93,0.99,66.85,72.54,0.47
+980,Rajshahi,Bagha Upazila,,Union,Pakuria Union,5929,21929,3.69,61.42,0.35,31.08,0.02,64.38,73.17,0.41
+982,Rajshahi,Bagmara Upazila,,Paurashava,Bhabaniganj Paurashava,5599,20050,3.55,41.06,1.83,28.27,0.07,68.26,69.54,0.31
+992,Rajshahi,Bagmara Upazila,,Paurashava,Taherpur Paurashava,5390,19906,3.66,48.0,1.75,28.47,0.01,71.43,73.53,0.34
+1002,Rajshahi,Bagmara Upazila,,Union,Auchpara Union,8062,28243,3.49,71.18,0.94,27.04,0.31,70.12,76.14,0.51
+1003,Rajshahi,Bagmara Upazila,,Union,Bara Bihanali Union,3749,13101,3.48,68.54,0.41,27.51,0.03,59.24,83.65,0.51
+1004,Rajshahi,Bagmara Upazila,,Union,Basupara Union,8242,28873,3.5,70.96,0.19,23.36,0.11,66.12,73.84,0.63
+1005,Rajshahi,Bagmara Upazila,,Union,Dwippur Union,2974,10573,3.55,61.13,0.43,26.69,0.2,63.93,77.04,0.74
+1006,Rajshahi,Bagmara Upazila,,Union,Ganipur Union,10923,39466,3.56,69.68,1.7,27.31,0.13,68.89,73.9,0.25
+1007,Rajshahi,Bagmara Upazila,,Union,Goalkandi Union,7308,25804,3.51,71.69,0.81,26.25,0.93,61.16,75.65,0.52
+1008,Rajshahi,Bagmara Upazila,,Union,Gobindapara Union,6901,23714,3.43,68.89,0.27,27.69,1.77,62.34,81.52,0.45
+1009,Rajshahi,Bagmara Upazila,,Union,Hamir Kutsa Union,5680,19467,3.42,78.45,0.19,28.65,0.16,60.0,80.35,0.46
+1010,Rajshahi,Bagmara Upazila,,Union,Jhikra Union,6619,22814,3.44,70.92,0.2,29.11,0.0,61.29,78.4,0.33
+1011,Rajshahi,Bagmara Upazila,,Union,Jogipara Union,7194,25104,3.46,70.42,1.13,29.59,0.07,62.21,79.31,0.45
+1012,Rajshahi,Bagmara Upazila,,Union,Kachari Koalipara Union,2206,7858,3.55,68.6,0.47,24.52,0.23,63.16,77.36,0.36
+1013,Rajshahi,Bagmara Upazila,,Union,Maria Union,5799,20183,3.48,66.44,0.39,25.98,0.2,64.29,75.27,0.38
+1014,Rajshahi,Bagmara Upazila,,Union,Nardash Union,5962,20878,3.49,62.43,0.62,28.98,1.19,64.0,75.88,0.52
+1015,Rajshahi,Bagmara Upazila,,Union,Sonadanga Union,2326,7838,3.36,56.12,0.33,27.59,0.13,63.48,81.55,0.56
+1016,Rajshahi,Bagmara Upazila,,Union,Sreepur Union,3495,12598,3.6,72.56,0.29,25.88,0.02,64.24,85.84,0.26
+1017,Rajshahi,Bagmara Upazila,,Union,Subhadanga Union,7918,27500,3.47,64.08,0.16,27.26,0.24,67.59,72.3,0.38
+1019,Rajshahi,Charghat Upazila,,Paurashava,Charghat Paurashava,10708,40553,3.67,38.04,3.38,34.71,0.07,75.76,70.08,0.21
+1029,Rajshahi,Charghat Upazila,,Union,Bhaya Lakkhipur Union,8525,30278,3.54,67.64,0.3,30.77,0.01,66.45,68.59,0.16
+1030,Rajshahi,Charghat Upazila,,Union,Charghat Union,6077,22169,3.62,63.72,0.99,30.8,0.0,64.58,75.09,0.48
+1031,Rajshahi,Charghat Upazila,,Union,Nimpara Union,10599,38936,3.67,65.43,0.21,30.4,0.03,61.05,81.92,0.59
+1032,Rajshahi,Charghat Upazila,,Union,Sardah Union,5914,21236,3.57,61.12,0.56,32.75,0.0,62.54,73.81,0.39
+1033,Rajshahi,Charghat Upazila,,Union,Shalua Union,9273,33671,3.62,58.95,0.44,30.26,0.05,65.55,70.12,0.71
+1034,Rajshahi,Charghat Upazila,,Union,Yusufpur Union,10011,38002,3.79,49.11,0.16,31.95,0.09,68.43,60.81,0.81
+1036,Rajshahi,Durgapur Upazila,,Paurashava,Durgapur Paurashava,8161,29187,3.52,57.36,2.22,29.55,0.03,69.58,69.03,0.53
+1046,Rajshahi,Durgapur Upazila,,Union,Deluabari Union,7374,25646,3.47,75.11,0.26,27.13,0.03,67.51,66.14,0.62
+1047,Rajshahi,Durgapur Upazila,,Union,Jhaluka Union,7268,25538,3.51,70.56,0.18,27.27,0.12,63.08,75.63,0.47
+1048,Rajshahi,Durgapur Upazila,,Union,Joynagar Union,8541,29721,3.48,77.96,0.34,25.97,0.01,67.47,63.88,0.85
+1049,Rajshahi,Durgapur Upazila,,Union,Kishmat Gankair Union,6334,22197,3.5,73.97,0.35,26.51,0.0,62.75,76.22,0.52
+1050,Rajshahi,Durgapur Upazila,,Union,Maria Union,4930,17330,3.51,76.73,0.24,27.3,0.06,64.31,70.55,0.28
+1051,Rajshahi,Durgapur Upazila,,Union,Naopara Union,8418,30050,3.56,75.74,0.36,26.02,0.0,64.73,73.41,0.55
+1052,Rajshahi,Durgapur Upazila,,Union,Pananagar Union,5307,18044,3.4,76.26,0.28,25.06,0.0,64.61,76.57,0.77
+1054,Rajshahi,Godagari Upazila,,Paurashava,Godagari Paurashava,11071,48629,4.35,24.45,1.8,36.04,0.2,77.38,77.59,1.56
+1064,Rajshahi,Godagari Upazila,,Paurashava,Kakanhat Paurashava,5034,19150,3.78,78.06,1.42,30.89,0.08,70.23,74.92,1.44
+1074,Rajshahi,Godagari Upazila,,Union,Basudebpur Union,6531,26710,4.08,37.49,0.46,34.35,1.86,72.92,71.22,1.97
+1075,Rajshahi,Godagari Upazila,,Union,Char Ashariadaha Union,4896,22125,4.48,95.32,1.05,34.96,0.29,65.37,93.72,2.45
+1076,Rajshahi,Godagari Upazila,,Union,Deopara Union,10872,42455,3.9,69.67,0.75,32.78,0.09,68.07,75.45,0.95
+1077,Rajshahi,Godagari Upazila,,Union,Godagari Union,6816,29114,4.27,80.26,0.36,33.03,0.63,61.48,81.79,1.24
+1078,Rajshahi,Godagari Upazila,,Union,Gogram Union,8310,33967,4.08,78.95,0.58,34.31,0.0,67.95,79.64,0.91
+1079,Rajshahi,Godagari Upazila,,Union,Matikata Union,12322,50284,4.07,60.96,0.7,32.73,0.67,71.93,75.81,1.54
+1080,Rajshahi,Godagari Upazila,,Union,Mohanpur Union,11258,44339,3.92,68.48,0.61,32.2,0.8,63.54,75.28,1.24
+1081,Rajshahi,Godagari Upazila,,Union,Pakri Union,7817,29955,3.83,89.07,0.48,32.15,6.45,66.82,73.21,1.14
+1082,Rajshahi,Godagari Upazila,,Union,Rishikul Union,7827,29658,3.74,88.19,1.57,29.01,0.46,68.48,74.3,1.04
+1084,Rajshahi,Mohanpur Upazila,,Paurashava,Kesharhat Paurashava,6279,22539,3.55,59.87,1.72,30.65,0.37,70.2,68.22,0.51
+1094,Rajshahi,Mohanpur Upazila,,Union,Bakshimail Union,8091,28693,3.5,69.07,1.87,28.2,0.3,72.86,70.85,0.56
+1095,Rajshahi,Mohanpur Upazila,,Union,Dhurail Union,8250,29436,3.54,74.86,0.91,27.82,0.84,71.74,73.43,0.92
+1096,Rajshahi,Mohanpur Upazila,,Union,Ghasigram Union,6568,22905,3.47,80.53,0.56,25.47,0.05,69.06,77.02,0.41
+1097,Rajshahi,Mohanpur Upazila,,Union,Jahanabad Union,8618,30802,3.56,76.36,0.46,27.52,0.01,68.79,79.26,0.55
+1098,Rajshahi,Mohanpur Upazila,,Union,Mougachhi Union,10945,38670,3.52,76.17,0.67,26.02,0.17,70.8,72.43,0.72
+1099,Rajshahi,Mohanpur Upazila,,Union,Rayghati Union,3940,13859,3.51,77.2,0.34,27.55,0.03,66.49,82.41,0.46
+1101,Rajshahi,Paba Upazila,,Paurashava,Katakhali Paurashava,9010,35018,3.78,28.58,3.74,35.65,0.07,74.27,68.8,1.21
+1111,Rajshahi,Paba Upazila,,Paurashava,Naohata Paurashava,18106,66523,3.63,40.5,1.84,30.58,0.12,72.82,70.01,1.12
+1121,Rajshahi,Paba Upazila,,Union,Baragachhii Union,12081,44403,3.49,69.76,5.2,30.42,0.0,68.51,65.45,0.86
+1122,Rajshahi,Paba Upazila,,Union,Damkura Union,6477,25011,3.86,49.87,0.63,31.92,0.23,68.63,74.73,0.84
+1123,Rajshahi,Paba Upazila,,Union,Darshanpara Union,4022,14425,3.58,81.01,1.09,30.68,0.0,69.05,75.4,1.1
+1124,Rajshahi,Paba Upazila,,Union,Haragram Union,12025,48930,4.01,24.44,2.01,33.15,0.04,74.12,74.11,1.43
+1125,Rajshahi,Paba Upazila,,Union,Harian Union,6575,24470,3.7,45.77,1.1,28.89,0.03,70.22,76.67,0.95
+1126,Rajshahi,Paba Upazila,,Union,Haripur Union,7890,32132,4.06,57.08,0.68,31.37,0.48,70.39,78.9,1.34
+1127,Rajshahi,Paba Upazila,,Union,Hujuripara Union,8057,30065,3.73,56.47,0.46,29.08,0.02,69.82,64.66,1.09
+1128,Rajshahi,Paba Upazila,,Union,Parila Union,12971,47912,3.65,45.18,1.64,27.69,0.01,68.54,71.76,1.14
+1130,Rajshahi,Puthia Upazila,,Paurashava,Puthia Paurashava,5859,21516,3.65,36.99,0.98,31.38,0.0,74.36,66.82,0.36
+1140,Rajshahi,Puthia Upazila,,Union,Baneshwar Union,10889,39643,3.62,54.08,0.85,29.56,0.02,71.01,72.84,0.4
+1141,Rajshahi,Puthia Upazila,,Union,Belpukuria Union,11266,41464,3.62,57.31,2.12,30.94,0.0,68.57,78.46,0.44
+1142,Rajshahi,Puthia Upazila,,Union,Bhalukgachhi Union,9953,34620,3.48,75.01,0.06,29.01,0.01,64.07,75.66,0.49
+1143,Rajshahi,Puthia Upazila,,Union,Jiupara Union,8969,32048,3.57,64.34,0.13,29.99,0.18,65.71,74.14,0.85
+1144,Rajshahi,Puthia Upazila,,Union,Puthia Union,4550,16143,3.55,62.22,0.18,29.28,0.0,66.19,73.66,0.57
+1145,Rajshahi,Puthia Upazila,,Union,ShilMaria Union,11002,38709,3.51,74.3,0.34,27.99,0.0,64.35,74.76,0.67
+1147,Rajshahi,Tanore Upazila,,Paurashava,Mundumala Paurashava,6425,25863,4.0,79.61,0.91,32.57,0.03,69.65,80.73,0.97
+1157,Rajshahi,Tanore Upazila,,Paurashava,Tanore Paurashava,9762,35444,3.59,73.12,2.4,30.79,0.01,70.66,72.45,1.23
+1167,Rajshahi,Tanore Upazila,,Union,Badhair Union,5435,21493,3.95,88.83,0.31,30.21,0.04,64.32,81.62,0.87
+1168,Rajshahi,Tanore Upazila,,Union,Chanduria Union,3794,12971,3.42,84.47,0.02,28.15,0.47,68.79,69.19,0.47
+1169,Rajshahi,Tanore Upazila,,Union,Kalma Union,10102,34852,3.45,89.79,0.13,28.69,0.0,67.98,72.67,0.73
+1170,Rajshahi,Tanore Upazila,,Union,Kamargaon Union,8006,28277,3.51,85.66,1.08,26.98,0.0,65.54,74.06,0.48
+1171,Rajshahi,Tanore Upazila,,Union,Pachandar Union,8548,30309,3.54,89.91,0.41,28.59,0.25,69.18,85.58,0.9
+1172,Rajshahi,Tanore Upazila,,Union,Saranjai Union,3157,11178,3.54,86.24,0.12,28.81,0.0,70.74,82.67,0.92
+1173,Rajshahi,Tanore Upazila,,Union,Talanda Union,3457,12596,3.57,87.87,2.5,29.92,0.0,68.17,76.75,0.32
+1176,Sirajganj,Belkuchi Upazila,,Paurashava,Belkuchi Paurashava,19454,80182,4.05,46.91,2.85,39.8,0.02,71.42,81.17,0.42
+1186,Sirajganj,Belkuchi Upazila,,Union,Baradhul Union,6207,24199,3.9,91.8,0.0,34.64,0.0,65.18,89.9,0.53
+1187,Sirajganj,Belkuchi Upazila,,Union,Belkuchi Union,4637,24249,5.15,80.32,1.7,39.64,0.0,57.9,86.26,0.56
+1188,Sirajganj,Belkuchi Upazila,,Union,Bhangabari Union,14820,62740,4.04,45.36,6.94,37.42,0.0,69.41,83.89,0.17
+1189,Sirajganj,Belkuchi Upazila,,Union,Daulatpur Union,22736,94955,4.11,61.49,2.13,38.45,0.0,66.92,83.76,0.24
+1190,Sirajganj,Belkuchi Upazila,,Union,Dhukaria Bera Union,15620,62574,4.0,68.96,0.27,38.24,0.29,67.29,88.53,0.17
+1191,Sirajganj,Belkuchi Upazila,,Union,Rajapur Union,12636,52273,4.04,58.23,2.69,38.79,0.1,65.19,84.34,0.47
+1193,Sirajganj,Chouhali Upazila,,Union,Baghutia Union,4616,18753,4.06,97.05,0.03,38.4,0.07,49.02,84.44,1.26
+1194,Sirajganj,Chouhali Upazila,,Union,Ghorjan Union,3747,15358,4.1,95.51,0.19,38.08,0.59,53.23,89.47,1.39
+1195,Sirajganj,Chouhali Upazila,,Union,Khas Kaulia Union,5016,18937,3.77,82.7,0.63,35.63,0.6,61.69,73.9,0.7
+1196,Sirajganj,Chouhali Upazila,,Union,Khas Pukhuria Union,3166,12877,4.06,92.24,0.71,37.78,1.53,53.92,85.2,2.54
+1197,Sirajganj,Chouhali Upazila,,Union,Sadia Chandpur Union,6125,25349,4.01,64.15,4.05,39.86,0.33,72.62,80.16,1.84
+1198,Sirajganj,Chouhali Upazila,,Union,Sthal Union,4440,17646,3.98,97.56,0.28,34.75,0.61,54.64,91.08,5.33
+1199,Sirajganj,Chouhali Upazila,,Union,Umarpur Union,7339,29141,3.97,97.94,0.04,37.58,0.53,50.12,82.96,3.27
+1201,Sirajganj,Kamarkhanda Upazila,,Union,Bhadraghat Union,8516,33176,3.86,55.04,1.16,34.09,0.0,61.92,69.16,0.35
+1202,Sirajganj,Kamarkhanda Upazila,,Union,Jamtail Union,11025,42956,3.84,41.62,1.78,37.59,0.0,68.34,72.57,0.12
+1203,Sirajganj,Kamarkhanda Upazila,,Union,Jhaail Union,10455,42059,4.01,48.49,0.5,36.35,0.02,71.68,77.6,0.09
+1204,Sirajganj,Kamarkhanda Upazila,,Union,Ray Daulatpur Union,8667,36195,4.1,52.65,1.94,38.08,0.0,68.36,79.74,0.21
+1206,Sirajganj,Kazipur Upazila,,Paurashava,Kazipur Paurashava,3582,13358,3.69,46.29,1.68,39.1,0.0,61.79,70.89,0.14
+1216,Sirajganj,Kazipur Upazila,,Union,Chalitadanga Union,9949,36408,3.65,70.6,0.58,35.55,0.02,55.03,79.09,0.49
+1217,Sirajganj,Kazipur Upazila,,Union,Char Girish Union,5820,21613,3.71,82.21,0.13,33.96,0.0,56.98,86.76,0.12
+1218,Sirajganj,Kazipur Upazila,,Union,Gandhail Union,7790,28978,3.7,63.49,0.74,39.13,0.03,58.4,80.68,0.13
+1219,Sirajganj,Kazipur Upazila,,Union,Kazipur Union,5275,18006,3.37,61.79,2.21,37.04,0.02,59.06,74.19,0.61
+1220,Sirajganj,Kazipur Upazila,,Union,Khas Rajbari Union,3931,12503,3.18,99.01,0.02,29.52,0.0,46.78,87.02,1.45
+1221,Sirajganj,Kazipur Upazila,,Union,Maijbari Union,6830,24528,3.58,72.43,0.3,33.4,0.0,58.27,81.9,1.28
+1222,Sirajganj,Kazipur Upazila,,Union,Mansurnagar Union,6102,24008,3.93,83.9,0.18,25.13,0.0,48.01,91.33,0.44
+1223,Sirajganj,Kazipur Upazila,,Union,Natuarpara Union,4441,18297,4.11,84.77,0.36,39.06,0.0,57.26,85.37,0.47
+1224,Sirajganj,Kazipur Upazila,,Union,Nishchintapur Union,3956,16425,4.05,92.22,2.97,37.61,0.0,54.51,85.35,0.13
+1225,Sirajganj,Kazipur Upazila,,Union,Shubhagachha Union,2706,10499,3.83,78.14,1.31,37.32,0.04,66.07,74.34,0.22
+1226,Sirajganj,Kazipur Upazila,,Union,Sonamukhi Union,10711,41666,3.79,73.12,2.82,34.29,0.0,55.75,78.91,0.29
+1227,Sirajganj,Kazipur Upazila,,Union,Tekani Union,3752,15153,4.02,90.6,0.67,37.42,0.05,58.88,80.37,0.37
+1229,Sirajganj,Rayganj Upazila,,Paurashava,Rayganj Paurashava,4663,17948,3.68,39.05,5.79,36.93,0.16,74.72,69.74,0.24
+1239,Sirajganj,Rayganj Upazila,,Union,Brahmagachha Union,11393,44092,3.83,74.95,1.28,33.99,0.02,60.29,81.92,0.34
+1240,Sirajganj,Rayganj Upazila,,Union,Chandaikona Union,12346,47304,3.76,59.84,2.33,31.27,0.05,74.2,69.17,0.6
+1241,Sirajganj,Rayganj Upazila,,Union,Dhamainagar Union,5880,22393,3.75,87.15,2.01,29.93,0.0,55.53,77.27,1.13
+1242,Sirajganj,Rayganj Upazila,,Union,Dhangara Union,8054,31133,3.76,71.28,2.87,33.32,0.06,58.68,77.01,0.35
+1243,Sirajganj,Rayganj Upazila,,Union,Dhubil Union,7947,29890,3.73,67.01,0.91,31.03,0.0,61.64,75.12,0.64
+1244,Sirajganj,Rayganj Upazila,,Union,Ghurka Union,11404,43856,3.78,57.43,2.52,31.74,0.16,64.8,68.25,0.57
+1245,Sirajganj,Rayganj Upazila,,Union,Nalka Union,11268,44119,3.88,68.71,1.62,35.15,0.21,60.41,75.2,0.47
+1246,Sirajganj,Rayganj Upazila,,Union,Pangasi Union,10581,41686,3.89,66.83,1.8,33.45,0.02,58.96,75.9,0.1
+1247,Sirajganj,Rayganj Upazila,,Union,Sonakhara Union,6717,25769,3.78,67.25,1.62,30.51,0.0,61.71,71.22,0.69
+1249,Sirajganj,Shahjadpur Upazila,,Paurashava,Shahjadpur Paurashava,18812,76015,3.98,37.42,2.92,37.81,0.09,72.55,74.81,0.39
+1259,Sirajganj,Shahjadpur Upazila,,Union,Beltail Union,10455,43892,4.07,69.08,3.27,38.49,0.0,56.09,84.67,0.71
+1260,Sirajganj,Shahjadpur Upazila,,Union,Gala Union,10128,41064,4.05,80.82,0.28,36.64,0.19,49.1,88.24,1.33
+1261,Sirajganj,Shahjadpur Upazila,,Union,Garadaha Union,8364,32949,3.89,56.51,1.54,35.35,0.14,64.71,79.88,0.22
+1262,Sirajganj,Shahjadpur Upazila,,Union,Habibullahnagar Union,9011,36969,4.1,70.61,0.42,35.64,0.57,64.68,80.79,0.32
+1263,Sirajganj,Shahjadpur Upazila,,Union,Jalalpur Union,5212,22021,4.21,77.18,0.41,38.23,0.0,54.6,83.47,1.79
+1264,Sirajganj,Shahjadpur Upazila,,Union,Kaijuri Union,11277,42433,3.76,79.98,0.37,35.55,0.57,49.38,82.79,0.87
+1265,Sirajganj,Shahjadpur Upazila,,Union,Kayempur Union,11270,46003,4.06,74.25,0.72,34.98,0.04,52.44,84.27,0.11
+1266,Sirajganj,Shahjadpur Upazila,,Union,Khukni Union,14862,62895,4.11,57.62,3.57,37.78,0.01,66.45,85.88,0.42
+1267,Sirajganj,Shahjadpur Upazila,,Union,Narina Union,6104,24096,3.9,65.95,1.58,37.47,0.08,64.51,80.21,0.43
+1268,Sirajganj,Shahjadpur Upazila,,Union,Porjana Union,16779,68721,4.07,72.83,0.76,35.3,0.0,59.19,80.2,0.42
+1269,Sirajganj,Shahjadpur Upazila,,Union,Potajia Union,10033,42450,4.19,53.58,1.36,36.71,0.51,54.75,73.72,0.16
+1270,Sirajganj,Shahjadpur Upazila,,Union,Rupbati Union,9931,40860,4.1,64.99,0.66,36.78,0.23,57.53,79.42,0.44
+1271,Sirajganj,Shahjadpur Upazila,,Union,Sanatani Union,5291,21265,4.02,97.86,0.09,34.33,0.0,43.35,85.74,2.38
+1273,Sirajganj,Sirajganj Sadar Upazila,,Paurashava,Sirajganj Paurashava,46911,188549,3.88,20.99,5.89,40.3,0.19,80.25,66.69,0.32
+1289,Sirajganj,Sirajganj Sadar Upazila,,Union,Bagbati Union,14487,59265,3.96,65.88,3.49,37.16,0.0,63.07,82.69,0.22
+1290,Sirajganj,Sirajganj Sadar Upazila,,Union,Bahuli Union,11050,46313,4.16,54.99,0.93,36.91,0.09,64.3,82.1,0.34
+1291,Sirajganj,Sirajganj Sadar Upazila,,Union,Chhongachha Union,10873,40293,3.61,71.55,2.77,39.3,0.0,60.43,79.25,0.41
+1292,Sirajganj,Sirajganj Sadar Upazila,,Union,Kalia Haripur Union,13623,61094,4.31,44.31,4.39,36.6,0.1,69.59,73.3,0.8
+1293,Sirajganj,Sirajganj Sadar Upazila,,Union,Kaoakola Union,4778,19829,4.16,89.45,0.52,33.89,0.44,55.86,81.64,1.81
+1294,Sirajganj,Sirajganj Sadar Upazila,,Union,Khoksabari Union,9350,38196,4.02,54.98,2.14,38.25,0.06,63.83,79.3,0.38
+1295,Sirajganj,Sirajganj Sadar Upazila,,Union,Mechhra Union,5669,21429,3.77,91.79,3.57,35.98,0.11,52.0,86.47,1.46
+1296,Sirajganj,Sirajganj Sadar Upazila,,Union,Ratankandi Union,12954,49996,3.81,64.79,1.6,39.35,0.0,60.38,84.39,0.35
+1297,Sirajganj,Sirajganj Sadar Upazila,,Union,Saidabad Union,12313,52178,4.08,51.55,4.46,37.32,0.02,69.11,76.86,0.14
+1298,Sirajganj,Sirajganj Sadar Upazila,,Union,Shialkol Union,13420,54786,4.03,42.84,2.0,35.07,0.01,65.49,71.43,0.46
+1300,Sirajganj,Tarash Upazila,,Union,Baruhas Union,7482,28775,3.76,86.22,2.41,32.24,0.0,68.65,79.18,0.5
+1301,Sirajganj,Tarash Upazila,,Union,Deshigram Union,6158,22447,3.63,88.33,0.75,29.52,0.0,76.59,68.77,1.06
+1302,Sirajganj,Tarash Upazila,,Union,Madhainagar Union,6526,24863,3.81,83.23,0.33,32.73,0.0,68.21,74.99,0.74
+1303,Sirajganj,Tarash Upazila,,Union,Magura Binod Union,7063,25560,3.6,84.19,0.66,32.5,0.0,75.47,72.14,0.3
+1304,Sirajganj,Tarash Upazila,,Union,Naogaon Union,8127,31114,3.8,74.81,1.24,33.27,0.05,60.51,78.69,0.67
+1305,Sirajganj,Tarash Upazila,,Union,Saguna Union,7083,25712,3.62,81.67,0.49,32.38,0.0,69.31,75.3,0.57
+1306,Sirajganj,Tarash Upazila,,Union,Talam Union,6222,22826,3.61,87.24,1.85,29.98,0.0,60.44,80.65,0.29
+1307,Sirajganj,Tarash Upazila,,Union,Tarash Union,7922,30556,3.79,69.51,2.31,33.88,0.04,63.79,71.99,0.48
+1309,Sirajganj,Ullapara Upazila,,Paurashava,Ullapara Paurashava,14788,58718,3.84,25.97,4.89,39.49,0.08,77.85,68.11,0.19
+1319,Sirajganj,Ullapara Upazila,,Union,Bangala Union,8859,34462,3.86,72.19,0.91,33.72,0.03,57.8,79.84,0.33
+1320,Sirajganj,Ullapara Upazila,,Union,Bara Pangashi Union,7944,30969,3.89,73.79,0.78,33.51,0.13,57.34,86.96,0.35
+1321,Sirajganj,Ullapara Upazila,,Union,Barahar Union,10658,42312,3.94,56.79,1.03,34.88,0.03,67.14,82.22,0.35
+1322,Sirajganj,Ullapara Upazila,,Union,Durganagar Union,13632,55603,4.04,70.02,1.14,35.41,0.12,63.01,86.8,0.54
+1323,Sirajganj,Ullapara Upazila,,Union,Hatikumrul Union,14366,57735,3.96,50.7,2.37,33.71,0.02,66.22,77.51,0.46
+1324,Sirajganj,Ullapara Upazila,,Union,Kayra Union,5200,21139,4.05,58.94,0.95,34.65,0.1,63.0,86.25,0.48
+1325,Sirajganj,Ullapara Upazila,,Union,Mohanpur Union,9831,39706,4.04,65.95,0.28,34.89,0.0,61.48,84.45,0.35
+1326,Sirajganj,Ullapara Upazila,,Union,Panchakroshi Union,11658,45856,3.92,61.08,0.44,36.22,0.03,62.43,78.49,0.34
+1327,Sirajganj,Ullapara Upazila,,Union,Purnimaganti Union,9215,35990,3.87,59.77,1.11,34.7,0.0,66.32,80.62,0.55
+1328,Sirajganj,Ullapara Upazila,,Union,Ramkrishnapur Union,8516,32794,3.84,70.89,0.52,33.06,0.0,56.31,70.36,0.69
+1329,Sirajganj,Ullapara Upazila,,Union,Salanga Union,10915,41904,3.8,62.99,1.23,33.19,0.0,63.33,75.4,0.26
+1330,Sirajganj,Ullapara Upazila,,Union,Salap Union,8608,36095,4.17,61.42,0.71,36.95,0.02,66.35,84.43,0.06
+1331,Sirajganj,Ullapara Upazila,,Union,Udhunia Union,7552,28862,3.81,73.36,0.49,32.56,0.01,59.63,83.86,0.07
+1332,Sirajganj,Ullapara Upazila,,Union,Ullapara Union,6706,26896,3.97,48.52,1.21,31.97,0.06,71.44,80.19,0.22

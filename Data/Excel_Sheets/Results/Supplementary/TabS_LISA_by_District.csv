@@ -1,0 +1,10 @@
+District,High-High,Low-Low,High-Low,Low-High,Not significant,High-High (FDR),Low-Low (FDR),High-Low (FDR),Low-High (FDR),Not significant (FDR)
+Bogura,0,73,0,0,48,0,45,0,0,76
+Joypurhat,0,27,0,0,9,0,20,0,0,16
+Naogaon,0,53,2,1,46,0,45,1,0,56
+Natore,0,11,0,0,49,0,8,0,0,52
+Nawabganj,18,0,0,2,29,10,0,0,1,38
+Pabna,42,2,0,0,39,29,1,0,0,53
+Rajshahi,41,0,0,3,71,33,0,0,2,80
+Sirajganj,6,24,0,3,55,6,20,0,3,59
+Total,107,190,2,9,346,78,139,1,6,430

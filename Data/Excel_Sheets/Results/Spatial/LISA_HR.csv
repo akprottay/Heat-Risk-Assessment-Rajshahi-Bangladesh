@@ -1,0 +1,655 @@
+GID_4,District,Upazila,Union,Adm_Type,Population,HR,HR_class,LISA_Ii,LISA_p,LISA_cluster,LISA_cluster_FDR
+BGD.5.1.1.1_1,Bogura,Adamdighi,Adam Dighi,Union,33670,0.0377,Very low,0.7105,0.005,Low-Low,Low-Low
+BGD.5.1.1.2_1,Bogura,Adamdighi,Champapur,Union,24798,0.0214,Very low,0.8882,0.001,Low-Low,Low-Low
+BGD.5.1.1.3_1,Bogura,Adamdighi,Chhatiangram,Union,32396,0.0453,Very low,0.4358,0.025,Low-Low,Not significant
+BGD.5.1.1.4_1,Bogura,Adamdighi,Kundagram,Union,25699,0.0292,Very low,0.7129,0.001,Low-Low,Low-Low
+BGD.5.1.1.5_1,Bogura,Adamdighi,Nasratpur,Union,28881,0.0446,Very low,0.5999,0.001,Low-Low,Low-Low
+BGD.5.1.1.6_1,Bogura,Adamdighi,Santahar Paurashava,Paurashava,35009,0.1291,Low,0.0764,0.041,Low-Low,Not significant
+BGD.5.1.1.7_1,Bogura,Adamdighi,Shantahar,Union,26344,0.0222,Very low,0.6423,0.011,Low-Low,Low-Low
+BGD.5.1.2.1_1,Bogura,Bogra Sadar,Bogra Paurashava,Paurashava,422969,0.4057,High,-0.3624,0.372,Not significant,Not significant
+BGD.5.1.2.2_1,Bogura,Bogra Sadar,Erulia,Union,31581,0.0809,Very low,0.221,0.142,Not significant,Not significant
+BGD.5.1.2.3_1,Bogura,Bogra Sadar,Fapore,Union,14550,0.0635,Very low,-0.0737,0.354,Not significant,Not significant
+BGD.5.1.2.4_1,Bogura,Bogra Sadar,Gokul,Union,30520,0.0583,Very low,0.2384,0.169,Not significant,Not significant
+BGD.5.1.2.5_1,Bogura,Bogra Sadar,Lahiri Para,Union,29653,0.0602,Very low,0.3593,0.038,Low-Low,Not significant
+BGD.5.1.2.6_1,Bogura,Bogra Sadar,Namuja,Union,25650,0.0858,Very low,0.2498,0.035,Low-Low,Not significant
+BGD.5.1.2.7_1,Bogura,Bogra Sadar,Nishindara,Union,17956,0.2048,Moderate,-0.1049,0.289,Not significant,Not significant
+BGD.5.1.2.8_1,Bogura,Bogra Sadar,Noongola,Union,21801,0.0523,Very low,0.2541,0.222,Not significant,Not significant
+BGD.5.1.2.9_1,Bogura,Bogra Sadar,Rajapur,Union,10305,0.0906,Very low,0.1642,0.192,Not significant,Not significant
+BGD.5.1.2.10_1,Bogura,Bogra Sadar,Sekherkola,Union,16768,0.0516,Very low,0.4564,0.063,Not significant,Not significant
+BGD.5.1.2.11_1,Bogura,Bogra Sadar,Shabgram,Union,19661,0.0819,Very low,-0.0905,0.311,Not significant,Not significant
+BGD.5.1.2.12_1,Bogura,Bogra Sadar,Shakharia,Union,16376,0.0834,Very low,0.2283,0.091,Not significant,Not significant
+BGD.5.1.3.1_1,Bogura,Dhunat,Bhandarbari,Union,17682,0.0695,Very low,0.2019,0.18,Not significant,Not significant
+BGD.5.1.3.2_1,Bogura,Dhunat,Chaukibari,Union,31791,0.028,Very low,0.5592,0.02,Low-Low,Not significant
+BGD.5.1.3.3_1,Bogura,Dhunat,Chikashi,Union,28409,0.0569,Very low,0.3411,0.064,Not significant,Not significant
+BGD.5.1.3.4_1,Bogura,Dhunat,Dhunat,Union,30997,0.0592,Very low,0.4711,0.017,Low-Low,Low-Low
+BGD.5.1.3.5_1,Bogura,Dhunat,Dhunat Paurashava,Paurashava,16505,0.0467,Very low,0.4988,0.031,Low-Low,Not significant
+BGD.5.1.3.6_1,Bogura,Dhunat,Elangi,Union,23062,0.0388,Very low,0.5747,0.01,Low-Low,Low-Low
+BGD.5.1.3.7_1,Bogura,Dhunat,Gopalnagar,Union,28976,0.0663,Very low,0.2985,0.083,Not significant,Not significant
+BGD.5.1.3.8_1,Bogura,Dhunat,Gosainbari,Union,33120,0.0993,Low,0.2096,0.08,Not significant,Not significant
+BGD.5.1.3.9_1,Bogura,Dhunat,Kaler Para,Union,28335,0.0609,Very low,0.4461,0.022,Low-Low,Not significant
+BGD.5.1.3.10_1,Bogura,Dhunat,Mathurapur,Union,33895,0.0548,Very low,0.4387,0.025,Low-Low,Not significant
+BGD.5.1.3.11_1,Bogura,Dhunat,Nimgachhi,Union,34749,0.0789,Very low,0.285,0.046,Low-Low,Not significant
+BGD.5.1.4.1_1,Bogura,Dhupchanchia,Chamrul,Union,29389,0.0374,Very low,0.5845,0.007,Low-Low,Low-Low
+BGD.5.1.4.2_1,Bogura,Dhupchanchia,Dhupchanchia,Union,20832,0.0543,Very low,0.4815,0.011,Low-Low,Low-Low
+BGD.5.1.4.3_1,Bogura,Dhupchanchia,Dhupchanchia Paurashava,Paurashava,28700,0.0181,Very low,0.6145,0.069,Not significant,Not significant
+BGD.5.1.4.4_1,Bogura,Dhupchanchia,Gobindapur,Union,32428,0.0588,Very low,0.4888,0.006,Low-Low,Low-Low
+BGD.5.1.4.5_1,Bogura,Dhupchanchia,Gunahar,Union,27894,0.0595,Very low,0.4933,0.002,Low-Low,Low-Low
+BGD.5.1.4.6_1,Bogura,Dhupchanchia,Talora,Union,34267,0.0693,Very low,0.4166,0.017,Low-Low,Low-Low
+BGD.5.1.4.7_1,Bogura,Dhupchanchia,Zianagar,Union,21565,0.0478,Very low,0.6072,0.001,Low-Low,Low-Low
+BGD.5.1.5.1_1,Bogura,Gabtali,Balia Dighi,Union,27493,0.0702,Very low,0.3085,0.083,Not significant,Not significant
+BGD.5.1.5.2_1,Bogura,Gabtali,Dakshinpara Union,Union,18808,0.0286,Very low,0.6719,0.002,Low-Low,Low-Low
+BGD.5.1.5.3_1,Bogura,Gabtali,Durgahata,Union,36838,0.044,Very low,0.4639,0.026,Low-Low,Not significant
+BGD.5.1.5.4_1,Bogura,Gabtali,Gabtali,Union,17057,0.0505,Very low,0.4525,0.02,Low-Low,Not significant
+BGD.5.1.5.5_1,Bogura,Gabtali,Gabtali Paurashava,Paurashava,24620,0.0369,Very low,0.6408,0.072,Not significant,Not significant
+BGD.5.1.5.6_1,Bogura,Gabtali,Kagail,Union,25055,0.0471,Very low,0.4537,0.083,Not significant,Not significant
+BGD.5.1.5.7_1,Bogura,Gabtali,Mahishaban,Union,35316,0.0525,Very low,0.4093,0.044,Low-Low,Not significant
+BGD.5.1.5.8_1,Bogura,Gabtali,Naruamala,Union,27215,0.0331,Very low,0.5891,0.005,Low-Low,Low-Low
+BGD.5.1.5.9_1,Bogura,Gabtali,Nasipur,Union,23608,0.0596,Very low,0.3793,0.044,Low-Low,Not significant
+BGD.5.1.5.10_1,Bogura,Gabtali,Nepaltali,Union,50911,0.0455,Very low,0.596,0.001,Low-Low,Low-Low
+BGD.5.1.5.11_1,Bogura,Gabtali,Rameshwarpur,Union,28735,0.0357,Very low,0.5739,0.023,Low-Low,Not significant
+BGD.5.1.5.12_1,Bogura,Gabtali,Sonarai,Union,29246,0.0389,Very low,0.6491,0.001,Low-Low,Low-Low
+BGD.5.1.6.1_1,Bogura,Kahaloo,Bir Kedar,Union,25840,0.0699,Very low,0.4214,0.005,Low-Low,Low-Low
+BGD.5.1.6.2_1,Bogura,Kahaloo,Durgapur,Union,24105,0.0297,Very low,0.6693,0.002,Low-Low,Low-Low
+BGD.5.1.6.3_1,Bogura,Kahaloo,Jamgaon,Union,25816,0.0249,Very low,0.7804,0.002,Low-Low,Low-Low
+BGD.5.1.6.4_1,Bogura,Kahaloo,Kahaloo,Union,19452,0.0329,Very low,0.6255,0.014,Low-Low,Low-Low
+BGD.5.1.6.5_1,Bogura,Kahaloo,Kahaloo Paurashava,Paurashava,15962,0.0723,Very low,0.4513,0.029,Low-Low,Not significant
+BGD.5.1.6.6_1,Bogura,Kahaloo,Kalai Majh Para,Union,21315,0.0553,Very low,0.4739,0.02,Low-Low,Not significant
+BGD.5.1.6.7_1,Bogura,Kahaloo,Malancha,Union,30358,0.0296,Very low,0.6651,0.002,Low-Low,Low-Low
+BGD.5.1.6.8_1,Bogura,Kahaloo,Narahatta,Union,23503,0.0613,Very low,0.4658,0.007,Low-Low,Low-Low
+BGD.5.1.6.9_1,Bogura,Kahaloo,Paikar,Union,23458,0.0512,Very low,0.4515,0.019,Low-Low,Not significant
+BGD.5.1.6.10_1,Bogura,Kahaloo,Urail,Union,24776,0.046,Very low,0.5053,0.01,Low-Low,Low-Low
+BGD.5.1.7.1_1,Bogura,Nandigram,Bhatgram,Union,40349,0.0296,Very low,0.7783,0.001,Low-Low,Low-Low
+BGD.5.1.7.2_1,Bogura,Nandigram,Bhatra,Union,37578,0.014,Very low,0.9703,0.001,Low-Low,Low-Low
+BGD.5.1.7.3_1,Bogura,Nandigram,Burail,Union,41255,0.0377,Very low,0.6716,0.001,Low-Low,Low-Low
+BGD.5.1.7.4_1,Bogura,Nandigram,Nandigram,Union,23181,0.0185,Very low,0.9308,0.001,Low-Low,Low-Low
+BGD.5.1.7.5_1,Bogura,Nandigram,Nandigram Paurashava,Paurashava,22275,0.0284,Very low,0.8065,0.003,Low-Low,Low-Low
+BGD.5.1.7.6_1,Bogura,Nandigram,Thalta Majhgram,Union,35656,0.0348,Very low,0.7736,0.001,Low-Low,Low-Low
+BGD.5.1.8.1_1,Bogura,Sariakandi,Bhelabari,Union,17866,0.1258,Low,0.0713,0.056,Not significant,Not significant
+BGD.5.1.8.2_1,Bogura,Sariakandi,Bohail,Union,22300,0.0941,Very low,0.207,0.061,Not significant,Not significant
+BGD.5.1.8.3_1,Bogura,Sariakandi,Chaluabari,Union,17024,0.0171,Very low,0.2053,0.375,Not significant,Not significant
+BGD.5.1.8.4_1,Bogura,Sariakandi,Chandan Baisha,Union,17697,0.0942,Very low,0.1416,0.243,Not significant,Not significant
+BGD.5.1.8.5_1,Bogura,Sariakandi,Fulbari,Union,36503,0.0744,Very low,0.1131,0.31,Not significant,Not significant
+BGD.5.1.8.6_1,Bogura,Sariakandi,Hat Sherpur,Union,16313,0.1397,Low,0.0138,0.089,Not significant,Not significant
+BGD.5.1.8.7_1,Bogura,Sariakandi,Kamalpur,Union,21387,0.0602,Very low,0.2297,0.172,Not significant,Not significant
+BGD.5.1.8.8_1,Bogura,Sariakandi,Karnibari,Union,23055,0.0871,Very low,0.0578,0.415,Not significant,Not significant
+BGD.5.1.8.9_1,Bogura,Sariakandi,Kazla,Union,24854,0.1253,Low,0.0401,0.312,Not significant,Not significant
+BGD.5.1.8.10_1,Bogura,Sariakandi,Kutubpur,Union,24463,0.1372,Low,0.0143,0.237,Not significant,Not significant
+BGD.5.1.8.11_1,Bogura,Sariakandi,Narchi,Union,18591,0.0599,Very low,0.1562,0.292,Not significant,Not significant
+BGD.5.1.8.12_1,Bogura,Sariakandi,Sariakandi,Union,17328,0.1789,Low,-0.0487,0.347,Not significant,Not significant
+BGD.5.1.8.13_1,Bogura,Sariakandi,Sariakandi Paurashava,Paurashava,18818,0.218,Moderate,-0.1724,0.327,Not significant,Not significant
+BGD.5.1.9.1_1,Bogura,Shajahanpur,Amrool,Union,25947,0.0388,Very low,0.4505,0.035,Low-Low,Not significant
+BGD.5.1.9.2_1,Bogura,Shajahanpur,Aria,Union,42076,0.1232,Low,0.0991,0.022,Low-Low,Not significant
+BGD.5.1.9.3_1,Bogura,Shajahanpur,Asekpur,Union,33652,0.0543,Very low,0.4168,0.041,Low-Low,Not significant
+BGD.5.1.9.4_1,Bogura,Shajahanpur,Chopinagar,Union,24274,0.0702,Very low,0.3283,0.07,Not significant,Not significant
+BGD.5.1.9.5_1,Bogura,Shajahanpur,Gohail,Union,28314,0.0373,Very low,0.5483,0.013,Low-Low,Low-Low
+BGD.5.1.9.6_1,Bogura,Shajahanpur,Kharna,Union,31863,0.0603,Very low,0.4395,0.022,Low-Low,Not significant
+BGD.5.1.9.7_1,Bogura,Shajahanpur,Khotta Para,Union,25140,0.0908,Very low,0.2315,0.051,Not significant,Not significant
+BGD.5.1.9.8_1,Bogura,Shajahanpur,Madla,Union,20715,0.0887,Very low,0.0202,0.5,Not significant,Not significant
+BGD.5.1.9.9_1,Bogura,Shajahanpur,Majhira,Union,38648,0.0259,Very low,0.325,0.172,Not significant,Not significant
+BGD.5.1.9.10_1,Bogura,Shajahanpur,Paurashava,Union,46645,0.1613,Low,-0.0187,0.395,Not significant,Not significant
+BGD.5.1.9.11_1,Bogura,Shajahanpur,Sultanganj (Part),Union,16402,0.1166,Low,0.0817,0.224,Not significant,Not significant
+BGD.5.1.10.1_1,Bogura,Sherpur,Bhabanipur,Union,29958,0.0376,Very low,0.6242,0.002,Low-Low,Low-Low
+BGD.5.1.10.2_1,Bogura,Sherpur,Bishalpur,Union,31354,0.0196,Very low,0.7835,0.001,Low-Low,Low-Low
+BGD.5.1.10.3_1,Bogura,Sherpur,Garidaha,Union,56010,0.1011,Low,0.2097,0.021,Low-Low,Not significant
+BGD.5.1.10.4_1,Bogura,Sherpur,Khamarkandi,Union,23035,0.0326,Very low,0.5405,0.072,Not significant,Not significant
+BGD.5.1.10.5_1,Bogura,Sherpur,Khanpur,Union,34626,0.0655,Very low,0.4003,0.007,Low-Low,Low-Low
+BGD.5.1.10.6_1,Bogura,Sherpur,Kusumbi,Union,45015,0.0875,Very low,0.2646,0.02,Low-Low,Not significant
+BGD.5.1.10.7_1,Bogura,Sherpur,Mirzapur,Union,24601,0.0697,Very low,0.3488,0.039,Low-Low,Not significant
+BGD.5.1.10.8_1,Bogura,Sherpur,Shah- Bandegi,Union,51874,0.1087,Low,0.1748,0.061,Not significant,Not significant
+BGD.5.1.10.9_1,Bogura,Sherpur,Sherpur Paurashava,Paurashava,30058,0.0095,Very low,0.4174,0.219,Not significant,Not significant
+BGD.5.1.10.10_1,Bogura,Sherpur,Shimabari,Union,27952,0.0625,Very low,0.4109,0.033,Low-Low,Not significant
+BGD.5.1.10.11_1,Bogura,Sherpur,Sughat,Union,29056,0.0616,Very low,0.4379,0.016,Low-Low,Low-Low
+BGD.5.1.11.1_1,Bogura,Shibganj,Atmul,Union,33026,0.0575,Very low,0.4408,0.014,Low-Low,Low-Low
+BGD.5.1.11.2_1,Bogura,Shibganj,Bihar,Union,22127,0.0845,Very low,0.1992,0.133,Not significant,Not significant
+BGD.5.1.11.3_1,Bogura,Shibganj,Buriganj,Union,24890,0.0673,Very low,0.3884,0.033,Low-Low,Not significant
+BGD.5.1.11.4_1,Bogura,Shibganj,Deuli,Union,31334,0.0432,Very low,0.4431,0.068,Not significant,Not significant
+BGD.5.1.11.5_1,Bogura,Shibganj,Kichak,Union,34025,0.06,Very low,0.3745,0.067,Not significant,Not significant
+BGD.5.1.11.6_1,Bogura,Shibganj,Maidanhata,Union,33701,0.0655,Very low,0.3636,0.141,Not significant,Not significant
+BGD.5.1.11.7_1,Bogura,Shibganj,Majhihatta,Union,23684,0.043,Very low,0.569,0.007,Low-Low,Low-Low
+BGD.5.1.11.8_1,Bogura,Shibganj,Mokamtala,Union,38936,0.1277,Low,0.0683,0.038,Low-Low,Not significant
+BGD.5.1.11.9_1,Bogura,Shibganj,Pirab,Union,24417,0.0149,Very low,0.7502,0.013,Low-Low,Low-Low
+BGD.5.1.11.10_1,Bogura,Shibganj,Roynagar,Union,35440,0.134,Low,0.0333,0.12,Not significant,Not significant
+BGD.5.1.11.11_1,Bogura,Shibganj,Saidpur,Union,33707,0.0313,Very low,0.7836,0.011,Low-Low,Low-Low
+BGD.5.1.11.12_1,Bogura,Shibganj,Shibganj,Union,41455,0.0905,Very low,0.2159,0.056,Not significant,Not significant
+BGD.5.1.11.13_1,Bogura,Shibganj,Shibganj Paurashava,Paurashava,23714,0.0824,Very low,0.1234,0.337,Not significant,Not significant
+BGD.5.1.12.1_1,Bogura,Sonatola,Balua,Union,25942,0.0045,Very low,0.9966,0.001,Low-Low,Low-Low
+BGD.5.1.12.2_1,Bogura,Sonatola,Digdair,Union,31193,0.0198,Very low,0.8578,0.002,Low-Low,Low-Low
+BGD.5.1.12.3_1,Bogura,Sonatola,Jorgachha,Union,36426,0.0139,Very low,0.7025,0.008,Low-Low,Low-Low
+BGD.5.1.12.4_1,Bogura,Sonatola,Madhupur,Union,20851,0.01,Very low,0.5768,0.174,Not significant,Not significant
+BGD.5.1.12.5_1,Bogura,Sonatola,Pakulla,Union,23010,0.0805,Very low,0.3404,0.012,Low-Low,Low-Low
+BGD.5.1.12.6_1,Bogura,Sonatola,Sonatala,Union,15594,0.0127,Very low,0.8991,0.002,Low-Low,Low-Low
+BGD.5.1.12.7_1,Bogura,Sonatola,Sonatola Paurashava,Paurashava,26770,0.0278,Very low,0.9237,0.001,Low-Low,Low-Low
+BGD.5.1.12.8_1,Bogura,Sonatola,Tekani Chukainagar,Union,13677,0.118,Low,0.1615,0.029,Low-Low,Not significant
+BGD.5.2.1.1_1,Joypurhat,Akkelpur,Akkelpur Paurashava,Paurashava,28166,0.0906,Very low,0.2399,0.064,Not significant,Not significant
+BGD.5.2.1.2_1,Joypurhat,Akkelpur,Gopinathpur,Union,24045,0.0263,Very low,0.6395,0.008,Low-Low,Low-Low
+BGD.5.2.1.3_1,Joypurhat,Akkelpur,Raikali,Union,23546,0.0482,Very low,0.5317,0.006,Low-Low,Low-Low
+BGD.5.2.1.4_1,Joypurhat,Akkelpur,Rukindipur,Union,27048,0.0834,Very low,0.2914,0.03,Low-Low,Not significant
+BGD.5.2.1.5_1,Joypurhat,Akkelpur,Sonamukhi,Union,16296,0.0396,Very low,0.4337,0.049,Low-Low,Not significant
+BGD.5.2.1.6_1,Joypurhat,Akkelpur,Tilakpur,Union,25592,0.0806,Very low,0.3127,0.063,Not significant,Not significant
+BGD.5.2.2.1_1,Joypurhat,Joypurhat Sadar,Amdai,Union,22858,0.0179,Very low,0.8643,0.001,Low-Low,Low-Low
+BGD.5.2.2.2_1,Joypurhat,Joypurhat Sadar,Bambu,Union,28302,0.0207,Very low,0.706,0.004,Low-Low,Low-Low
+BGD.5.2.2.3_1,Joypurhat,Joypurhat Sadar,Bhadsa,Union,36286,0.0677,Very low,0.3256,0.042,Low-Low,Not significant
+BGD.5.2.2.4_1,Joypurhat,Joypurhat Sadar,Chak Barkat,Union,16097,0.0603,Very low,0.399,0.079,Not significant,Not significant
+BGD.5.2.2.5_1,Joypurhat,Joypurhat Sadar,Dhalahar,Union,18276,0.0821,Very low,0.2166,0.225,Not significant,Not significant
+BGD.5.2.2.6_1,Joypurhat,Joypurhat Sadar,Dogachhi,Union,35820,0.093,Very low,0.1927,0.071,Not significant,Not significant
+BGD.5.2.2.7_1,Joypurhat,Joypurhat Sadar,Jamalpur,Union,26897,0.0727,Very low,0.3322,0.024,Low-Low,Not significant
+BGD.5.2.2.8_1,Joypurhat,Joypurhat Sadar,Joypurhat Paurashava,Paurashava,84921,0.1092,Low,0.1704,0.041,Low-Low,Not significant
+BGD.5.2.2.9_1,Joypurhat,Joypurhat Sadar,Mohammadabad,Union,19413,0.0883,Very low,0.2166,0.077,Not significant,Not significant
+BGD.5.2.2.10_1,Joypurhat,Joypurhat Sadar,Puranapail,Union,26335,0.0212,Very low,0.6098,0.015,Low-Low,Low-Low
+BGD.5.2.3.1_1,Joypurhat,Kalai,Ahmmedabad,Union,15118,0.0346,Very low,0.6078,0.011,Low-Low,Low-Low
+BGD.5.2.3.2_1,Joypurhat,Kalai,Kalai Paurashava,Paurashava,17938,0.0643,Very low,0.459,0.005,Low-Low,Low-Low
+BGD.5.2.3.3_1,Joypurhat,Kalai,Matrai,Union,29493,0.0392,Very low,0.6295,0.003,Low-Low,Low-Low
+BGD.5.2.3.4_1,Joypurhat,Kalai,Punat,Union,30433,0.0457,Very low,0.4885,0.04,Low-Low,Not significant
+BGD.5.2.3.5_1,Joypurhat,Kalai,Udaypur,Union,27716,0.0788,Very low,0.3618,0.017,Low-Low,Low-Low
+BGD.5.2.3.6_1,Joypurhat,Kalai,Zindarpur,Union,25357,0.0344,Very low,0.6834,0.001,Low-Low,Low-Low
+BGD.5.2.4.1_1,Joypurhat,Khetlal,Alampur,Union,21191,0.0221,Very low,0.79,0.001,Low-Low,Low-Low
+BGD.5.2.4.2_1,Joypurhat,Khetlal,Barail,Union,15449,0.0233,Very low,0.7901,0.001,Low-Low,Low-Low
+BGD.5.2.4.3_1,Joypurhat,Khetlal,Batara,Union,22171,0.0395,Very low,0.6624,0.001,Low-Low,Low-Low
+BGD.5.2.4.4_1,Joypurhat,Khetlal,Khetlal,Union,30897,0.038,Very low,0.7101,0.001,Low-Low,Low-Low
+BGD.5.2.4.5_1,Joypurhat,Khetlal,Mamudpur,Union,21158,0.0252,Very low,0.695,0.004,Low-Low,Low-Low
+BGD.5.2.5.1_1,Joypurhat,Panchbibi,Aolai,Union,31489,0.0132,Very low,0.906,0.006,Low-Low,Low-Low
+BGD.5.2.5.2_1,Joypurhat,Panchbibi,Atapur,Union,24924,0.0242,Very low,0.7327,0.012,Low-Low,Low-Low
+BGD.5.2.5.3_1,Joypurhat,Panchbibi,Aymarasulpur,Union,28840,0.0977,Low,0.2039,0.031,Low-Low,Not significant
+BGD.5.2.5.4_1,Joypurhat,Panchbibi,Bagjana,Union,24048,0.0609,Very low,0.4531,0.083,Not significant,Not significant
+BGD.5.2.5.5_1,Joypurhat,Panchbibi,Balighata,Union,20798,0.051,Very low,0.4928,0.01,Low-Low,Low-Low
+BGD.5.2.5.6_1,Joypurhat,Panchbibi,Dharanji,Union,29111,0.0767,Very low,0.2969,0.101,Not significant,Not significant
+BGD.5.2.5.7_1,Joypurhat,Panchbibi,Kusumba,Union,28523,0.0293,Very low,0.806,0.001,Low-Low,Low-Low
+BGD.5.2.5.8_1,Joypurhat,Panchbibi,Mohamadpur,Union,25302,0.0174,Very low,0.9047,0.01,Low-Low,Low-Low
+BGD.5.2.5.9_1,Joypurhat,Panchbibi,Panchbibi Paurashava,Paurashava,26577,0.063,Very low,0.3246,0.19,Not significant,Not significant
+BGD.5.3.1.1_1,Naogaon,Atrai,Ahsanganj,Union,25748,0.106,Low,0.1848,0.016,Low-Low,Low-Low
+BGD.5.3.1.2_1,Naogaon,Atrai,Bhopara,Union,24747,0.0368,Very low,0.6319,0.009,Low-Low,Low-Low
+BGD.5.3.1.3_1,Naogaon,Atrai,Bisha,Union,26314,0.0246,Very low,0.8367,0.001,Low-Low,Low-Low
+BGD.5.3.1.4_1,Naogaon,Atrai,Hatkalu Para,Union,22768,0.0804,Very low,0.238,0.058,Not significant,Not significant
+BGD.5.3.1.5_1,Naogaon,Atrai,Kalikapur,Union,22166,0.0478,Very low,0.4221,0.035,Low-Low,Not significant
+BGD.5.3.1.6_1,Naogaon,Atrai,Maniari,Union,25468,0.0014,Very low,1.0098,0.001,Low-Low,Low-Low
+BGD.5.3.1.7_1,Naogaon,Atrai,Panchupur,Union,31777,0.0596,Very low,0.5283,0.006,Low-Low,Low-Low
+BGD.5.3.1.8_1,Naogaon,Atrai,Sahagola,Union,22471,0.0466,Very low,0.5679,0.01,Low-Low,Low-Low
+BGD.5.3.2.1_1,Naogaon,Badalgachhi,Adhaipur,Union,25937,0.0931,Very low,0.2102,0.062,Not significant,Not significant
+BGD.5.3.2.2_1,Naogaon,Badalgachhi,Badalgachhi,Union,31757,0.022,Very low,0.712,0.003,Low-Low,Low-Low
+BGD.5.3.2.3_1,Naogaon,Badalgachhi,Balubhara,Union,19705,0.0671,Very low,0.3043,0.064,Not significant,Not significant
+BGD.5.3.2.4_1,Naogaon,Badalgachhi,Bilasbari,Union,26931,0.0758,Very low,0.2871,0.057,Not significant,Not significant
+BGD.5.3.2.5_1,Naogaon,Badalgachhi,Kola,Union,24474,0.0842,Very low,0.2231,0.125,Not significant,Not significant
+BGD.5.3.2.6_1,Naogaon,Badalgachhi,Mathurapur,Union,24377,0.088,Very low,0.283,0.014,Low-Low,Low-Low
+BGD.5.3.2.7_1,Naogaon,Badalgachhi,Mithapur,Union,24946,0.0995,Low,0.1592,0.111,Not significant,Not significant
+BGD.5.3.2.8_1,Naogaon,Badalgachhi,Pahar Pur,Union,28430,0.0531,Very low,0.3264,0.134,Not significant,Not significant
+BGD.5.3.3.1_1,Naogaon,Dhamoirhat,Agra Digun,Union,19816,0.0669,Very low,-0.0912,0.368,Not significant,Not significant
+BGD.5.3.3.2_1,Naogaon,Dhamoirhat,Alampur,Union,25018,0.0416,Very low,0.7946,0.001,Low-Low,Low-Low
+BGD.5.3.3.3_1,Naogaon,Dhamoirhat,Aranagar,Union,26940,0.0129,Very low,0.9268,0.001,Low-Low,Low-Low
+BGD.5.3.3.4_1,Naogaon,Dhamoirhat,Dhamoirhat,Union,20229,0.0281,Very low,0.7852,0.001,Low-Low,Low-Low
+BGD.5.3.3.5_1,Naogaon,Dhamoirhat,Dhamoirhat Paurashava,Paurashava,17456,0.0164,Very low,0.9482,0.015,Low-Low,Low-Low
+BGD.5.3.3.6_1,Naogaon,Dhamoirhat,Isabpur,Union,23912,0.0539,Very low,0.5222,0.013,Low-Low,Low-Low
+BGD.5.3.3.7_1,Naogaon,Dhamoirhat,Jahanpur,Union,27126,0.0459,Very low,0.5241,0.011,Low-Low,Low-Low
+BGD.5.3.3.8_1,Naogaon,Dhamoirhat,Khelna,Union,17195,0.0155,Very low,0.252,0.346,Not significant,Not significant
+BGD.5.3.3.9_1,Naogaon,Dhamoirhat,Omar,Union,16489,0.0068,Very low,0.9609,0.004,Low-Low,Low-Low
+BGD.5.3.4.1_1,Naogaon,Mahadebpur,Bhimpur,Union,28635,0.013,Very low,0.7061,0.011,Low-Low,Low-Low
+BGD.5.3.4.2_1,Naogaon,Mahadebpur,Chandas,Union,26996,0.0301,Very low,0.7386,0.001,Low-Low,Low-Low
+BGD.5.3.4.3_1,Naogaon,Mahadebpur,Cheragpur,Union,24759,0.0057,Very low,0.7916,0.004,Low-Low,Low-Low
+BGD.5.3.4.4_1,Naogaon,Mahadebpur,Enayetpur,Union,31130,0.0165,Very low,0.9588,0.001,Low-Low,Low-Low
+BGD.5.3.4.5_1,Naogaon,Mahadebpur,Hatur,Union,28791,0.0258,Very low,0.8825,0.001,Low-Low,Low-Low
+BGD.5.3.4.6_1,Naogaon,Mahadebpur,Khajur,Union,33874,0.0265,Very low,0.8228,0.001,Low-Low,Low-Low
+BGD.5.3.4.7_1,Naogaon,Mahadebpur,Mahadebpur,Union,45737,0.03,Very low,0.852,0.001,Low-Low,Low-Low
+BGD.5.3.4.8_1,Naogaon,Mahadebpur,Roygaon,Union,31679,0.0028,Very low,1.0786,0.001,Low-Low,Low-Low
+BGD.5.3.4.9_1,Naogaon,Mahadebpur,Safapur,Union,27067,0.0571,Very low,0.3677,0.057,Not significant,Not significant
+BGD.5.3.4.10_1,Naogaon,Mahadebpur,Uttargram,Union,29998,0.0317,Very low,0.7209,0.001,Low-Low,Low-Low
+BGD.5.3.5.1_1,Naogaon,Manda,Bhalain,Union,23824,0.0583,Very low,0.4684,0.021,Low-Low,Not significant
+BGD.5.3.5.2_1,Naogaon,Manda,Bharso,Union,36848,0.055,Very low,0.2749,0.098,Not significant,Not significant
+BGD.5.3.5.3_1,Naogaon,Manda,Bishnupur,Union,20281,0.1107,Low,0.1007,0.172,Not significant,Not significant
+BGD.5.3.5.4_1,Naogaon,Manda,Ganeshpur,Union,29827,0.125,Low,0.0758,0.095,Not significant,Not significant
+BGD.5.3.5.5_1,Naogaon,Manda,Kalikapur,Union,25252,0.1189,Low,0.0745,0.172,Not significant,Not significant
+BGD.5.3.5.6_1,Naogaon,Manda,Kanso Para,Union,23874,0.0535,Very low,0.411,0.04,Low-Low,Not significant
+BGD.5.3.5.7_1,Naogaon,Manda,Kashab,Union,20397,0.0421,Very low,0.4357,0.04,Low-Low,Not significant
+BGD.5.3.5.8_1,Naogaon,Manda,Kusumba,Union,38653,0.1546,Low,-0.0407,0.162,Not significant,Not significant
+BGD.5.3.5.9_1,Naogaon,Manda,Mainani,Union,23988,0.0814,Very low,0.3064,0.042,Low-Low,Not significant
+BGD.5.3.5.10_1,Naogaon,Manda,Manda,Union,31269,0.102,Low,0.1503,0.084,Not significant,Not significant
+BGD.5.3.5.11_1,Naogaon,Manda,Nurullabad,Union,28341,0.0994,Low,0.1325,0.178,Not significant,Not significant
+BGD.5.3.5.12_1,Naogaon,Manda,Paranpur,Union,26991,0.0502,Very low,0.4853,0.029,Low-Low,Not significant
+BGD.5.3.5.13_1,Naogaon,Manda,Prasadpur,Union,24257,0.0733,Very low,0.196,0.201,Not significant,Not significant
+BGD.5.3.5.14_1,Naogaon,Manda,Tentulia,Union,26786,0.0581,Very low,0.2445,0.228,Not significant,Not significant
+BGD.5.3.6.1_1,Naogaon,Naogaon Sadar,Baktiarpur,Union,19091,0.0417,Very low,0.2454,0.211,Not significant,Not significant
+BGD.5.3.6.2_1,Naogaon,Naogaon Sadar,Balihar,Union,18798,0.0323,Very low,0.6844,0.001,Low-Low,Low-Low
+BGD.5.3.6.3_1,Naogaon,Naogaon Sadar,Barshail,Union,20478,0.158,Low,-0.0764,0.02,High-Low,Not significant
+BGD.5.3.6.4_1,Naogaon,Naogaon Sadar,Boalia,Union,20326,0.0804,Very low,0.2006,0.194,Not significant,Not significant
+BGD.5.3.6.5_1,Naogaon,Naogaon Sadar,Chandipur,Union,28768,0.0623,Very low,0.3139,0.064,Not significant,Not significant
+BGD.5.3.6.6_1,Naogaon,Naogaon Sadar,Dubalhati,Union,21223,0.0139,Very low,0.7525,0.006,Low-Low,Low-Low
+BGD.5.3.6.7_1,Naogaon,Naogaon Sadar,Hapania,Union,28740,0.0705,Very low,0.3308,0.067,Not significant,Not significant
+BGD.5.3.6.8_1,Naogaon,Naogaon Sadar,Hashaighari,Union,25640,0.0432,Very low,0.671,0.001,Low-Low,Low-Low
+BGD.5.3.6.9_1,Naogaon,Naogaon Sadar,Kirtipur,Union,19064,0.1357,Low,0.0245,0.249,Not significant,Not significant
+BGD.5.3.6.10_1,Naogaon,Naogaon Sadar,Naogaon Paurashava,Paurashava,178649,0.1069,Low,0.2037,0.003,Low-Low,Low-Low
+BGD.5.3.6.11_1,Naogaon,Naogaon Sadar,Sailgachhi,Union,13762,0.0136,Very low,0.5456,0.091,Not significant,Not significant
+BGD.5.3.6.12_1,Naogaon,Naogaon Sadar,Sekherpur,Union,19892,0.006,Very low,0.8219,0.012,Low-Low,Low-Low
+BGD.5.3.6.13_1,Naogaon,Naogaon Sadar,Tilakpur,Union,33472,0.1041,Low,0.177,0.029,Low-Low,Not significant
+BGD.5.3.7.1_1,Naogaon,Niamatpur,Bahadurpur,Union,37817,0.0879,Very low,0.2511,0.066,Not significant,Not significant
+BGD.5.3.7.2_1,Naogaon,Niamatpur,Bhabicha,Union,34034,0.0128,Very low,0.7991,0.001,Low-Low,Low-Low
+BGD.5.3.7.3_1,Naogaon,Niamatpur,Chandan Nagar,Union,28171,0.0138,Very low,0.7309,0.005,Low-Low,Low-Low
+BGD.5.3.7.4_1,Naogaon,Niamatpur,Hajinagar,Union,30966,0.0458,Very low,-0.0823,0.349,Not significant,Not significant
+BGD.5.3.7.5_1,Naogaon,Niamatpur,Niamatpur,Union,31016,0.0334,Very low,0.6007,0.022,Low-Low,Not significant
+BGD.5.3.7.6_1,Naogaon,Niamatpur,Parail,Union,33076,0.051,Very low,0.3645,0.079,Not significant,Not significant
+BGD.5.3.7.7_1,Naogaon,Niamatpur,Rasulpur,Union,42863,0.0971,Low,0.1377,0.152,Not significant,Not significant
+BGD.5.3.7.8_1,Naogaon,Niamatpur,Sreemantapur,Union,32509,0.0492,Very low,0.5301,0.009,Low-Low,Low-Low
+BGD.5.3.8.1_1,Naogaon,Patnitala,Akbarpur,Union,22192,0.0204,Very low,0.2714,0.288,Not significant,Not significant
+BGD.5.3.8.2_1,Naogaon,Patnitala,Amair,Union,20991,0.0096,Very low,0.8994,0.001,Low-Low,Low-Low
+BGD.5.3.8.3_1,Naogaon,Patnitala,Dibar,Union,17965,0.2077,Moderate,0.2377,0.112,Not significant,Not significant
+BGD.5.3.8.4_1,Naogaon,Patnitala,Ghoshnagar,Union,22518,0.0,Very low,1.141,0.001,Low-Low,Low-Low
+BGD.5.3.8.5_1,Naogaon,Patnitala,Krishnapur,Union,23984,0.0205,Very low,0.3933,0.122,Not significant,Not significant
+BGD.5.3.8.6_1,Naogaon,Patnitala,Matindhar,Union,21202,0.0101,Very low,0.5756,0.082,Not significant,Not significant
+BGD.5.3.8.7_1,Naogaon,Patnitala,Nazipur,Union,12857,0.0101,Very low,1.0348,0.001,Low-Low,Low-Low
+BGD.5.3.8.8_1,Naogaon,Patnitala,Nirmail,Union,14854,0.2661,Moderate,0.7962,0.077,Not significant,Not significant
+BGD.5.3.8.9_1,Naogaon,Patnitala,Nozipur Paurashava,Paurashava,27830,0.0031,Very low,1.0848,0.002,Low-Low,Low-Low
+BGD.5.3.8.10_1,Naogaon,Patnitala,Patichara,Union,21246,0.0027,Very low,1.0594,0.001,Low-Low,Low-Low
+BGD.5.3.8.11_1,Naogaon,Patnitala,Patnitala,Union,22643,0.026,Very low,0.9052,0.001,Low-Low,Low-Low
+BGD.5.3.8.12_1,Naogaon,Patnitala,Shihara,Union,22447,0.3113,Moderate,-0.2788,0.343,Not significant,Not significant
+BGD.5.3.9.1_1,Naogaon,Porsha,Chhaor,Union,19328,0.2888,Moderate,0.057,0.415,Not significant,Not significant
+BGD.5.3.9.2_1,Naogaon,Porsha,Ganguria,Union,18176,0.3691,High,1.3759,0.055,Not significant,Not significant
+BGD.5.3.9.3_1,Naogaon,Porsha,Ghatnagar,Union,22912,0.1823,Low,0.0391,0.352,Not significant,Not significant
+BGD.5.3.9.4_1,Naogaon,Porsha,Masidpur,Union,21908,0.0141,Very low,0.3347,0.256,Not significant,Not significant
+BGD.5.3.9.5_1,Naogaon,Porsha,Nithpur,Union,39253,0.037,Very low,-0.741,0.035,Low-High,Not significant
+BGD.5.3.9.6_1,Naogaon,Porsha,Tentulia,Union,25444,0.461,High,1.0356,0.142,Not significant,Not significant
+BGD.5.3.10.1_1,Naogaon,Raninagar,Bargachha,Union,22663,0.0029,Very low,0.9737,0.001,Low-Low,Low-Low
+BGD.5.3.10.2_1,Naogaon,Raninagar,Ekdala,Union,28254,0.0131,Very low,1.0016,0.001,Low-Low,Low-Low
+BGD.5.3.10.3_1,Naogaon,Raninagar,Gona,Union,20847,0.0281,Very low,0.6087,0.017,Low-Low,Low-Low
+BGD.5.3.10.4_1,Naogaon,Raninagar,Kaligram,Union,27773,0.0177,Very low,0.9393,0.001,Low-Low,Low-Low
+BGD.5.3.10.5_1,Naogaon,Raninagar,Kashimpur,Union,21027,0.1522,Low,-0.0571,0.005,High-Low,High-Low
+BGD.5.3.10.6_1,Naogaon,Raninagar,Mirat,Union,20151,0.0346,Very low,0.5911,0.006,Low-Low,Low-Low
+BGD.5.3.10.7_1,Naogaon,Raninagar,Parail,Union,26122,0.0076,Very low,0.9072,0.001,Low-Low,Low-Low
+BGD.5.3.10.8_1,Naogaon,Raninagar,Raninagar,Union,25389,0.0416,Very low,0.6125,0.004,Low-Low,Low-Low
+BGD.5.3.11.1_1,Naogaon,Sapahar,Aihai,Union,23046,0.0559,Very low,-0.0647,0.397,Not significant,Not significant
+BGD.5.3.11.2_1,Naogaon,Sapahar,Goala,Union,41976,0.1501,Low,0.0158,0.224,Not significant,Not significant
+BGD.5.3.11.3_1,Naogaon,Sapahar,Pathari,Union,27362,0.0788,Very low,0.1543,0.373,Not significant,Not significant
+BGD.5.3.11.4_1,Naogaon,Sapahar,Sapahar,Union,36663,0.3154,Moderate,1.0524,0.054,Not significant,Not significant
+BGD.5.3.11.5_1,Naogaon,Sapahar,Shiranti,Union,31362,0.2383,Moderate,0.3146,0.153,Not significant,Not significant
+BGD.5.3.11.6_1,Naogaon,Sapahar,Tilna,Union,24408,0.2662,Moderate,0.3956,0.119,Not significant,Not significant
+BGD.5.4.1.1_1,Natore,Bagati Para,Bagati Para,Union,19920,0.131,Low,-0.0161,0.32,Not significant,Not significant
+BGD.5.4.1.2_1,Natore,Bagati Para,Bagatipara Paurashava,Paurashava,10727,0.1147,Low,-0.0302,0.355,Not significant,Not significant
+BGD.5.4.1.3_1,Natore,Bagati Para,Dayarampur,Union,35653,0.1448,Low,0.0028,0.255,Not significant,Not significant
+BGD.5.4.1.4_1,Natore,Bagati Para,Fhaguradiar,Union,17534,0.17,Low,0.019,0.393,Not significant,Not significant
+BGD.5.4.1.5_1,Natore,Bagati Para,Jamnagar,Union,29146,0.1669,Low,0.0754,0.144,Not significant,Not significant
+BGD.5.4.1.6_1,Natore,Bagati Para,Panka,Union,27719,0.174,Low,0.0625,0.251,Not significant,Not significant
+BGD.5.4.2.1_1,Natore,Baraigram,Banpara Paurashava,Paurashava,32378,0.0743,Very low,0.0928,0.457,Not significant,Not significant
+BGD.5.4.2.2_1,Natore,Baraigram,Baraigram,Union,40228,0.1198,Low,0.0015,0.475,Not significant,Not significant
+BGD.5.4.2.3_1,Natore,Baraigram,Baraigram Paurashava,Paurashava,19677,0.0855,Very low,0.0013,0.467,Not significant,Not significant
+BGD.5.4.2.4_1,Natore,Baraigram,Chandi,Union,24279,0.185,Low,0.0279,0.391,Not significant,Not significant
+BGD.5.4.2.5_1,Natore,Baraigram,Gopalpur,Union,30470,0.13,Low,-0.0117,0.361,Not significant,Not significant
+BGD.5.4.2.6_1,Natore,Baraigram,Joari,Union,41844,0.1157,Low,-0.0098,0.419,Not significant,Not significant
+BGD.5.4.2.7_1,Natore,Baraigram,Jonail,Union,37664,0.16,Low,0.0171,0.344,Not significant,Not significant
+BGD.5.4.2.8_1,Natore,Baraigram,Majgaon,Union,35859,0.1255,Low,-0.0081,0.418,Not significant,Not significant
+BGD.5.4.2.9_1,Natore,Baraigram,Nagar,Union,46524,0.2067,Moderate,-0.0206,0.493,Not significant,Not significant
+BGD.5.4.3.1_1,Natore,Gurudaspur,Biaghat,Union,25685,0.1118,Low,0.1022,0.121,Not significant,Not significant
+BGD.5.4.3.2_1,Natore,Gurudaspur,Chapila,Union,36317,0.1467,Low,-0.003,0.43,Not significant,Not significant
+BGD.5.4.3.3_1,Natore,Gurudaspur,Dharabarisha,Union,35793,0.1123,Low,0.0179,0.481,Not significant,Not significant
+BGD.5.4.3.4_1,Natore,Gurudaspur,Gurudaspur Paurashava,Paurashava,37881,0.1577,Low,-0.0233,0.369,Not significant,Not significant
+BGD.5.4.3.5_1,Natore,Gurudaspur,Khubjipur,Union,19549,0.1134,Low,0.0666,0.314,Not significant,Not significant
+BGD.5.4.3.6_1,Natore,Gurudaspur,Moshinda,Union,35863,0.1266,Low,0.0374,0.213,Not significant,Not significant
+BGD.5.4.3.7_1,Natore,Gurudaspur,Nazirpur,Union,43254,0.1125,Low,0.0476,0.341,Not significant,Not significant
+BGD.5.4.4.1_1,Natore,Lalpur,Arbab,Union,30682,0.1285,Low,-0.0502,0.138,Not significant,Not significant
+BGD.5.4.4.2_1,Natore,Lalpur,Arjunpur Boromhati,Union,15622,0.0028,Very low,-0.3025,0.232,Not significant,Not significant
+BGD.5.4.4.3_1,Natore,Lalpur,Bilmaria,Union,21473,0.3094,Moderate,0.3004,0.293,Not significant,Not significant
+BGD.5.4.4.4_1,Natore,Lalpur,Changdhupail,Union,34654,0.1857,Low,0.0436,0.346,Not significant,Not significant
+BGD.5.4.4.5_1,Natore,Lalpur,Duaria,Union,28500,0.1448,Low,0.0003,0.447,Not significant,Not significant
+BGD.5.4.4.6_1,Natore,Lalpur,Durduria,Union,28433,0.0663,Very low,-0.2987,0.116,Not significant,Not significant
+BGD.5.4.4.7_1,Natore,Lalpur,Gopalpur (Lalpur) Paurashava,Paurashava,22564,0.0787,Very low,-0.1033,0.308,Not significant,Not significant
+BGD.5.4.4.8_1,Natore,Lalpur,Ishwardi,Union,31882,0.1791,Low,0.0636,0.284,Not significant,Not significant
+BGD.5.4.4.9_1,Natore,Lalpur,Kadam Chilan,Union,22712,0.1589,Low,0.0288,0.28,Not significant,Not significant
+BGD.5.4.4.10_1,Natore,Lalpur,Lalpur,Union,35910,0.219,Moderate,0.2646,0.137,Not significant,Not significant
+BGD.5.4.4.11_1,Natore,Lalpur,Walia,Union,33925,0.2646,Moderate,-0.1704,0.333,Not significant,Not significant
+BGD.5.4.5.1_1,Natore,Natore Sadar,Bara Harishpur,Union,45757,0.1825,Low,0.0327,0.367,Not significant,Not significant
+BGD.5.4.5.2_1,Natore,Natore Sadar,Bipra Belgharia,Union,31534,0.0946,Very low,0.1334,0.234,Not significant,Not significant
+BGD.5.4.5.3_1,Natore,Natore Sadar,Brahmapur,Union,21327,0.0898,Very low,0.1172,0.262,Not significant,Not significant
+BGD.5.4.5.4_1,Natore,Natore Sadar,Chhatni,Union,39537,0.1017,Low,0.0558,0.358,Not significant,Not significant
+BGD.5.4.5.5_1,Natore,Natore Sadar,Dighapatia,Union,40135,0.1522,Low,-0.0144,0.315,Not significant,Not significant
+BGD.5.4.5.6_1,Natore,Natore Sadar,Halsa,Union,29116,0.151,Low,0.0023,0.444,Not significant,Not significant
+BGD.5.4.5.7_1,Natore,Natore Sadar,Kafuria,Union,36795,0.1813,Low,-0.0395,0.417,Not significant,Not significant
+BGD.5.4.5.8_1,Natore,Natore Sadar,Khajuria,Union,19846,0.0156,Very low,0.5345,0.046,Low-Low,Not significant
+BGD.5.4.5.9_1,Natore,Natore Sadar,Lakshmipur Kholabaria,Union,33201,0.2033,Moderate,0.0303,0.417,Not significant,Not significant
+BGD.5.4.5.10_1,Natore,Natore Sadar,Madhnagar,Union,20350,0.039,Very low,0.2949,0.202,Not significant,Not significant
+BGD.5.4.5.11_1,Natore,Natore Sadar,Naldanga Paurashava,Paurashava,11602,0.1264,Low,0.0658,0.154,Not significant,Not significant
+BGD.5.4.5.12_1,Natore,Natore Sadar,Natore Paurashava,Paurashava,87067,0.1258,Low,-0.0081,0.407,Not significant,Not significant
+BGD.5.4.5.13_1,Natore,Natore Sadar,Piprul,Union,30659,0.0866,Very low,0.1929,0.106,Not significant,Not significant
+BGD.5.4.5.14_1,Natore,Natore Sadar,Tebaria,Union,41359,0.1679,Low,-0.0002,0.485,Not significant,Not significant
+BGD.5.4.6.1_1,Natore,Singra,Chamari,Union,32680,0.0894,Very low,0.194,0.145,Not significant,Not significant
+BGD.5.4.6.2_1,Natore,Singra,Chaugram,Union,21181,0.0,Very low,1.1459,0.001,Low-Low,Low-Low
+BGD.5.4.6.3_1,Natore,Singra,Chhatar Dighi,Union,24612,0.0032,Very low,1.1155,0.001,Low-Low,Low-Low
+BGD.5.4.6.4_1,Natore,Singra,Dahia,Union,33205,0.0086,Very low,0.7943,0.002,Low-Low,Low-Low
+BGD.5.4.6.5_1,Natore,Singra,Hatiandaha,Union,30941,0.0922,Very low,0.1733,0.074,Not significant,Not significant
+BGD.5.4.6.6_1,Natore,Singra,Italy,Union,30805,0.0037,Very low,1.0185,0.001,Low-Low,Low-Low
+BGD.5.4.6.7_1,Natore,Singra,Kalam,Union,29518,0.088,Very low,0.3232,0.007,Low-Low,Low-Low
+BGD.5.4.6.8_1,Natore,Singra,Lalore,Union,27304,0.0723,Very low,0.3185,0.046,Low-Low,Not significant
+BGD.5.4.6.9_1,Natore,Singra,Ramananda Khajura,Union,30430,0.0019,Very low,1.1276,0.001,Low-Low,Low-Low
+BGD.5.4.6.10_1,Natore,Singra,Sherkole,Union,32299,0.0348,Very low,0.5824,0.025,Low-Low,Not significant
+BGD.5.4.6.11_1,Natore,Singra,Singra Paurashava,Paurashava,39863,0.0655,Very low,0.4022,0.052,Not significant,Not significant
+BGD.5.4.6.12_1,Natore,Singra,Sukash,Union,36005,0.0144,Very low,0.977,0.001,Low-Low,Low-Low
+BGD.5.4.6.13_1,Natore,Singra,Tajpur,Union,12473,0.0096,Very low,0.7871,0.005,Low-Low,Low-Low
+BGD.5.5.1.1_1,Nawabganj,Bholahat,Bholahat,Union,29022,0.1473,Low,-0.0159,0.241,Not significant,Not significant
+BGD.5.5.1.2_1,Nawabganj,Bholahat,Daldali,Union,31890,0.0996,Low,0.0796,0.332,Not significant,Not significant
+BGD.5.5.1.3_1,Nawabganj,Bholahat,Gohalbari,Union,31712,0.0536,Very low,-0.0865,0.364,Not significant,Not significant
+BGD.5.5.1.4_1,Nawabganj,Bholahat,Jambaria,Union,20690,0.1928,Low,-0.1097,0.317,Not significant,Not significant
+BGD.5.5.2.1_1,Nawabganj,Gomastapur,Alinagar,Union,17053,0.1779,Low,-0.1232,0.179,Not significant,Not significant
+BGD.5.5.2.2_1,Nawabganj,Gomastapur,Bhangabaria,Union,27084,0.0972,Low,0.1097,0.295,Not significant,Not significant
+BGD.5.5.2.3_1,Nawabganj,Gomastapur,Boalia,Union,29698,0.0721,Very low,-0.0722,0.335,Not significant,Not significant
+BGD.5.5.2.4_1,Nawabganj,Gomastapur,Chowdala,Union,38920,0.2756,Moderate,0.1594,0.346,Not significant,Not significant
+BGD.5.5.2.5_1,Nawabganj,Gomastapur,Gomastapur,Union,44697,0.1408,Low,0.0007,0.492,Not significant,Not significant
+BGD.5.5.2.6_1,Nawabganj,Gomastapur,Parbatipur,Union,39943,0.1709,Low,-0.0611,0.295,Not significant,Not significant
+BGD.5.5.2.7_1,Nawabganj,Gomastapur,Radhanagar,Union,44934,0.0348,Very low,0.0213,0.493,Not significant,Not significant
+BGD.5.5.2.8_1,Nawabganj,Gomastapur,Rahanpur Paurashava,Paurashava,39173,0.1007,Low,0.0753,0.369,Not significant,Not significant
+BGD.5.5.2.9_1,Nawabganj,Gomastapur,Rohanpur,Union,22682,0.0632,Very low,0.1154,0.318,Not significant,Not significant
+BGD.5.5.3.1_1,Nawabganj,Nachole,Fatehpur,Union,37668,0.0755,Very low,-0.086,0.29,Not significant,Not significant
+BGD.5.5.3.2_1,Nawabganj,Nachole,Kasba,Union,37602,0.1762,Low,-0.0159,0.481,Not significant,Not significant
+BGD.5.5.3.3_1,Nawabganj,Nachole,Nachole,Union,38427,0.111,Low,0.012,0.499,Not significant,Not significant
+BGD.5.5.3.4_1,Nawabganj,Nachole,Nachole Paurashava,Paurashava,21930,0.3288,High,0.0034,0.448,Not significant,Not significant
+BGD.5.5.3.5_1,Nawabganj,Nachole,Nizampur,Union,32051,0.1484,Low,0.0052,0.368,Not significant,Not significant
+BGD.5.5.4.1_1,Nawabganj,Nawabganj Sadar,Alatuli,Union,7428,0.0831,Very low,-0.503,0.028,Low-High,Not significant
+BGD.5.5.4.2_1,Nawabganj,Nawabganj Sadar,Balidanga,Union,43533,0.0872,Very low,-0.4223,0.01,Low-High,Low-High
+BGD.5.5.4.3_1,Nawabganj,Nawabganj Sadar,Baragharia,Union,27661,0.3628,High,2.1632,0.013,High-High,High-High
+BGD.5.5.4.4_1,Nawabganj,Nawabganj Sadar,Chapai Nababganj Paurashava,Paurashava,201005,0.3226,Moderate,1.458,0.004,High-High,High-High
+BGD.5.5.4.5_1,Nawabganj,Nawabganj Sadar,Char Anupnagar,Union,15060,0.2895,Moderate,0.972,0.046,High-High,Not significant
+BGD.5.5.4.6_1,Nawabganj,Nawabganj Sadar,Char Bagdanga,Union,25428,0.331,High,1.9778,0.005,High-High,High-High
+BGD.5.5.4.7_1,Nawabganj,Nawabganj Sadar,Debinagar,Union,31118,0.1863,Low,0.2968,0.019,High-High,Not significant
+BGD.5.5.4.8_1,Nawabganj,Nawabganj Sadar,Gobratala,Union,31753,0.0734,Very low,-0.1199,0.306,Not significant,Not significant
+BGD.5.5.4.9_1,Nawabganj,Nawabganj Sadar,Islampur,Union,29901,0.3229,Moderate,1.5036,0.021,High-High,Not significant
+BGD.5.5.4.10_1,Nawabganj,Nawabganj Sadar,Jhilim,Union,31621,0.2783,Moderate,0.2969,0.201,Not significant,Not significant
+BGD.5.5.4.11_1,Nawabganj,Nawabganj Sadar,Maharajpur,Union,29654,0.3962,High,1.9442,0.036,High-High,Not significant
+BGD.5.5.4.12_1,Nawabganj,Nawabganj Sadar,Narayanpur,Union,15413,0.4404,High,2.9968,0.013,High-High,High-High
+BGD.5.5.4.13_1,Nawabganj,Nawabganj Sadar,Ranihati,Union,33596,0.431,High,3.056,0.003,High-High,High-High
+BGD.5.5.4.14_1,Nawabganj,Nawabganj Sadar,Shahjahanpur,Union,24313,0.3621,High,0.7387,0.197,Not significant,Not significant
+BGD.5.5.4.15_1,Nawabganj,Nawabganj Sadar,Sundarpur,Union,35991,0.2919,Moderate,1.5952,0.003,High-High,High-High
+BGD.5.5.5.1_1,Nawabganj,Shibganj,Binodpur,Union,47721,0.2207,Moderate,0.2556,0.185,Not significant,Not significant
+BGD.5.5.5.2_1,Nawabganj,Shibganj,Chak Kirti,Union,41410,0.2429,Moderate,0.3207,0.146,Not significant,Not significant
+BGD.5.5.5.3_1,Nawabganj,Shibganj,Daipukuria,Union,46125,0.1984,Low,0.1249,0.227,Not significant,Not significant
+BGD.5.5.5.4_1,Nawabganj,Shibganj,Dhainagar,Union,43652,0.2477,Moderate,0.257,0.204,Not significant,Not significant
+BGD.5.5.5.5_1,Nawabganj,Shibganj,Durlabhpur,Union,59023,0.2171,Moderate,0.5065,0.025,High-High,Not significant
+BGD.5.5.5.6_1,Nawabganj,Shibganj,Ghorapakhia,Union,20239,0.2693,Moderate,1.4353,0.003,High-High,High-High
+BGD.5.5.5.7_1,Nawabganj,Shibganj,Kansat,Union,48123,0.2457,Moderate,0.6211,0.055,Not significant,Not significant
+BGD.5.5.5.8_1,Nawabganj,Shibganj,Manakosa,Union,60929,0.1647,Low,0.0959,0.198,Not significant,Not significant
+BGD.5.5.5.9_1,Nawabganj,Shibganj,Mobarakpur,Union,35161,0.1987,Low,0.2528,0.086,Not significant,Not significant
+BGD.5.5.5.10_1,Nawabganj,Shibganj,Naya Naobhanga,Union,46956,0.2099,Moderate,0.6812,0.003,High-High,High-High
+BGD.5.5.5.11_1,Nawabganj,Shibganj,Panka,Union,24762,0.3717,High,2.1956,0.025,High-High,Not significant
+BGD.5.5.5.12_1,Nawabganj,Shibganj,Satrujitpur,Union,24568,0.3722,High,2.2019,0.008,High-High,High-High
+BGD.5.5.5.13_1,Nawabganj,Shibganj,Shahbajpur,Union,61351,0.2344,Moderate,0.3032,0.185,Not significant,Not significant
+BGD.5.5.5.14_1,Nawabganj,Shibganj,Shibganj Paurashava,Paurashava,52006,0.3584,High,1.3265,0.03,High-High,Not significant
+BGD.5.5.5.15_1,Nawabganj,Shibganj,Shyampur,Union,45914,0.1795,Low,0.2205,0.033,High-High,Not significant
+BGD.5.5.5.16_1,Nawabganj,Shibganj,Uzirpur,Union,8937,0.258,Moderate,1.2823,0.001,High-High,High-High
+BGD.5.6.1.1_1,Pabna,Atgharia,Atgharia Paurashava,Paurashava,16744,0.1943,Low,-0.0183,0.473,Not significant,Not significant
+BGD.5.6.1.2_1,Pabna,Atgharia,Chandba,Union,29456,0.1036,Low,-0.0811,0.217,Not significant,Not significant
+BGD.5.6.1.3_1,Pabna,Atgharia,Debottar,Union,25135,0.1709,Low,0.1462,0.048,High-High,Not significant
+BGD.5.6.1.4_1,Pabna,Atgharia,Ekdanta,Union,41381,0.3625,High,1.7392,0.013,High-High,High-High
+BGD.5.6.1.5_1,Pabna,Atgharia,Lakshmipur,Union,27062,0.2146,Moderate,0.8867,0.001,High-High,High-High
+BGD.5.6.1.6_1,Pabna,Atgharia,Majh Para,Union,38804,0.0773,Very low,-0.0399,0.407,Not significant,Not significant
+BGD.5.6.2.1_1,Pabna,Bera,Bera Paurashava,Paurashava,63337,0.2938,Moderate,0.6674,0.094,Not significant,Not significant
+BGD.5.6.2.2_1,Pabna,Bera,Chakla,Union,17166,0.1735,Low,0.3683,0.001,High-High,High-High
+BGD.5.6.2.3_1,Pabna,Bera,Dhalar Char,Union,21356,0.1879,Low,0.4541,0.058,Not significant,Not significant
+BGD.5.6.2.4_1,Pabna,Bera,Haturia Nakalia,Union,37443,0.3567,High,2.0592,0.003,High-High,High-High
+BGD.5.6.2.5_1,Pabna,Bera,Jatsakhni,Union,60315,0.4121,High,2.3546,0.013,High-High,High-High
+BGD.5.6.2.6_1,Pabna,Bera,Kytola,Union,15599,0.3103,Moderate,1.7412,0.02,High-High,Not significant
+BGD.5.6.2.7_1,Pabna,Bera,Masundia,Union,25764,0.257,Moderate,0.8297,0.065,Not significant,Not significant
+BGD.5.6.2.8_1,Pabna,Bera,Nutan Bharenga,Union,23321,0.4266,High,2.6074,0.017,High-High,High-High
+BGD.5.6.2.9_1,Pabna,Bera,Puran Bharenga,Union,14949,0.3528,High,2.1066,0.012,High-High,High-High
+BGD.5.6.2.10_1,Pabna,Bera,Ruppur,Union,22244,0.2384,Moderate,0.9656,0.004,High-High,High-High
+BGD.5.6.3.1_1,Pabna,Bhangura,Ashta Manisha,Union,19534,0.0471,Very low,0.2726,0.169,Not significant,Not significant
+BGD.5.6.3.2_1,Pabna,Bhangura,Bhangura,Union,20194,0.111,Low,0.069,0.253,Not significant,Not significant
+BGD.5.6.3.3_1,Pabna,Bhangura,Bhangura Paurashava,Paurashava,23720,0.1207,Low,-0.0209,0.376,Not significant,Not significant
+BGD.5.6.3.4_1,Pabna,Bhangura,Dil Pasar,Union,16096,0.0316,Very low,0.5816,0.022,Low-Low,Not significant
+BGD.5.6.3.5_1,Pabna,Bhangura,Khan Marich,Union,28885,0.03,Very low,0.6902,0.002,Low-Low,Low-Low
+BGD.5.6.3.6_1,Pabna,Bhangura,Munotosh,Union,9154,0.1768,Low,-0.0559,0.333,Not significant,Not significant
+BGD.5.6.3.7_1,Pabna,Bhangura,Parbhanguria,Union,18993,0.1544,Low,0.0091,0.401,Not significant,Not significant
+BGD.5.6.4.1_1,Pabna,Chatmohar,Bilchalan,Union,19526,0.1545,Low,-0.0266,0.25,Not significant,Not significant
+BGD.5.6.4.2_1,Pabna,Chatmohar,Chatmohar Paurashava,Paurashava,19357,0.0343,Very low,0.136,0.397,Not significant,Not significant
+BGD.5.6.4.3_1,Pabna,Chatmohar,Chhaikhola,Union,30751,0.2194,Moderate,-0.1278,0.32,Not significant,Not significant
+BGD.5.6.4.4_1,Pabna,Chatmohar,Danthia Bamangram,Union,34438,0.199,Low,-0.0023,0.496,Not significant,Not significant
+BGD.5.6.4.5_1,Pabna,Chatmohar,Failjana,Union,35472,0.2718,Moderate,0.7135,0.043,High-High,Not significant
+BGD.5.6.4.6_1,Pabna,Chatmohar,Gunaigachha,Union,14304,0.1035,Low,0.0697,0.311,Not significant,Not significant
+BGD.5.6.4.7_1,Pabna,Chatmohar,Handial,Union,30439,0.0329,Very low,0.3766,0.133,Not significant,Not significant
+BGD.5.6.4.8_1,Pabna,Chatmohar,Haripur,Union,36503,0.1544,Low,0.0024,0.435,Not significant,Not significant
+BGD.5.6.4.9_1,Pabna,Chatmohar,Mothurapur,Union,21048,0.0767,Very low,-0.055,0.387,Not significant,Not significant
+BGD.5.6.4.10_1,Pabna,Chatmohar,Mulgram,Union,39430,0.2586,Moderate,0.1776,0.3,Not significant,Not significant
+BGD.5.6.4.11_1,Pabna,Chatmohar,Nimaichara,Union,28551,0.0615,Very low,0.2259,0.229,Not significant,Not significant
+BGD.5.6.4.12_1,Pabna,Chatmohar,Parshadanga,Union,24421,0.1934,Low,0.0882,0.238,Not significant,Not significant
+BGD.5.6.5.1_1,Pabna,Faridpur,Banwarinagar,Union,15032,0.1483,Low,0.0047,0.353,Not significant,Not significant
+BGD.5.6.5.2_1,Pabna,Faridpur,Bri-lahiribari,Union,16126,0.0807,Very low,0.1777,0.173,Not significant,Not significant
+BGD.5.6.5.3_1,Pabna,Faridpur,Demra,Union,18517,0.1251,Low,-0.0733,0.141,Not significant,Not significant
+BGD.5.6.5.4_1,Pabna,Faridpur,Faridpur,Union,24583,0.1396,Low,0.0013,0.478,Not significant,Not significant
+BGD.5.6.5.5_1,Pabna,Faridpur,Faridpur Paurashava,Paurashava,15709,0.1087,Low,0.0419,0.436,Not significant,Not significant
+BGD.5.6.5.6_1,Pabna,Faridpur,Hadal,Union,21472,0.2209,Moderate,0.4399,0.027,High-High,Not significant
+BGD.5.6.5.7_1,Pabna,Faridpur,Pungali,Union,28960,0.0792,Very low,0.0819,0.354,Not significant,Not significant
+BGD.5.6.6.1_1,Pabna,Ishwardi,Dashuria,Union,34542,0.1271,Low,0.0137,0.422,Not significant,Not significant
+BGD.5.6.6.2_1,Pabna,Ishwardi,Ishwardi Paurashava,Paurashava,81139,0.234,Moderate,0.141,0.291,Not significant,Not significant
+BGD.5.6.6.3_1,Pabna,Ishwardi,Lakshmikundi,Union,27786,0.2254,Moderate,0.7663,0.016,High-High,High-High
+BGD.5.6.6.4_1,Pabna,Ishwardi,Muladuli,Union,45792,0.1761,Low,-0.0445,0.345,Not significant,Not significant
+BGD.5.6.6.5_1,Pabna,Ishwardi,Pakshi,Union,51193,0.2002,Low,0.3985,0.036,High-High,Not significant
+BGD.5.6.6.6_1,Pabna,Ishwardi,Sahapur,Union,59793,0.3882,High,0.5115,0.271,Not significant,Not significant
+BGD.5.6.6.7_1,Pabna,Ishwardi,Sara,Union,32070,0.3315,High,0.724,0.152,Not significant,Not significant
+BGD.5.6.6.8_1,Pabna,Ishwardi,Silimpur,Union,58087,0.127,Low,-0.0687,0.098,Not significant,Not significant
+BGD.5.6.7.1_1,Pabna,Pabna Sadar,Ataikola,Union,49925,0.4797,High,3.7689,0.001,High-High,High-High
+BGD.5.6.7.2_1,Pabna,Pabna Sadar,Bharara,Union,62872,0.254,Moderate,1.4822,0.001,High-High,High-High
+BGD.5.6.7.3_1,Pabna,Pabna Sadar,Char Tarapur,Union,34130,0.2377,Moderate,1.1212,0.005,High-High,High-High
+BGD.5.6.7.4_1,Pabna,Pabna Sadar,Dapunia,Union,40014,0.1612,Low,0.0993,0.049,High-High,Not significant
+BGD.5.6.7.5_1,Pabna,Pabna Sadar,Dogachhi,Union,102582,0.2978,Moderate,1.6314,0.006,High-High,High-High
+BGD.5.6.7.6_1,Pabna,Pabna Sadar,Gayeshpur,Union,49399,0.3212,Moderate,1.861,0.007,High-High,High-High
+BGD.5.6.7.7_1,Pabna,Pabna Sadar,Hemayetpur,Union,69456,0.452,High,2.1127,0.037,High-High,Not significant
+BGD.5.6.7.8_1,Pabna,Pabna Sadar,Malanchi,Union,38107,0.2033,Moderate,0.5352,0.005,High-High,High-High
+BGD.5.6.7.9_1,Pabna,Pabna Sadar,Maligachha,Union,52669,0.2331,Moderate,0.5391,0.034,High-High,Not significant
+BGD.5.6.7.10_1,Pabna,Pabna Sadar,Pabna Paurashava,Paurashava,176005,0.3753,High,2.1113,0.017,High-High,High-High
+BGD.5.6.7.11_1,Pabna,Pabna Sadar,Sadullahpur,Union,36429,0.4531,High,2.8969,0.011,High-High,High-High
+BGD.5.6.8.1_1,Pabna,Santhia,Ataikola,Union,41062,0.2904,Moderate,1.7857,0.001,High-High,High-High
+BGD.5.6.8.2_1,Pabna,Santhia,Bhulbaria,Union,32393,0.4281,High,2.5906,0.002,High-High,High-High
+BGD.5.6.8.3_1,Pabna,Santhia,Dhopadaha,Union,29751,0.2914,Moderate,1.5923,0.005,High-High,High-High
+BGD.5.6.8.4_1,Pabna,Santhia,Dhulauri,Union,34878,0.3593,High,1.3066,0.032,High-High,Not significant
+BGD.5.6.8.5_1,Pabna,Santhia,Gaurigram,Union,24724,0.3036,Moderate,1.46,0.016,High-High,High-High
+BGD.5.6.8.6_1,Pabna,Santhia,Karanja,Union,41129,0.2916,Moderate,1.0272,0.023,High-High,Not significant
+BGD.5.6.8.7_1,Pabna,Santhia,Kashinathpur,Union,54464,0.345,High,1.9586,0.001,High-High,High-High
+BGD.5.6.8.8_1,Pabna,Santhia,Khatu Para,Union,39799,0.2646,Moderate,1.0728,0.003,High-High,High-High
+BGD.5.6.8.9_1,Pabna,Santhia,Nagdemra,Union,38727,0.2571,Moderate,0.5162,0.061,Not significant,Not significant
+BGD.5.6.8.10_1,Pabna,Santhia,Nandanpur,Union,32591,0.219,Moderate,0.8067,0.004,High-High,High-High
+BGD.5.6.8.11_1,Pabna,Santhia,Santhia Paurashava,Paurashava,41249,0.3581,High,1.8023,0.01,High-High,High-High
+BGD.5.6.9.1_1,Pabna,Sujanagar,Ahammedpur,Union,40428,0.3443,High,1.6874,0.01,High-High,High-High
+BGD.5.6.9.2_1,Pabna,Sujanagar,Dulai,Union,27594,0.301,Moderate,1.0297,0.023,High-High,Not significant
+BGD.5.6.9.3_1,Pabna,Sujanagar,Hatkhali,Union,19873,0.1963,Low,0.3744,0.03,High-High,Not significant
+BGD.5.6.9.4_1,Pabna,Sujanagar,Manikhat,Union,32823,0.2954,Moderate,0.849,0.062,Not significant,Not significant
+BGD.5.6.9.5_1,Pabna,Sujanagar,Nazirganj,Union,25094,0.196,Low,0.392,0.036,High-High,Not significant
+BGD.5.6.9.6_1,Pabna,Sujanagar,Raninagar,Union,19778,0.1467,Low,0.0302,0.011,High-High,High-High
+BGD.5.6.9.7_1,Pabna,Sujanagar,Sagarkandi,Union,35768,0.3723,High,0.8217,0.115,Not significant,Not significant
+BGD.5.6.9.8_1,Pabna,Sujanagar,Satbaria,Union,29739,0.2101,Moderate,0.4558,0.077,Not significant,Not significant
+BGD.5.6.9.9_1,Pabna,Sujanagar,Sujanagar,Union,22003,0.283,Moderate,1.2542,0.011,High-High,High-High
+BGD.5.6.9.10_1,Pabna,Sujanagar,Sujanagar Paurashava,Paurashava,29733,0.4237,High,1.8467,0.056,Not significant,Not significant
+BGD.5.6.9.11_1,Pabna,Sujanagar,Tantibanda,Union,22743,0.2422,Moderate,1.049,0.001,High-High,High-High
+BGD.5.7.1.1_1,Rajshahi,Bagha,Arani,Union,11263,0.2676,Moderate,0.5385,0.09,Not significant,Not significant
+BGD.5.7.1.2_1,Rajshahi,Bagha,Arani Paurashava,Paurashava,17815,0.3833,High,1.0489,0.151,Not significant,Not significant
+BGD.5.7.1.3_1,Rajshahi,Bagha,Bagha Paurashava,Paurashava,39288,0.3926,High,1.1554,0.116,Not significant,Not significant
+BGD.5.7.1.4_1,Rajshahi,Bagha,Bajubagha,Union,14314,0.0758,Very low,-0.4389,0.028,Low-High,Not significant
+BGD.5.7.1.5_1,Rajshahi,Bagha,Bausa,Union,30797,0.2484,Moderate,0.0862,0.378,Not significant,Not significant
+BGD.5.7.1.6_1,Rajshahi,Bagha,Gargari,Union,28493,0.2812,Moderate,0.6179,0.102,Not significant,Not significant
+BGD.5.7.1.7_1,Rajshahi,Bagha,Manigram,Union,31989,0.2788,Moderate,0.4583,0.132,Not significant,Not significant
+BGD.5.7.1.8_1,Rajshahi,Bagha,Pakuria,Union,21929,0.2497,Moderate,0.7188,0.056,Not significant,Not significant
+BGD.5.7.2.1_1,Rajshahi,Baghmara,Auch Para,Union,28243,0.1246,Low,0.0353,0.248,Not significant,Not significant
+BGD.5.7.2.2_1,Rajshahi,Baghmara,Bara Bihanali,Union,13101,0.0954,Low,0.127,0.209,Not significant,Not significant
+BGD.5.7.2.3_1,Rajshahi,Baghmara,Basu Para,Union,28873,0.1042,Low,0.0503,0.373,Not significant,Not significant
+BGD.5.7.2.4_1,Rajshahi,Baghmara,Bhabanigonj Paurashava,Paurashava,20050,0.1408,Low,0.0021,0.405,Not significant,Not significant
+BGD.5.7.2.5_1,Rajshahi,Baghmara,Dwippur,Union,10573,0.0876,Very low,0.1303,0.249,Not significant,Not significant
+BGD.5.7.2.6_1,Rajshahi,Baghmara,Ganipur,Union,39466,0.1975,Low,-0.0457,0.408,Not significant,Not significant
+BGD.5.7.2.7_1,Rajshahi,Baghmara,Goalkandi,Union,25804,0.1626,Low,-0.0144,0.426,Not significant,Not significant
+BGD.5.7.2.8_1,Rajshahi,Baghmara,Gobinda Para,Union,23714,0.1026,Low,0.0749,0.306,Not significant,Not significant
+BGD.5.7.2.9_1,Rajshahi,Baghmara,Hamir Kutsha,Union,19467,0.1344,Low,0.0169,0.311,Not significant,Not significant
+BGD.5.7.2.10_1,Rajshahi,Baghmara,Jhikra,Union,22814,0.0907,Very low,0.126,0.262,Not significant,Not significant
+BGD.5.7.2.11_1,Rajshahi,Baghmara,Jogi Para,Union,25104,0.1212,Low,0.0722,0.145,Not significant,Not significant
+BGD.5.7.2.12_1,Rajshahi,Baghmara,Kachhari Kayali Para,Union,7858,0.0881,Very low,0.106,0.372,Not significant,Not significant
+BGD.5.7.2.13_1,Rajshahi,Baghmara,Maria,Union,20183,0.1441,Low,-0.0009,0.391,Not significant,Not significant
+BGD.5.7.2.14_1,Rajshahi,Baghmara,Nardas,Union,20878,0.114,Low,0.081,0.201,Not significant,Not significant
+BGD.5.7.2.15_1,Rajshahi,Baghmara,Sonadanga,Union,7838,0.104,Low,0.0965,0.285,Not significant,Not significant
+BGD.5.7.2.16_1,Rajshahi,Baghmara,Sreepur,Union,12598,0.1505,Low,0.004,0.427,Not significant,Not significant
+BGD.5.7.2.17_1,Rajshahi,Baghmara,Subhadanga,Union,27500,0.1014,Low,0.0366,0.419,Not significant,Not significant
+BGD.5.7.2.18_1,Rajshahi,Baghmara,Tahirpur Paurashava,Paurashava,19906,0.1741,Low,-0.0341,0.406,Not significant,Not significant
+BGD.5.7.3.1_1,Rajshahi,Boalia,Ward No-08,Ward,10453,0.2082,Moderate,1.4307,0.001,High-High,High-High
+BGD.5.7.3.2_1,Rajshahi,Boalia,Ward No-09,Ward,14541,0.65,Very high,10.7119,0.001,High-High,High-High
+BGD.5.7.3.3_1,Rajshahi,Boalia,Ward No-10 (part),Ward,3517,0.5679,Very high,11.4865,0.001,High-High,High-High
+BGD.5.7.3.4_1,Rajshahi,Boalia,Ward No-11,Ward,13739,1.0,Very high,25.5015,0.001,High-High,High-High
+BGD.5.7.3.5_1,Rajshahi,Boalia,Ward No-12,Ward,13651,0.6774,Very high,11.5158,0.001,High-High,High-High
+BGD.5.7.3.6_1,Rajshahi,Boalia,Ward No-13,Ward,10188,0.6835,Very high,13.347,0.001,High-High,High-High
+BGD.5.7.3.7_1,Rajshahi,Boalia,Ward No-14,Ward,31945,0.3715,High,2.5572,0.005,High-High,High-High
+BGD.5.7.3.8_1,Rajshahi,Boalia,Ward No-15,Ward,16325,0.3319,High,3.7447,0.001,High-High,High-High
+BGD.5.7.3.9_1,Rajshahi,Boalia,Ward No-16,Ward,22983,0.1859,Low,0.5633,0.003,High-High,High-High
+BGD.5.7.3.10_1,Rajshahi,Boalia,Ward No-18 (part),Ward,1520,0.6146,Very high,9.3913,0.001,High-High,High-High
+BGD.5.7.3.11_1,Rajshahi,Boalia,Ward No-19,Ward,28881,0.6194,Very high,5.9094,0.001,High-High,High-High
+BGD.5.7.3.12_1,Rajshahi,Boalia,Ward No-20,Ward,9099,0.3601,High,3.7677,0.001,High-High,High-High
+BGD.5.7.3.13_1,Rajshahi,Boalia,Ward No-21,Ward,10357,0.1848,Low,0.5629,0.003,High-High,High-High
+BGD.5.7.3.14_1,Rajshahi,Boalia,Ward No-22,Ward,9633,0.1189,Low,-0.2736,0.004,Low-High,Low-High
+BGD.5.7.3.15_1,Rajshahi,Boalia,Ward No-23,Ward,9963,0.1552,Low,0.0954,0.03,High-High,Not significant
+BGD.5.7.3.16_1,Rajshahi,Boalia,Ward No-24,Ward,16359,0.3792,High,2.2645,0.015,High-High,High-High
+BGD.5.7.3.17_1,Rajshahi,Boalia,Ward No-25,Ward,14125,0.4507,High,3.9219,0.003,High-High,High-High
+BGD.5.7.3.18_1,Rajshahi,Boalia,Ward No-26,Ward,26501,0.3097,Moderate,2.8541,0.001,High-High,High-High
+BGD.5.7.3.19_1,Rajshahi,Boalia,Ward No-27,Ward,23495,0.3875,High,3.1376,0.001,High-High,High-High
+BGD.5.7.4.1_1,Rajshahi,Charghat,Bhaya Lakshmipur,Union,30278,0.1087,Low,-0.1495,0.095,Not significant,Not significant
+BGD.5.7.4.2_1,Rajshahi,Charghat,Charghat,Union,22169,0.1264,Low,-0.0253,0.318,Not significant,Not significant
+BGD.5.7.4.3_1,Rajshahi,Charghat,Charghat Paurashava,Paurashava,40553,0.1271,Low,-0.013,0.374,Not significant,Not significant
+BGD.5.7.4.4_1,Rajshahi,Charghat,Nimpara,Union,38936,0.2162,Moderate,0.1073,0.273,Not significant,Not significant
+BGD.5.7.4.5_1,Rajshahi,Charghat,Salua,Union,33671,0.1804,Low,0.012,0.427,Not significant,Not significant
+BGD.5.7.4.6_1,Rajshahi,Charghat,Sardah,Union,21236,0.1598,Low,0.0083,0.415,Not significant,Not significant
+BGD.5.7.4.7_1,Rajshahi,Charghat,Yusufpur,Union,38002,0.1605,Low,0.0614,0.151,Not significant,Not significant
+BGD.5.7.5.1_1,Rajshahi,Durgapur,Deluabari,Union,25646,0.1123,Low,-0.0186,0.407,Not significant,Not significant
+BGD.5.7.5.2_1,Rajshahi,Durgapur,Dharmapur (Pananagar),Union,18044,0.0915,Very low,0.0653,0.379,Not significant,Not significant
+BGD.5.7.5.3_1,Rajshahi,Durgapur,Durgapur Paurashava,Paurashava,29187,0.1879,Low,-0.0484,0.406,Not significant,Not significant
+BGD.5.7.5.4_1,Rajshahi,Durgapur,Jhaluka,Union,25538,0.1516,Low,0.0034,0.422,Not significant,Not significant
+BGD.5.7.5.5_1,Rajshahi,Durgapur,Joynagar,Union,29721,0.1497,Low,0.0049,0.382,Not significant,Not significant
+BGD.5.7.5.6_1,Rajshahi,Durgapur,Kismat Gankair,Union,22197,0.1044,Low,0.0383,0.416,Not significant,Not significant
+BGD.5.7.5.7_1,Rajshahi,Durgapur,Maria,Union,17330,0.1334,Low,0.0013,0.497,Not significant,Not significant
+BGD.5.7.5.8_1,Rajshahi,Durgapur,Noapara,Union,30050,0.1362,Low,0.0006,0.481,Not significant,Not significant
+BGD.5.7.6.1_1,Rajshahi,Godagari,Basudebpur,Union,26710,0.1893,Low,0.363,0.009,High-High,High-High
+BGD.5.7.6.2_1,Rajshahi,Godagari,Char Ashariadaha,Union,22125,0.3494,High,0.8509,0.148,Not significant,Not significant
+BGD.5.7.6.3_1,Rajshahi,Godagari,Deopara,Union,42455,0.1967,Low,0.2402,0.087,Not significant,Not significant
+BGD.5.7.6.4_1,Rajshahi,Godagari,Godagari,Union,29114,0.3281,High,1.4262,0.018,High-High,Not significant
+BGD.5.7.6.5_1,Rajshahi,Godagari,Godagari Paurashava,Paurashava,48629,0.2387,Moderate,0.5787,0.04,High-High,Not significant
+BGD.5.7.6.6_1,Rajshahi,Godagari,Gogram,Union,33967,0.1932,Low,0.4526,0.006,High-High,High-High
+BGD.5.7.6.7_1,Rajshahi,Godagari,Kakanhat Paurashava,Paurashava,19150,0.3318,High,1.5601,0.078,Not significant,Not significant
+BGD.5.7.6.8_1,Rajshahi,Godagari,Matikata,Union,50284,0.3362,High,1.5354,0.029,High-High,Not significant
+BGD.5.7.6.9_1,Rajshahi,Godagari,Mohanpur,Union,44339,0.2906,Moderate,1.3058,0.008,High-High,High-High
+BGD.5.7.6.10_1,Rajshahi,Godagari,Pakri,Union,29955,0.3916,High,1.7599,0.019,High-High,Not significant
+BGD.5.7.6.11_1,Rajshahi,Godagari,Rishikul,Union,29658,0.1737,Low,0.1135,0.104,Not significant,Not significant
+BGD.5.7.7.1_1,Rajshahi,Matihar,Ward No-28,Ward,28360,0.4396,High,4.1626,0.001,High-High,High-High
+BGD.5.7.7.2_1,Rajshahi,Matihar,Ward No-29,Ward,17182,0.2549,Moderate,1.6229,0.002,High-High,High-High
+BGD.5.7.7.3_1,Rajshahi,Matihar,Ward No-30,Ward,32031,0.5799,Very high,3.9373,0.005,High-High,High-High
+BGD.5.7.8.1_1,Rajshahi,Mohanpur,Bakshimail,Union,28693,0.167,Low,0.0255,0.335,Not significant,Not significant
+BGD.5.7.8.2_1,Rajshahi,Mohanpur,Dhurail,Union,29436,0.1712,Low,0.0081,0.436,Not significant,Not significant
+BGD.5.7.8.3_1,Rajshahi,Mohanpur,Ghasigram,Union,22905,0.093,Very low,0.0547,0.396,Not significant,Not significant
+BGD.5.7.8.4_1,Rajshahi,Mohanpur,Jahanabad,Union,30802,0.1251,Low,-0.0069,0.425,Not significant,Not significant
+BGD.5.7.8.5_1,Rajshahi,Mohanpur,Kesharhat Paurashava,Paurashava,22539,0.1095,Low,0.0512,0.358,Not significant,Not significant
+BGD.5.7.8.6_1,Rajshahi,Mohanpur,Maugachhi,Union,38670,0.267,Moderate,0.306,0.224,Not significant,Not significant
+BGD.5.7.8.7_1,Rajshahi,Mohanpur,Royghati,Union,13859,0.079,Very low,0.1786,0.221,Not significant,Not significant
+BGD.5.7.9.1_1,Rajshahi,Paba,Baragachhi,Union,44403,0.2143,Moderate,0.3547,0.067,Not significant,Not significant
+BGD.5.7.9.2_1,Rajshahi,Paba,Damkur,Union,25011,0.2872,Moderate,0.9775,0.058,Not significant,Not significant
+BGD.5.7.9.3_1,Rajshahi,Paba,Darshan Para,Union,14425,0.1105,Low,-0.0558,0.289,Not significant,Not significant
+BGD.5.7.9.4_1,Rajshahi,Paba,Haragram,Union,48930,0.2843,Moderate,1.5868,0.001,High-High,High-High
+BGD.5.7.9.5_1,Rajshahi,Paba,Harian,Union,24470,0.2264,Moderate,1.0435,0.001,High-High,High-High
+BGD.5.7.9.6_1,Rajshahi,Paba,Haripur,Union,32132,0.4326,High,2.4512,0.018,High-High,Not significant
+BGD.5.7.9.7_1,Rajshahi,Paba,Hujuri Para,Union,30065,0.117,Low,-0.1393,0.067,Not significant,Not significant
+BGD.5.7.9.8_1,Rajshahi,Paba,Katakhali Paurashava,Paurashava,35018,0.3065,Moderate,1.3206,0.021,High-High,Not significant
+BGD.5.7.9.9_1,Rajshahi,Paba,Noahata Paurashava,Paurashava,66523,0.2841,Moderate,0.5179,0.112,Not significant,Not significant
+BGD.5.7.9.10_1,Rajshahi,Paba,Parila,Union,47912,0.1415,Low,-0.0151,0.002,Low-High,Low-High
+BGD.5.7.10.1_1,Rajshahi,Puthia,Baneshwar,Union,39643,0.1502,Low,-0.0071,0.413,Not significant,Not significant
+BGD.5.7.10.2_1,Rajshahi,Puthia,Belpukuria,Union,41464,0.176,Low,0.0739,0.192,Not significant,Not significant
+BGD.5.7.10.3_1,Rajshahi,Puthia,Bhalukgachhi,Union,34620,0.0892,Very low,0.1155,0.264,Not significant,Not significant
+BGD.5.7.10.4_1,Rajshahi,Puthia,Jeopara,Union,32048,0.1366,Low,0.0173,0.182,Not significant,Not significant
+BGD.5.7.10.5_1,Rajshahi,Puthia,Puthia,Union,16143,0.0513,Very low,0.0552,0.465,Not significant,Not significant
+BGD.5.7.10.6_1,Rajshahi,Puthia,Puthia Paurashava,Paurashava,21516,0.0266,Very low,-0.0496,0.419,Not significant,Not significant
+BGD.5.7.10.7_1,Rajshahi,Puthia,Silmaria,Union,38709,0.0811,Very low,0.1005,0.287,Not significant,Not significant
+BGD.5.7.11.1_1,Rajshahi,Rajpara,Ward No-01,Ward,43838,0.4353,High,4.2875,0.001,High-High,High-High
+BGD.5.7.11.2_1,Rajshahi,Rajpara,Ward No-03,Ward,33552,0.526,Very high,6.7081,0.001,High-High,High-High
+BGD.5.7.11.3_1,Rajshahi,Rajpara,Ward No-05,Ward,22722,0.3627,High,4.2013,0.001,High-High,High-High
+BGD.5.7.11.4_1,Rajshahi,Rajpara,Ward No-06,Ward,17114,0.5858,Very high,6.3136,0.001,High-High,High-High
+BGD.5.7.11.5_1,Rajshahi,Rajpara,Ward No-07,Ward,15247,0.3164,Moderate,2.7553,0.001,High-High,High-High
+BGD.5.7.11.6_1,Rajshahi,Rajpara,Ward No-10 (part),Ward,7862,0.4531,High,6.2638,0.001,High-High,High-High
+BGD.5.7.12.1_1,Rajshahi,Shah Makhdum,Ward No-17,Ward,31445,0.3553,High,2.18,0.002,High-High,High-High
+BGD.5.7.12.2_1,Rajshahi,Shah Makhdum,Ward No-18 (part),Ward,16660,0.4855,High,5.6505,0.001,High-High,High-High
+BGD.5.7.13.1_1,Rajshahi,Tanore,Badhair,Union,21493,0.2557,Moderate,0.5123,0.078,Not significant,Not significant
+BGD.5.7.13.2_1,Rajshahi,Tanore,Chanduria,Union,12971,0.0881,Very low,-0.121,0.208,Not significant,Not significant
+BGD.5.7.13.3_1,Rajshahi,Tanore,Kalma,Union,34852,0.082,Very low,0.0209,0.484,Not significant,Not significant
+BGD.5.7.13.4_1,Rajshahi,Tanore,Kamargaon,Union,28277,0.0973,Low,0.1647,0.093,Not significant,Not significant
+BGD.5.7.13.5_1,Rajshahi,Tanore,Mundumala Paurashava,Paurashava,25863,0.3125,Moderate,1.44,0.022,High-High,Not significant
+BGD.5.7.13.6_1,Rajshahi,Tanore,Pachandar,Union,30309,0.2086,Moderate,0.2737,0.078,Not significant,Not significant
+BGD.5.7.13.7_1,Rajshahi,Tanore,Saranjai,Union,11178,0.1291,Low,-0.0054,0.422,Not significant,Not significant
+BGD.5.7.13.8_1,Rajshahi,Tanore,Talanda,Union,12596,0.1522,Low,-0.0036,0.498,Not significant,Not significant
+BGD.5.7.13.9_1,Rajshahi,Tanore,Tanore Paurashava,Paurashava,35444,0.1258,Low,0.0282,0.302,Not significant,Not significant
+BGD.5.8.1.1_1,Sirajganj,Belkuchi,Bara Dhul,Union,24199,0.0791,Very low,-0.6991,0.007,Low-High,Low-High
+BGD.5.8.1.2_1,Sirajganj,Belkuchi,Belkuchi,Union,24249,0.399,High,1.125,0.127,Not significant,Not significant
+BGD.5.8.1.3_1,Sirajganj,Belkuchi,Belkuchi Paurashava,Paurashava,80182,0.3973,High,0.895,0.177,Not significant,Not significant
+BGD.5.8.1.4_1,Sirajganj,Belkuchi,Bhangabari,Union,62740,0.1109,Low,-0.127,0.086,Not significant,Not significant
+BGD.5.8.1.5_1,Sirajganj,Belkuchi,Daulatpur,Union,94955,0.2215,Moderate,0.3125,0.105,Not significant,Not significant
+BGD.5.8.1.6_1,Sirajganj,Belkuchi,Dhukaria Bera,Union,62574,0.1379,Low,-0.0045,0.373,Not significant,Not significant
+BGD.5.8.1.7_1,Sirajganj,Belkuchi,Rajapur,Union,52273,0.2822,Moderate,0.2169,0.297,Not significant,Not significant
+BGD.5.8.2.1_1,Sirajganj,Chauhali,Bagutia,Union,18753,0.3739,High,3.48,0.017,High-High,High-High
+BGD.5.8.2.2_1,Sirajganj,Chauhali,Gharjan,Union,15358,0.344,High,2.158,0.007,High-High,High-High
+BGD.5.8.2.3_1,Sirajganj,Chauhali,Khas Kaulia,Union,18937,0.302,Moderate,1.8736,0.014,High-High,High-High
+BGD.5.8.2.4_1,Sirajganj,Chauhali,Khas Pukuria,Union,12877,0.3003,Moderate,2.2821,0.004,High-High,High-High
+BGD.5.8.2.5_1,Sirajganj,Chauhali,Omarpur,Union,29141,0.4947,High,3.4733,0.009,High-High,High-High
+BGD.5.8.2.6_1,Sirajganj,Chauhali,Sadia Chandpur,Union,25349,0.2893,Moderate,0.2235,0.305,Not significant,Not significant
+BGD.5.8.2.7_1,Sirajganj,Chauhali,Sthal,Union,17646,0.1267,Low,-0.1657,0.008,Low-High,Low-High
+BGD.5.8.3.1_1,Sirajganj,Kamarkhanda,Bhadraghat,Union,33176,0.0564,Very low,0.4156,0.017,Low-Low,Low-Low
+BGD.5.8.3.2_1,Sirajganj,Kamarkhanda,Jamtail,Union,42956,0.0354,Very low,0.1402,0.345,Not significant,Not significant
+BGD.5.8.3.3_1,Sirajganj,Kamarkhanda,Jhawail,Union,42059,0.0452,Very low,-0.0128,0.446,Not significant,Not significant
+BGD.5.8.3.4_1,Sirajganj,Kamarkhanda,Roy Daulatpur,Union,36195,0.0595,Very low,0.0618,0.47,Not significant,Not significant
+BGD.5.8.4.1_1,Sirajganj,Kazipur,Chalitadanga,Union,36408,0.0579,Very low,0.2231,0.172,Not significant,Not significant
+BGD.5.8.4.2_1,Sirajganj,Kazipur,Char Girish,Union,21613,0.0566,Very low,0.2999,0.165,Not significant,Not significant
+BGD.5.8.4.3_1,Sirajganj,Kazipur,Gandail,Union,28978,0.1348,Low,0.0366,0.055,Not significant,Not significant
+BGD.5.8.4.4_1,Sirajganj,Kazipur,Kazipur,Union,18006,0.1086,Low,0.0788,0.224,Not significant,Not significant
+BGD.5.8.4.5_1,Sirajganj,Kazipur,Kazipur Paurashava,Paurashava,13358,0.0632,Very low,0.2037,0.33,Not significant,Not significant
+BGD.5.8.4.6_1,Sirajganj,Kazipur,Khas Rajbari,Union,12503,0.0449,Very low,0.14,0.351,Not significant,Not significant
+BGD.5.8.4.7_1,Sirajganj,Kazipur,Maijbari,Union,24528,0.2582,Moderate,-0.3769,0.182,Not significant,Not significant
+BGD.5.8.4.8_1,Sirajganj,Kazipur,Mansur Nagar,Union,24008,0.0781,Very low,0.3022,0.134,Not significant,Not significant
+BGD.5.8.4.9_1,Sirajganj,Kazipur,Natuar Para,Union,18297,0.1593,Low,-0.0369,0.272,Not significant,Not significant
+BGD.5.8.4.10_1,Sirajganj,Kazipur,Nishchintapur,Union,16425,0.0888,Very low,0.2327,0.169,Not significant,Not significant
+BGD.5.8.4.11_1,Sirajganj,Kazipur,Sonamukhi,Union,41666,0.0656,Very low,0.3856,0.019,Low-Low,Not significant
+BGD.5.8.4.12_1,Sirajganj,Kazipur,Subhagachha,Union,10499,0.0078,Very low,0.3552,0.196,Not significant,Not significant
+BGD.5.8.4.13_1,Sirajganj,Kazipur,Tekani,Union,15153,0.0538,Very low,0.2964,0.138,Not significant,Not significant
+BGD.5.8.5.1_1,Sirajganj,Royganj,Brahmagachha,Union,44092,0.0748,Very low,0.2699,0.086,Not significant,Not significant
+BGD.5.8.5.2_1,Sirajganj,Royganj,Chandaikona,Union,47304,0.0686,Very low,0.3846,0.017,Low-Low,Low-Low
+BGD.5.8.5.3_1,Sirajganj,Royganj,Dhamainagar,Union,22393,0.0223,Very low,0.7903,0.009,Low-Low,Low-Low
+BGD.5.8.5.4_1,Sirajganj,Royganj,Dhangara,Union,31133,0.0654,Very low,0.3311,0.038,Low-Low,Not significant
+BGD.5.8.5.5_1,Sirajganj,Royganj,Dhubil,Union,29890,0.0296,Very low,0.7396,0.006,Low-Low,Low-Low
+BGD.5.8.5.6_1,Sirajganj,Royganj,Ghurka,Union,43856,0.0803,Very low,0.3438,0.008,Low-Low,Low-Low
+BGD.5.8.5.7_1,Sirajganj,Royganj,Nalka,Union,44119,0.0832,Very low,0.2869,0.06,Not significant,Not significant
+BGD.5.8.5.8_1,Sirajganj,Royganj,Pangashi,Union,41686,0.0464,Very low,0.3716,0.095,Not significant,Not significant
+BGD.5.8.5.9_1,Sirajganj,Royganj,Royganj Paurashava,Paurashava,17948,0.1029,Low,0.1827,0.212,Not significant,Not significant
+BGD.5.8.5.10_1,Sirajganj,Royganj,Sonakhara,Union,25769,0.0245,Very low,0.7585,0.002,Low-Low,Low-Low
+BGD.5.8.6.1_1,Sirajganj,Shahjadpur,Beltail,Union,43892,0.1226,Low,-0.0091,0.392,Not significant,Not significant
+BGD.5.8.6.2_1,Sirajganj,Shahjadpur,Gala,Union,41064,0.136,Low,-0.0778,0.002,Low-High,Low-High
+BGD.5.8.6.3_1,Sirajganj,Shahjadpur,Garadaha,Union,32949,0.1322,Low,0.0254,0.277,Not significant,Not significant
+BGD.5.8.6.4_1,Sirajganj,Shahjadpur,Habibulla Nagar,Union,36969,0.1685,Low,-0.0149,0.487,Not significant,Not significant
+BGD.5.8.6.5_1,Sirajganj,Shahjadpur,Jalalpur,Union,22021,0.1892,Low,0.2142,0.089,Not significant,Not significant
+BGD.5.8.6.6_1,Sirajganj,Shahjadpur,Kaijuri,Union,42433,0.4868,High,1.5046,0.083,Not significant,Not significant
+BGD.5.8.6.7_1,Sirajganj,Shahjadpur,Kayempur,Union,46003,0.0707,Very low,0.1543,0.246,Not significant,Not significant
+BGD.5.8.6.8_1,Sirajganj,Shahjadpur,Khukni,Union,62895,0.249,Moderate,0.2378,0.206,Not significant,Not significant
+BGD.5.8.6.9_1,Sirajganj,Shahjadpur,Narnia,Union,24096,0.1008,Low,0.0781,0.326,Not significant,Not significant
+BGD.5.8.6.10_1,Sirajganj,Shahjadpur,Porjana,Union,68721,0.1245,Low,-0.0615,0.117,Not significant,Not significant
+BGD.5.8.6.11_1,Sirajganj,Shahjadpur,Potajia,Union,42450,0.1205,Low,0.0066,0.499,Not significant,Not significant
+BGD.5.8.6.12_1,Sirajganj,Shahjadpur,Rupabati,Union,40860,0.132,Low,-0.0356,0.122,Not significant,Not significant
+BGD.5.8.6.13_1,Sirajganj,Shahjadpur,Shahjadpur Paurashava,Paurashava,76015,0.1529,Low,-0.0125,0.341,Not significant,Not significant
+BGD.5.8.6.14_1,Sirajganj,Shahjadpur,Sonatani,Union,21265,0.382,High,2.8438,0.002,High-High,High-High
+BGD.5.8.7.1_1,Sirajganj,Sirajganj Sadar,Baghbati,Union,59265,0.1112,Low,0.1222,0.137,Not significant,Not significant
+BGD.5.8.7.2_1,Sirajganj,Sirajganj Sadar,Bahuli,Union,46313,0.0811,Very low,0.2051,0.142,Not significant,Not significant
+BGD.5.8.7.3_1,Sirajganj,Sirajganj Sadar,Chhangachha,Union,40293,0.0762,Very low,0.154,0.226,Not significant,Not significant
+BGD.5.8.7.4_1,Sirajganj,Sirajganj Sadar,Kalia Haripur,Union,61094,0.3162,Moderate,0.3947,0.226,Not significant,Not significant
+BGD.5.8.7.5_1,Sirajganj,Sirajganj Sadar,Kaoakola,Union,19829,0.1516,Low,0.0328,0.124,Not significant,Not significant
+BGD.5.8.7.6_1,Sirajganj,Sirajganj Sadar,Khoksabari,Union,38196,0.1595,Low,0.0118,0.379,Not significant,Not significant
+BGD.5.8.7.7_1,Sirajganj,Sirajganj Sadar,Mechhra,Union,21429,0.1036,Low,0.1592,0.114,Not significant,Not significant
+BGD.5.8.7.8_1,Sirajganj,Sirajganj Sadar,Ratankandi,Union,49996,0.1176,Low,0.0987,0.094,Not significant,Not significant
+BGD.5.8.7.9_1,Sirajganj,Sirajganj Sadar,Saidabad,Union,52178,0.243,Moderate,0.1567,0.3,Not significant,Not significant
+BGD.5.8.7.10_1,Sirajganj,Sirajganj Sadar,Shialkul,Union,54786,0.0765,Very low,-0.1263,0.246,Not significant,Not significant
+BGD.5.8.7.11_1,Sirajganj,Sirajganj Sadar,Sirajganj Paurashava,Paurashava,188549,0.3924,High,0.483,0.277,Not significant,Not significant
+BGD.5.8.8.1_1,Sirajganj,Tarash,Baruhas,Union,28775,0.0111,Very low,0.9992,0.001,Low-Low,Low-Low
+BGD.5.8.8.2_1,Sirajganj,Tarash,Deshigram,Union,22447,0.0024,Very low,1.04,0.001,Low-Low,Low-Low
+BGD.5.8.8.3_1,Sirajganj,Tarash,Madhainagar,Union,24863,0.011,Very low,0.944,0.001,Low-Low,Low-Low
+BGD.5.8.8.4_1,Sirajganj,Tarash,Magura Binod,Union,25560,0.0211,Very low,0.6287,0.043,Low-Low,Not significant
+BGD.5.8.8.5_1,Sirajganj,Tarash,Naogaon,Union,31114,0.0562,Very low,0.5853,0.002,Low-Low,Low-Low
+BGD.5.8.8.6_1,Sirajganj,Tarash,Saguna,Union,25712,0.0268,Very low,0.5632,0.025,Low-Low,Not significant
+BGD.5.8.8.7_1,Sirajganj,Tarash,Talam,Union,22826,0.0066,Very low,1.0714,0.001,Low-Low,Low-Low
+BGD.5.8.8.8_1,Sirajganj,Tarash,Tarash,Union,30556,0.0404,Very low,0.7156,0.001,Low-Low,Low-Low
+BGD.5.8.9.1_1,Sirajganj,Ullah Para,Bangala,Union,34462,0.0411,Very low,0.6575,0.003,Low-Low,Low-Low
+BGD.5.8.9.2_1,Sirajganj,Ullah Para,Bara Pangashi,Union,30969,0.0421,Very low,0.6363,0.016,Low-Low,Low-Low
+BGD.5.8.9.3_1,Sirajganj,Ullah Para,Barahar,Union,42312,0.0686,Very low,0.392,0.014,Low-Low,Low-Low
+BGD.5.8.9.4_1,Sirajganj,Ullah Para,Durganagar,Union,76742,0.1167,Low,0.0991,0.088,Not significant,Not significant
+BGD.5.8.9.5_1,Sirajganj,Ullah Para,Hatikumrul,Union,57735,0.0655,Very low,0.3747,0.059,Not significant,Not significant
+BGD.5.8.9.6_1,Sirajganj,Ullah Para,Mohanpur,Union,39706,0.0499,Very low,0.4622,0.017,Low-Low,Low-Low
+BGD.5.8.9.7_1,Sirajganj,Ullah Para,Pancha Krushi,Union,45856,0.0948,Very low,0.1893,0.074,Not significant,Not significant
+BGD.5.8.9.8_1,Sirajganj,Ullah Para,Purnimaganti,Union,35990,0.0436,Very low,0.5038,0.017,Low-Low,Low-Low
+BGD.5.8.9.9_1,Sirajganj,Ullah Para,Ramkrishnapur,Union,32794,0.0306,Very low,0.735,0.003,Low-Low,Low-Low
+BGD.5.8.9.10_1,Sirajganj,Ullah Para,Salanga,Union,41904,0.0223,Very low,0.6607,0.009,Low-Low,Low-Low
+BGD.5.8.9.11_1,Sirajganj,Ullah Para,Salap,Union,36095,0.0831,Very low,0.0946,0.309,Not significant,Not significant
+BGD.5.8.9.12_1,Sirajganj,Ullah Para,Udhunia,Union,28862,0.0148,Very low,0.7742,0.004,Low-Low,Low-Low
+BGD.5.8.9.13_1,Sirajganj,Ullah Para,Ullah Para,Union,26896,0.0662,Very low,0.2509,0.179,Not significant,Not significant
+BGD.5.8.9.14_1,Sirajganj,Ullah Para,Ullah Para Paurashava,Paurashava,58718,0.1183,Low,0.0786,0.223,Not significant,Not significant

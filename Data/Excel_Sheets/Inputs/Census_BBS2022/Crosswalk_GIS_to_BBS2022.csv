@@ -1,0 +1,670 @@
+GID_4,GIS_Upazila,GIS_Union,row,share,rule,Pop_allocated,HH_allocated,District,BBS_Upazila,BBS_Name,BBS_Level,BBS_Pop_full,BBS_HH_full,txt_line
+BGD.5.1.1.1_1,Adamdighi,Adam Dighi,0,1.0,exact normalised name,33670.0,9122.0,Bogura,Adamdighi Upazila,Adamdighi Union,Union,33670,9122,7156
+BGD.5.1.1.2_1,Adamdighi,Champapur,1,1.0,manual name/parent crosswalk,24798.0,6998.0,Bogura,Adamdighi Upazila,Chanpapur Union,Union,24798,6998,7157
+BGD.5.1.1.3_1,Adamdighi,Chhatiangram,2,1.0,exact normalised name,32396.0,9407.0,Bogura,Adamdighi Upazila,Chhatiangram Union,Union,32396,9407,7158
+BGD.5.1.1.4_1,Adamdighi,Kundagram,3,1.0,exact normalised name,25699.0,7214.0,Bogura,Adamdighi Upazila,Kundagram Union,Union,25699,7214,7159
+BGD.5.1.1.5_1,Adamdighi,Nasratpur,4,1.0,exact normalised name,28881.0,7913.0,Bogura,Adamdighi Upazila,Nasratpur Union,Union,28881,7913,7160
+BGD.5.1.1.6_1,Adamdighi,Santahar Paurashava,5,1.0,exact normalised name,35009.0,9532.0,Bogura,Adamdighi Upazila,Santahar Paurashava,Paurashava,35009,9532,7146
+BGD.5.1.1.7_1,Adamdighi,Shantahar,6,1.0,exact normalised name,26344.0,7045.0,Bogura,Adamdighi Upazila,Santahar Union,Union,26344,7045,7161
+BGD.5.1.2.1_1,Bogra Sadar,Bogra Paurashava,7,1.0,manual name/parent crosswalk,422969.0,110052.0,Bogura,Bogura Sadar Upazila,Bogura Paurashava,Paurashava,422969,110052,7165
+BGD.5.1.2.2_1,Bogra Sadar,Erulia,8,1.0,exact normalised name,31581.0,8596.0,Bogura,Bogura Sadar Upazila,Erulia Union,Union,31581,8596,7196
+BGD.5.1.2.3_1,Bogra Sadar,Fapore,9,1.0,manual name/parent crosswalk,14550.0,3802.0,Bogura,Bogura Sadar Upazila,Fanpore Union,Union,14550,3802,7197
+BGD.5.1.2.4_1,Bogra Sadar,Gokul,10,1.0,exact normalised name,30520.0,8157.0,Bogura,Bogura Sadar Upazila,Gokul Union,Union,30520,8157,7198
+BGD.5.1.2.5_1,Bogra Sadar,Lahiri Para,11,1.0,exact normalised name,29653.0,7936.0,Bogura,Bogura Sadar Upazila,Lahiripara Union,Union,29653,7936,7199
+BGD.5.1.2.6_1,Bogra Sadar,Namuja,12,1.0,exact normalised name,25650.0,7048.0,Bogura,Bogura Sadar Upazila,Namuja Union,Union,25650,7048,7200
+BGD.5.1.2.7_1,Bogra Sadar,Nishindara,13,1.0,exact normalised name,17956.0,4245.0,Bogura,Bogura Sadar Upazila,Nishindara Union,Union,17956,4245,7201
+BGD.5.1.2.8_1,Bogra Sadar,Noongola,14,1.0,exact normalised name,21801.0,5838.0,Bogura,Bogura Sadar Upazila,Noongola Union,Union,21801,5838,7202
+BGD.5.1.2.9_1,Bogra Sadar,Rajapur,15,1.0,exact normalised name,10305.0,2725.0,Bogura,Bogura Sadar Upazila,Razapur Union,Union,10305,2725,7203
+BGD.5.1.2.10_1,Bogra Sadar,Sekherkola,16,1.0,manual name/parent crosswalk,16768.0,4289.0,Bogura,Bogura Sadar Upazila,Sheikherkola Union,Union,16768,4289,7206
+BGD.5.1.2.11_1,Bogra Sadar,Shabgram,17,1.0,exact normalised name,19661.0,5105.0,Bogura,Bogura Sadar Upazila,Sabgram Union,Union,19661,5105,7204
+BGD.5.1.2.12_1,Bogra Sadar,Shakharia,18,1.0,exact normalised name,16376.0,4326.0,Bogura,Bogura Sadar Upazila,Shakharia Union,Union,16376,4326,7205
+BGD.5.1.3.1_1,Dhunat,Bhandarbari,19,1.0,exact normalised name,17682.0,5028.0,Bogura,Dhunat Upazila,Bhandarbari Union,Union,17682,5028,7220
+BGD.5.1.3.2_1,Dhunat,Chaukibari,20,1.0,manual name/parent crosswalk,31791.0,9345.0,Bogura,Dhunat Upazila,Choukibari Union,Union,31791,9345,7222
+BGD.5.1.3.3_1,Dhunat,Chikashi,21,1.0,exact normalised name,28409.0,7790.0,Bogura,Dhunat Upazila,Chikashi Union,Union,28409,7790,7221
+BGD.5.1.3.4_1,Dhunat,Dhunat,22,1.0,exact normalised name,30997.0,8206.0,Bogura,Dhunat Upazila,Dhunat Union,Union,30997,8206,7223
+BGD.5.1.3.5_1,Dhunat,Dhunat Paurashava,23,1.0,exact normalised name,16505.0,4281.0,Bogura,Dhunat Upazila,Dhunat Paurashava,Paurashava,16505,4281,7210
+BGD.5.1.3.6_1,Dhunat,Elangi,24,1.0,exact normalised name,23062.0,6234.0,Bogura,Dhunat Upazila,Elangi Union,Union,23062,6234,7224
+BGD.5.1.3.7_1,Dhunat,Gopalnagar,25,1.0,exact normalised name,28976.0,8107.0,Bogura,Dhunat Upazila,Gopalnagar Union,Union,28976,8107,7225
+BGD.5.1.3.8_1,Dhunat,Gosainbari,26,1.0,manual name/parent crosswalk,33120.0,9020.0,Bogura,Dhunat Upazila,Gosaibari Union,Union,33120,9020,7226
+BGD.5.1.3.9_1,Dhunat,Kaler Para,27,1.0,exact normalised name,28335.0,7762.0,Bogura,Dhunat Upazila,Kalerpara Union,Union,28335,7762,7227
+BGD.5.1.3.10_1,Dhunat,Mathurapur,28,1.0,exact normalised name,33895.0,9200.0,Bogura,Dhunat Upazila,Mathurapur Union,Union,33895,9200,7228
+BGD.5.1.3.11_1,Dhunat,Nimgachhi,29,1.0,exact normalised name,34749.0,9531.0,Bogura,Dhunat Upazila,Nimgachhi Union,Union,34749,9531,7229
+BGD.5.1.4.1_1,Dhupchanchia,Chamrul,30,1.0,exact normalised name,29389.0,8627.0,Bogura,Dupchachia Upazila,Chamrul Union,Union,29389,8627,7261
+BGD.5.1.4.2_1,Dhupchanchia,Dhupchanchia,31,1.0,manual name/parent crosswalk,20832.0,5753.0,Bogura,Dupchachia Upazila,Dupchachia Union,Union,20832,5753,7262
+BGD.5.1.4.3_1,Dhupchanchia,Dhupchanchia Paurashava,32,1.0,manual name/parent crosswalk,28700.0,7858.0,Bogura,Dupchachia Upazila,Dupchachia Paurashava,Paurashava,28700,7858,7241
+BGD.5.1.4.4_1,Dhupchanchia,Gobindapur,33,1.0,exact normalised name,32428.0,9138.0,Bogura,Dupchachia Upazila,Gobindapur Union,Union,32428,9138,7263
+BGD.5.1.4.5_1,Dhupchanchia,Gunahar,34,1.0,exact normalised name,27894.0,8164.0,Bogura,Dupchachia Upazila,Gunahar Union,Union,27894,8164,7264
+BGD.5.1.4.6_1,Dhupchanchia,Talora,35,1.0,parent polygon absorbs new BBS unit,13600.0,3810.0,Bogura,Dupchachia Upazila,Talora Union,Union,13600,3810,7265
+BGD.5.1.4.6_1,Dhupchanchia,Talora,35,1.0,parent polygon absorbs new BBS unit,20667.0,5324.0,Bogura,Dupchachia Upazila,Talora Paurashava,Paurashava,20667,5324,7251
+BGD.5.1.4.7_1,Dhupchanchia,Zianagar,36,1.0,exact normalised name,21565.0,6248.0,Bogura,Dupchachia Upazila,Zianagar Union,Union,21565,6248,7266
+BGD.5.1.5.1_1,Gabtali,Balia Dighi,37,1.0,exact normalised name,27493.0,7482.0,Bogura,Gabtali Upazila,Baliadighi Union,Union,27493,7482,7289
+BGD.5.1.5.2_1,Gabtali,Dakshinpara Union,38,1.0,manual name/parent crosswalk,18808.0,5133.0,Bogura,Gabtali Upazila,Dakkhinpara Union,Union,18808,5133,7290
+BGD.5.1.5.3_1,Gabtali,Durgahata,39,1.0,exact normalised name,36838.0,9989.0,Bogura,Gabtali Upazila,Durgahata Union,Union,36838,9989,7291
+BGD.5.1.5.4_1,Gabtali,Gabtali,40,1.0,exact normalised name,17057.0,4458.0,Bogura,Gabtali Upazila,Gabtali Union,Union,17057,4458,7292
+BGD.5.1.5.5_1,Gabtali,Gabtali Paurashava,41,1.0,exact normalised name,24620.0,6610.0,Bogura,Gabtali Upazila,Gabtali Paurashava,Paurashava,24620,6610,7270
+BGD.5.1.5.6_1,Gabtali,Kagail,42,1.0,exact normalised name,25055.0,6730.0,Bogura,Gabtali Upazila,Kagail Union,Union,25055,6730,7293
+BGD.5.1.5.7_1,Gabtali,Mahishaban,43,1.0,exact normalised name,35316.0,9482.0,Bogura,Gabtali Upazila,Mahishaban Union,Union,35316,9482,7294
+BGD.5.1.5.8_1,Gabtali,Naruamala,44,1.0,exact normalised name,27215.0,7191.0,Bogura,Gabtali Upazila,Naruamala Union,Union,27215,7191,7295
+BGD.5.1.5.9_1,Gabtali,Nasipur,45,1.0,exact normalised name,23608.0,6391.0,Bogura,Gabtali Upazila,Nashipur Union,Union,23608,6391,7296
+BGD.5.1.5.10_1,Gabtali,Nepaltali,46,1.0,parent polygon absorbs new BBS unit,26201.0,6989.0,Bogura,Gabtali Upazila,Sukhanpukur Union,Union,26201,6989,7300
+BGD.5.1.5.10_1,Gabtali,Nepaltali,46,1.0,parent polygon absorbs new BBS unit,24710.0,6908.0,Bogura,Gabtali Upazila,Nepaltali Union,Union,24710,6908,7297
+BGD.5.1.5.11_1,Gabtali,Rameshwarpur,47,1.0,exact normalised name,28735.0,7914.0,Bogura,Gabtali Upazila,Rameshwarpur Union,Union,28735,7914,7298
+BGD.5.1.5.12_1,Gabtali,Sonarai,48,1.0,exact normalised name,29246.0,8005.0,Bogura,Gabtali Upazila,Sonaray Union,Union,29246,8005,7299
+BGD.5.1.6.1_1,Kahaloo,Bir Kedar,49,1.0,exact normalised name,25840.0,7165.0,Bogura,Kahaloo Upazila,Birkedar Union,Union,25840,7165,7314
+BGD.5.1.6.2_1,Kahaloo,Durgapur,50,1.0,exact normalised name,24105.0,6577.0,Bogura,Kahaloo Upazila,Durgapur Union,Union,24105,6577,7315
+BGD.5.1.6.3_1,Kahaloo,Jamgaon,51,1.0,manual name/parent crosswalk,25816.0,7472.0,Bogura,Kahaloo Upazila,Jamgram Union,Union,25816,7472,7316
+BGD.5.1.6.4_1,Kahaloo,Kahaloo,52,1.0,exact normalised name,19452.0,5326.0,Bogura,Kahaloo Upazila,Kahaloo Union,Union,19452,5326,7317
+BGD.5.1.6.5_1,Kahaloo,Kahaloo Paurashava,53,1.0,exact normalised name,15962.0,4310.0,Bogura,Kahaloo Upazila,Kahaloo Paurashava,Paurashava,15962,4310,7304
+BGD.5.1.6.6_1,Kahaloo,Kalai Majh Para,54,1.0,manual name/parent crosswalk,21315.0,5987.0,Bogura,Kahaloo Upazila,Kalai Union,Union,21315,5987,7318
+BGD.5.1.6.7_1,Kahaloo,Malancha,55,1.0,exact normalised name,30358.0,8826.0,Bogura,Kahaloo Upazila,Malancha Union,Union,30358,8826,7319
+BGD.5.1.6.8_1,Kahaloo,Narahatta,56,1.0,exact normalised name,23503.0,6507.0,Bogura,Kahaloo Upazila,Narahatta Union,Union,23503,6507,7321
+BGD.5.1.6.9_1,Kahaloo,Paikar,57,1.0,exact normalised name,23458.0,6565.0,Bogura,Kahaloo Upazila,Paikar Union,Union,23458,6565,7322
+BGD.5.1.6.10_1,Kahaloo,Urail,58,1.0,manual name/parent crosswalk,24776.0,6550.0,Bogura,Kahaloo Upazila,Murail Union,Union,24776,6550,7320
+BGD.5.1.7.1_1,Nandigram,Bhatgram,59,1.0,exact normalised name,40349.0,10873.0,Bogura,Nandigram Upazila,Bhatgram Union,Union,40349,10873,7347
+BGD.5.1.7.2_1,Nandigram,Bhatra,60,1.0,exact normalised name,37578.0,9667.0,Bogura,Nandigram Upazila,Bhatra Union,Union,37578,9667,7348
+BGD.5.1.7.3_1,Nandigram,Burail,61,1.0,exact normalised name,41255.0,11287.0,Bogura,Nandigram Upazila,Burail Union,Union,41255,11287,7349
+BGD.5.1.7.4_1,Nandigram,Nandigram,62,1.0,exact normalised name,23181.0,6044.0,Bogura,Nandigram Upazila,Nandigram Union,Union,23181,6044,7350
+BGD.5.1.7.5_1,Nandigram,Nandigram Paurashava,63,1.0,exact normalised name,22275.0,5742.0,Bogura,Nandigram Upazila,Nandigram Paurashava,Paurashava,22275,5742,7337
+BGD.5.1.7.6_1,Nandigram,Thalta Majhgram,64,1.0,manual name/parent crosswalk,35656.0,10207.0,Bogura,Nandigram Upazila,Thalta Majgram Union,Union,35656,10207,7351
+BGD.5.1.8.1_1,Sariakandi,Bhelabari,65,1.0,exact normalised name,17866.0,5153.0,Bogura,Sariakandi Upazila,Bhelabari Union,Union,17866,5153,7365
+BGD.5.1.8.2_1,Sariakandi,Bohail,66,1.0,exact normalised name,22300.0,6736.0,Bogura,Sariakandi Upazila,Bohail Union,Union,22300,6736,7366
+BGD.5.1.8.3_1,Sariakandi,Chaluabari,67,1.0,exact normalised name,17024.0,5217.0,Bogura,Sariakandi Upazila,Chaluabari Union,Union,17024,5217,7367
+BGD.5.1.8.4_1,Sariakandi,Chandan Baisha,68,1.0,exact normalised name,17697.0,5572.0,Bogura,Sariakandi Upazila,Chandanbaisha Union,Union,17697,5572,7368
+BGD.5.1.8.5_1,Sariakandi,Fulbari,69,1.0,exact normalised name,36503.0,10587.0,Bogura,Sariakandi Upazila,Fulbari Union,Union,36503,10587,7369
+BGD.5.1.8.6_1,Sariakandi,Hat Sherpur,70,1.0,exact normalised name,16313.0,4974.0,Bogura,Sariakandi Upazila,Hat Sherpur Union,Union,16313,4974,7370
+BGD.5.1.8.7_1,Sariakandi,Kamalpur,71,1.0,exact normalised name,21387.0,6498.0,Bogura,Sariakandi Upazila,Kamalpur Union,Union,21387,6498,7372
+BGD.5.1.8.8_1,Sariakandi,Karnibari,72,1.0,exact normalised name,23055.0,7786.0,Bogura,Sariakandi Upazila,Karnibari Union,Union,23055,7786,7373
+BGD.5.1.8.9_1,Sariakandi,Kazla,73,1.0,exact normalised name,24854.0,7048.0,Bogura,Sariakandi Upazila,Kajla Union,Union,24854,7048,7371
+BGD.5.1.8.10_1,Sariakandi,Kutubpur,74,1.0,exact normalised name,24463.0,7093.0,Bogura,Sariakandi Upazila,Kutubpur Union,Union,24463,7093,7374
+BGD.5.1.8.11_1,Sariakandi,Narchi,75,1.0,exact normalised name,18591.0,5525.0,Bogura,Sariakandi Upazila,Narchi Union,Union,18591,5525,7375
+BGD.5.1.8.12_1,Sariakandi,Sariakandi,76,1.0,exact normalised name,17328.0,5390.0,Bogura,Sariakandi Upazila,Sariakandi Union,Union,17328,5390,7376
+BGD.5.1.8.13_1,Sariakandi,Sariakandi Paurashava,77,1.0,exact normalised name,18818.0,5258.0,Bogura,Sariakandi Upazila,Sariakandi Paurashava,Paurashava,18818,5258,7355
+BGD.5.1.9.1_1,Shajahanpur,Amrool,78,1.0,exact normalised name,25947.0,7688.0,Bogura,Shajahanpur Upazila,Amrul Union,Union,25947,7688,7393
+BGD.5.1.9.2_1,Shajahanpur,Aria,79,1.0,exact normalised name,42076.0,11595.0,Bogura,Shajahanpur Upazila,Aria Union,Union,42076,11595,7394
+BGD.5.1.9.3_1,Shajahanpur,Asekpur,80,1.0,exact normalised name,33652.0,8768.0,Bogura,Shajahanpur Upazila,Ashekpur Union,Union,33652,8768,7395
+BGD.5.1.9.4_1,Shajahanpur,Chopinagar,81,1.0,exact normalised name,24274.0,6728.0,Bogura,Shajahanpur Upazila,Chopinagar Union,Union,24274,6728,7397
+BGD.5.1.9.5_1,Shajahanpur,Gohail,82,1.0,exact normalised name,28314.0,8017.0,Bogura,Shajahanpur Upazila,Gohail Union,Union,28314,8017,7398
+BGD.5.1.9.6_1,Shajahanpur,Kharna,83,1.0,exact normalised name,31863.0,8840.0,Bogura,Shajahanpur Upazila,Kharna Union,Union,31863,8840,7399
+BGD.5.1.9.7_1,Shajahanpur,Khotta Para,84,1.0,exact normalised name,25140.0,6732.0,Bogura,Shajahanpur Upazila,Khottapara Union,Union,25140,6732,7400
+BGD.5.1.9.8_1,Shajahanpur,Madla,85,1.0,exact normalised name,20715.0,5428.0,Bogura,Shajahanpur Upazila,Madla Union,Union,20715,5428,7401
+BGD.5.1.9.9_1,Shajahanpur,Majhira,86,1.0,parent polygon absorbs new BBS unit,27144.0,7194.0,Bogura,Shajahanpur Upazila,Majhira Union,Union,27144,7194,7402
+BGD.5.1.9.9_1,Shajahanpur,Majhira,86,1.0,parent polygon absorbs new BBS unit,11504.0,1386.0,Bogura,Shajahanpur Upazila,Bogura Cantonment Union,Union,11504,1386,7396
+BGD.5.1.9.10_1,Shajahanpur,Paurashava,87,0.7398439549191873,area-share split of Bogura Paurashava (Shajahanpur part),46644.94182579,12103.847102477905,Bogura,Shajahanpur Upazila,Bogura Paurashava,Paurashava,63047,16360,7389
+BGD.5.1.9.11_1,Shajahanpur,Sultanganj (Part),88,0.2601560450808127,area-share split of Bogura Paurashava (Shajahanpur part),16402.058174209997,4256.152897522095,Bogura,Shajahanpur Upazila,Bogura Paurashava,Paurashava,63047,16360,7389
+BGD.5.1.10.1_1,Sherpur,Bhabanipur,89,1.0,exact normalised name,29958.0,8097.0,Bogura,Sherpur Upazila,Bhabanipur Union,Union,29958,8097,7416
+BGD.5.1.10.2_1,Sherpur,Bishalpur,90,1.0,exact normalised name,31354.0,8437.0,Bogura,Sherpur Upazila,Bishalpur Union,Union,31354,8437,7417
+BGD.5.1.10.3_1,Sherpur,Garidaha,91,1.0,exact normalised name,56010.0,15691.0,Bogura,Sherpur Upazila,Garidaha Union,Union,56010,15691,7418
+BGD.5.1.10.4_1,Sherpur,Khamarkandi,92,1.0,exact normalised name,23035.0,6630.0,Bogura,Sherpur Upazila,Khamarkandi Union,Union,23035,6630,7419
+BGD.5.1.10.5_1,Sherpur,Khanpur,93,1.0,exact normalised name,34626.0,9043.0,Bogura,Sherpur Upazila,Khanpur Union,Union,34626,9043,7420
+BGD.5.1.10.6_1,Sherpur,Kusumbi,94,1.0,exact normalised name,45015.0,12143.0,Bogura,Sherpur Upazila,Kusumbi Union,Union,45015,12143,7421
+BGD.5.1.10.7_1,Sherpur,Mirzapur,95,1.0,exact normalised name,24601.0,6823.0,Bogura,Sherpur Upazila,Mirzapur Union,Union,24601,6823,7422
+BGD.5.1.10.8_1,Sherpur,Shah- Bandegi,96,1.0,manual name/parent crosswalk,51874.0,13681.0,Bogura,Sherpur Upazila,Shahbandagi Union,Union,51874,13681,7423
+BGD.5.1.10.9_1,Sherpur,Sherpur Paurashava,97,1.0,exact normalised name,30058.0,8165.0,Bogura,Sherpur Upazila,Sherpur Paurashava,Paurashava,30058,8165,7406
+BGD.5.1.10.10_1,Sherpur,Shimabari,98,1.0,exact normalised name,27952.0,7469.0,Bogura,Sherpur Upazila,Simabari Union,Union,27952,7469,7424
+BGD.5.1.10.11_1,Sherpur,Sughat,99,1.0,exact normalised name,29056.0,7747.0,Bogura,Sherpur Upazila,Sughat Union,Union,29056,7747,7425
+BGD.5.1.11.1_1,Shibganj,Atmul,100,1.0,exact normalised name,33026.0,10144.0,Bogura,Shibganj Upazila,Atmul Union,Union,33026,10144,7448
+BGD.5.1.11.2_1,Shibganj,Bihar,101,1.0,exact normalised name,22127.0,6334.0,Bogura,Shibganj Upazila,Bihar Union,Union,22127,6334,7449
+BGD.5.1.11.3_1,Shibganj,Buriganj,102,1.0,exact normalised name,24890.0,7624.0,Bogura,Shibganj Upazila,Buriganj Union,Union,24890,7624,7450
+BGD.5.1.11.4_1,Shibganj,Deuli,103,1.0,exact normalised name,31334.0,8800.0,Bogura,Shibganj Upazila,Deuli Union,Union,31334,8800,7451
+BGD.5.1.11.5_1,Shibganj,Kichak,104,1.0,exact normalised name,34025.0,9964.0,Bogura,Shibganj Upazila,Kichak Union,Union,34025,9964,7452
+BGD.5.1.11.6_1,Shibganj,Maidanhata,105,1.0,exact normalised name,33701.0,9822.0,Bogura,Shibganj Upazila,Maydanhata Union,Union,33701,9822,7454
+BGD.5.1.11.7_1,Shibganj,Majhihatta,106,1.0,exact normalised name,23684.0,6997.0,Bogura,Shibganj Upazila,Majhihatta Union,Union,23684,6997,7453
+BGD.5.1.11.8_1,Shibganj,Mokamtala,107,1.0,exact normalised name,38936.0,10816.0,Bogura,Shibganj Upazila,Mokamtala Union,Union,38936,10816,7455
+BGD.5.1.11.9_1,Shibganj,Pirab,108,1.0,exact normalised name,24417.0,7451.0,Bogura,Shibganj Upazila,Pirab Union,Union,24417,7451,7456
+BGD.5.1.11.10_1,Shibganj,Roynagar,109,1.0,exact normalised name,35440.0,9654.0,Bogura,Shibganj Upazila,Raynagar Union,Union,35440,9654,7457
+BGD.5.1.11.11_1,Shibganj,Saidpur,110,1.0,manual name/parent crosswalk,33707.0,9490.0,Bogura,Shibganj Upazila,Syedpur Union,Union,33707,9490,7459
+BGD.5.1.11.12_1,Shibganj,Shibganj,111,1.0,exact normalised name,41455.0,11606.0,Bogura,Shibganj Upazila,Shibganj Union,Union,41455,11606,7458
+BGD.5.1.11.13_1,Shibganj,Shibganj Paurashava,112,1.0,exact normalised name,23714.0,6416.0,Bogura,Shibganj Upazila,Shibganj Paurashava,Paurashava,23714,6416,7438
+BGD.5.1.12.1_1,Sonatola,Balua,113,1.0,exact normalised name,25942.0,7143.0,Bogura,Sonatala Upazila,Balua Union,Union,25942,7143,7473
+BGD.5.1.12.2_1,Sonatola,Digdair,114,1.0,exact normalised name,31193.0,8854.0,Bogura,Sonatala Upazila,Digdair Union,Union,31193,8854,7474
+BGD.5.1.12.3_1,Sonatola,Jorgachha,115,1.0,exact normalised name,36426.0,9876.0,Bogura,Sonatala Upazila,Jorgachha Union,Union,36426,9876,7484
+BGD.5.1.12.4_1,Sonatola,Madhupur,116,1.0,exact normalised name,20851.0,5677.0,Bogura,Sonatala Upazila,Madhupur Union,Union,20851,5677,7485
+BGD.5.1.12.5_1,Sonatola,Pakulla,117,1.0,exact normalised name,23010.0,6525.0,Bogura,Sonatala Upazila,Pakulla Union,Union,23010,6525,7486
+BGD.5.1.12.6_1,Sonatola,Sonatala,118,1.0,exact normalised name,15594.0,4204.0,Bogura,Sonatala Upazila,Sonatala Union,Union,15594,4204,7487
+BGD.5.1.12.7_1,Sonatola,Sonatola Paurashava,119,1.0,exact normalised name,26770.0,7188.0,Bogura,Sonatala Upazila,Sonatala Paurashava,Paurashava,26770,7188,7463
+BGD.5.1.12.8_1,Sonatola,Tekani Chukainagar,120,1.0,exact normalised name,13677.0,3953.0,Bogura,Sonatala Upazila,Tekani Chukainagar Union,Union,13677,3953,7488
+BGD.5.2.1.1_1,Akkelpur,Akkelpur Paurashava,121,1.0,exact normalised name,28166.0,7759.0,Joypurhat,Akkelpur Upazila,Akkelpur Paurashava,Paurashava,28166,7759,6580
+BGD.5.2.1.2_1,Akkelpur,Gopinathpur,122,1.0,exact normalised name,24045.0,6975.0,Joypurhat,Akkelpur Upazila,Gopinathpur Union,Union,24045,6975,6590
+BGD.5.2.1.3_1,Akkelpur,Raikali,123,1.0,exact normalised name,23546.0,6953.0,Joypurhat,Akkelpur Upazila,Raykali Union,Union,23546,6953,6591
+BGD.5.2.1.4_1,Akkelpur,Rukindipur,124,1.0,manual name/parent crosswalk,27048.0,7592.0,Joypurhat,Akkelpur Upazila,Rukundipur Union,Union,27048,7592,6592
+BGD.5.2.1.5_1,Akkelpur,Sonamukhi,125,1.0,exact normalised name,16296.0,4653.0,Joypurhat,Akkelpur Upazila,Sonamukhi Union,Union,16296,4653,6593
+BGD.5.2.1.6_1,Akkelpur,Tilakpur,126,1.0,exact normalised name,25592.0,7275.0,Joypurhat,Akkelpur Upazila,Tilakpur Union,Union,25592,7275,6594
+BGD.5.2.2.1_1,Joypurhat Sadar,Amdai,127,1.0,exact normalised name,22858.0,6492.0,Joypurhat,Joypurhat Sadar Upazila,Amdai Union,Union,22858,6492,6608
+BGD.5.2.2.2_1,Joypurhat Sadar,Bambu,128,1.0,exact normalised name,28302.0,7807.0,Joypurhat,Joypurhat Sadar Upazila,Bambu Union,Union,28302,7807,6609
+BGD.5.2.2.3_1,Joypurhat Sadar,Bhadsa,129,1.0,exact normalised name,36286.0,10377.0,Joypurhat,Joypurhat Sadar Upazila,Bhadsa Union,Union,36286,10377,6610
+BGD.5.2.2.4_1,Joypurhat Sadar,Chak Barkat,130,1.0,exact normalised name,16097.0,4940.0,Joypurhat,Joypurhat Sadar Upazila,Chak Barkat Union,Union,16097,4940,6611
+BGD.5.2.2.5_1,Joypurhat Sadar,Dhalahar,131,1.0,exact normalised name,18276.0,5437.0,Joypurhat,Joypurhat Sadar Upazila,Dhalahar Union,Union,18276,5437,6612
+BGD.5.2.2.6_1,Joypurhat Sadar,Dogachhi,132,1.0,exact normalised name,35820.0,9868.0,Joypurhat,Joypurhat Sadar Upazila,Dogachhi Union,Union,35820,9868,6623
+BGD.5.2.2.7_1,Joypurhat Sadar,Jamalpur,133,1.0,exact normalised name,26897.0,7157.0,Joypurhat,Joypurhat Sadar Upazila,Jamalpur Union,Union,26897,7157,6624
+BGD.5.2.2.8_1,Joypurhat Sadar,Joypurhat Paurashava,134,1.0,exact normalised name,84921.0,21987.0,Joypurhat,Joypurhat Sadar Upazila,Joypurhat Paurashava,Paurashava,84921,21987,6598
+BGD.5.2.2.9_1,Joypurhat Sadar,Mohammadabad,135,1.0,exact normalised name,19413.0,5258.0,Joypurhat,Joypurhat Sadar Upazila,Mohammadabad Union,Union,19413,5258,6625
+BGD.5.2.2.10_1,Joypurhat Sadar,Puranapail,136,1.0,exact normalised name,26335.0,7178.0,Joypurhat,Joypurhat Sadar Upazila,Puranapail Union,Union,26335,7178,6626
+BGD.5.2.3.1_1,Kalai,Ahmmedabad,137,1.0,exact normalised name,15118.0,4319.0,Joypurhat,Kalai Upazila,Ahmmedabad Union,Union,15118,4319,6640
+BGD.5.2.3.2_1,Kalai,Kalai Paurashava,138,1.0,exact normalised name,17938.0,5156.0,Joypurhat,Kalai Upazila,Kalai Paurashava,Paurashava,17938,5156,6630
+BGD.5.2.3.3_1,Kalai,Matrai,139,1.0,exact normalised name,29493.0,8576.0,Joypurhat,Kalai Upazila,Matrai Union,Union,29493,8576,6642
+BGD.5.2.3.4_1,Kalai,Punat,140,1.0,exact normalised name,30433.0,8995.0,Joypurhat,Kalai Upazila,Punat Union,Union,30433,8995,6643
+BGD.5.2.3.5_1,Kalai,Udaypur,141,1.0,exact normalised name,27716.0,8086.0,Joypurhat,Kalai Upazila,Udaypur Union,Union,27716,8086,6644
+BGD.5.2.3.6_1,Kalai,Zindarpur,142,1.0,exact normalised name,25357.0,7566.0,Joypurhat,Kalai Upazila,Jindarpur Union,Union,25357,7566,6641
+BGD.5.2.4.1_1,Khetlal,Alampur,143,1.0,exact normalised name,21191.0,6274.0,Joypurhat,Khetlal Upazila,Alampur Union,Union,21191,6274,6658
+BGD.5.2.4.2_1,Khetlal,Barail,144,1.0,exact normalised name,15449.0,4686.0,Joypurhat,Khetlal Upazila,Barail Union,Union,15449,4686,6660
+BGD.5.2.4.3_1,Khetlal,Batara,145,1.0,manual name/parent crosswalk,22171.0,6498.0,Joypurhat,Khetlal Upazila,Bara Tara Union,Union,22171,6498,6659
+BGD.5.2.4.4_1,Khetlal,Khetlal,146,1.0,parent polygon absorbs new BBS unit,20337.0,5971.0,Joypurhat,Khetlal Upazila,Khetlal Paurashava,Paurashava,20337,5971,6648
+BGD.5.2.4.4_1,Khetlal,Khetlal,146,1.0,parent polygon absorbs new BBS unit,10560.0,3128.0,Joypurhat,Khetlal Upazila,Tulsiganga Union,Union,10560,3128,6662
+BGD.5.2.4.5_1,Khetlal,Mamudpur,147,1.0,exact normalised name,21158.0,6301.0,Joypurhat,Khetlal Upazila,Mamudpur Union,Union,21158,6301,6661
+BGD.5.2.5.1_1,Panchbibi,Aolai,148,1.0,exact normalised name,31489.0,8977.0,Joypurhat,Panchbibi Upazila,Aolai Union,Union,31489,8977,6685
+BGD.5.2.5.2_1,Panchbibi,Atapur,149,1.0,exact normalised name,24924.0,6691.0,Joypurhat,Panchbibi Upazila,Atapur Union,Union,24924,6691,6686
+BGD.5.2.5.3_1,Panchbibi,Aymarasulpur,150,1.0,exact normalised name,28840.0,8188.0,Joypurhat,Panchbibi Upazila,Ayma Rasulpur Union,Union,28840,8188,6687
+BGD.5.2.5.4_1,Panchbibi,Bagjana,151,1.0,exact normalised name,24048.0,6462.0,Joypurhat,Panchbibi Upazila,Bagjana Union,Union,24048,6462,6688
+BGD.5.2.5.5_1,Panchbibi,Balighata,152,1.0,exact normalised name,20798.0,5861.0,Joypurhat,Panchbibi Upazila,Balighata Union,Union,20798,5861,6689
+BGD.5.2.5.6_1,Panchbibi,Dharanji,153,1.0,exact normalised name,29111.0,8171.0,Joypurhat,Panchbibi Upazila,Dharanji Union,Union,29111,8171,6690
+BGD.5.2.5.7_1,Panchbibi,Kusumba,154,1.0,exact normalised name,28523.0,8116.0,Joypurhat,Panchbibi Upazila,Kusumba Union,Union,28523,8116,6691
+BGD.5.2.5.8_1,Panchbibi,Mohamadpur,155,1.0,exact normalised name,25302.0,7002.0,Joypurhat,Panchbibi Upazila,Mohammadpur Union,Union,25302,7002,6692
+BGD.5.2.5.9_1,Panchbibi,Panchbibi Paurashava,156,1.0,exact normalised name,26577.0,7173.0,Joypurhat,Panchbibi Upazila,Panchbibi Paurashava,Paurashava,26577,7173,6675
+BGD.5.3.1.1_1,Atrai,Ahsanganj,157,1.0,exact normalised name,25748.0,7215.0,Naogaon,Atrai Upazila,Ahsanganj Union,Union,25748,7215,7241
+BGD.5.3.1.2_1,Atrai,Bhopara,158,1.0,manual name/parent crosswalk,24747.0,6746.0,Naogaon,Atrai Upazila,Bhonpara Union,Union,24747,6746,7242
+BGD.5.3.1.3_1,Atrai,Bisha,159,1.0,exact normalised name,26314.0,7432.0,Naogaon,Atrai Upazila,Bisha Union,Union,26314,7432,7243
+BGD.5.3.1.4_1,Atrai,Hatkalu Para,160,1.0,exact normalised name,22768.0,6441.0,Naogaon,Atrai Upazila,Hatkalupara Union,Union,22768,6441,7244
+BGD.5.3.1.5_1,Atrai,Kalikapur,161,1.0,exact normalised name,22166.0,6298.0,Naogaon,Atrai Upazila,Kalikapur Union,Union,22166,6298,7245
+BGD.5.3.1.6_1,Atrai,Maniari,162,1.0,exact normalised name,25468.0,6927.0,Naogaon,Atrai Upazila,Maniari Union,Union,25468,6927,7246
+BGD.5.3.1.7_1,Atrai,Panchupur,163,1.0,exact normalised name,31777.0,8665.0,Naogaon,Atrai Upazila,Panchupur Union,Union,31777,8665,7247
+BGD.5.3.1.8_1,Atrai,Sahagola,164,1.0,exact normalised name,22471.0,6222.0,Naogaon,Atrai Upazila,Sahagola Union,Union,22471,6222,7248
+BGD.5.3.2.1_1,Badalgachhi,Adhaipur,165,1.0,exact normalised name,25937.0,7467.0,Naogaon,Badalgachhi Upazila,Adhaipur Union,Union,25937,7467,7252
+BGD.5.3.2.2_1,Badalgachhi,Badalgachhi,166,1.0,exact normalised name,31757.0,8933.0,Naogaon,Badalgachhi Upazila,Badalgachhi Union,Union,31757,8933,7253
+BGD.5.3.2.3_1,Badalgachhi,Balubhara,167,1.0,exact normalised name,19705.0,5560.0,Naogaon,Badalgachhi Upazila,Balubhara Union,Union,19705,5560,7254
+BGD.5.3.2.4_1,Badalgachhi,Bilasbari,168,1.0,exact normalised name,26931.0,7889.0,Naogaon,Badalgachhi Upazila,Bilashbari Union,Union,26931,7889,7255
+BGD.5.3.2.5_1,Badalgachhi,Kola,169,1.0,exact normalised name,24474.0,7114.0,Naogaon,Badalgachhi Upazila,Kola Union,Union,24474,7114,7256
+BGD.5.3.2.6_1,Badalgachhi,Mathurapur,170,1.0,exact normalised name,24377.0,7038.0,Naogaon,Badalgachhi Upazila,Mathurapur Union,Union,24377,7038,7257
+BGD.5.3.2.7_1,Badalgachhi,Mithapur,171,1.0,exact normalised name,24946.0,7148.0,Naogaon,Badalgachhi Upazila,Mithapur Union,Union,24946,7148,7258
+BGD.5.3.2.8_1,Badalgachhi,Pahar Pur,172,1.0,exact normalised name,28430.0,8212.0,Naogaon,Badalgachhi Upazila,Paharpur Union,Union,28430,8212,7259
+BGD.5.3.3.1_1,Dhamoirhat,Agra Digun,173,1.0,manual name/parent crosswalk,19816.0,5503.0,Naogaon,Dhamoirhat Upazila,Agra Dwigun Union,Union,19816,5503,7273
+BGD.5.3.3.2_1,Dhamoirhat,Alampur,174,1.0,exact normalised name,25018.0,7069.0,Naogaon,Dhamoirhat Upazila,Alampur Union,Union,25018,7069,7285
+BGD.5.3.3.3_1,Dhamoirhat,Aranagar,175,1.0,exact normalised name,26940.0,7288.0,Naogaon,Dhamoirhat Upazila,Aranagar Union,Union,26940,7288,7286
+BGD.5.3.3.4_1,Dhamoirhat,Dhamoirhat,176,1.0,exact normalised name,20229.0,5914.0,Naogaon,Dhamoirhat Upazila,Dhamoirhat Union,Union,20229,5914,7287
+BGD.5.3.3.5_1,Dhamoirhat,Dhamoirhat Paurashava,177,1.0,exact normalised name,17456.0,4649.0,Naogaon,Dhamoirhat Upazila,Dhamoirhat Paurashava,Paurashava,17456,4649,7263
+BGD.5.3.3.6_1,Dhamoirhat,Isabpur,178,1.0,exact normalised name,23912.0,6798.0,Naogaon,Dhamoirhat Upazila,Isabpur Union,Union,23912,6798,7288
+BGD.5.3.3.7_1,Dhamoirhat,Jahanpur,179,1.0,exact normalised name,27126.0,7815.0,Naogaon,Dhamoirhat Upazila,Jahanpur Union,Union,27126,7815,7289
+BGD.5.3.3.8_1,Dhamoirhat,Khelna,180,1.0,exact normalised name,17195.0,4961.0,Naogaon,Dhamoirhat Upazila,Khelna Union,Union,17195,4961,7290
+BGD.5.3.3.9_1,Dhamoirhat,Omar,181,1.0,manual name/parent crosswalk,16489.0,4707.0,Naogaon,Dhamoirhat Upazila,Umar Union,Union,16489,4707,7291
+BGD.5.3.4.1_1,Mahadebpur,Bhimpur,182,1.0,exact normalised name,28635.0,7991.0,Naogaon,Mahadebpur Upazila,Vimpur Union,Union,28635,7991,7304
+BGD.5.3.4.2_1,Mahadebpur,Chandas,183,1.0,exact normalised name,26996.0,7768.0,Naogaon,Mahadebpur Upazila,Chandash Union,Union,26996,7768,7295
+BGD.5.3.4.3_1,Mahadebpur,Cheragpur,184,1.0,exact normalised name,24759.0,6895.0,Naogaon,Mahadebpur Upazila,Cheragpur Union,Union,24759,6895,7296
+BGD.5.3.4.4_1,Mahadebpur,Enayetpur,185,1.0,exact normalised name,31130.0,9153.0,Naogaon,Mahadebpur Upazila,Enayetpur Union,Union,31130,9153,7297
+BGD.5.3.4.5_1,Mahadebpur,Hatur,186,1.0,exact normalised name,28791.0,8076.0,Naogaon,Mahadebpur Upazila,Hatur Union,Union,28791,8076,7298
+BGD.5.3.4.6_1,Mahadebpur,Khajur,187,1.0,exact normalised name,33874.0,9676.0,Naogaon,Mahadebpur Upazila,Khajur Union,Union,33874,9676,7299
+BGD.5.3.4.7_1,Mahadebpur,Mahadebpur,188,1.0,exact normalised name,45737.0,12242.0,Naogaon,Mahadebpur Upazila,Mahadebpur Union,Union,45737,12242,7300
+BGD.5.3.4.8_1,Mahadebpur,Roygaon,189,1.0,exact normalised name,31679.0,8650.0,Naogaon,Mahadebpur Upazila,Raigaon Union,Union,31679,8650,7301
+BGD.5.3.4.9_1,Mahadebpur,Safapur,190,1.0,exact normalised name,27067.0,7737.0,Naogaon,Mahadebpur Upazila,Safapur Union,Union,27067,7737,7302
+BGD.5.3.4.10_1,Mahadebpur,Uttargram,191,1.0,exact normalised name,29998.0,8429.0,Naogaon,Mahadebpur Upazila,Uttargram Union,Union,29998,8429,7303
+BGD.5.3.5.1_1,Manda,Bhalain,192,1.0,exact normalised name,23824.0,6899.0,Naogaon,Manda Upazila,Bhalain Union,Union,23824,6899,7308
+BGD.5.3.5.2_1,Manda,Bharso,193,1.0,exact normalised name,36848.0,10635.0,Naogaon,Manda Upazila,Bharsho Union,Union,36848,10635,7309
+BGD.5.3.5.3_1,Manda,Bishnupur,194,1.0,exact normalised name,20281.0,5810.0,Naogaon,Manda Upazila,Bishnupur Union,Union,20281,5810,7310
+BGD.5.3.5.4_1,Manda,Ganeshpur,195,1.0,exact normalised name,29827.0,8193.0,Naogaon,Manda Upazila,Ganeshpur Union,Union,29827,8193,7311
+BGD.5.3.5.5_1,Manda,Kalikapur,196,1.0,exact normalised name,25252.0,7340.0,Naogaon,Manda Upazila,Kalikapur Union,Union,25252,7340,7312
+BGD.5.3.5.6_1,Manda,Kanso Para,197,1.0,exact normalised name,23874.0,6966.0,Naogaon,Manda Upazila,Kanshopara Union,Union,23874,6966,7313
+BGD.5.3.5.7_1,Manda,Kashab,198,1.0,exact normalised name,20397.0,5888.0,Naogaon,Manda Upazila,Kashab Union,Union,20397,5888,7314
+BGD.5.3.5.8_1,Manda,Kusumba,199,1.0,exact normalised name,38653.0,11137.0,Naogaon,Manda Upazila,Kusumba Union,Union,38653,11137,7315
+BGD.5.3.5.9_1,Manda,Mainani,200,1.0,manual name/parent crosswalk,23988.0,6944.0,Naogaon,Manda Upazila,Mainam Union,Union,23988,6944,7316
+BGD.5.3.5.10_1,Manda,Manda,201,1.0,exact normalised name,31269.0,9140.0,Naogaon,Manda Upazila,Manda Union,Union,31269,9140,7317
+BGD.5.3.5.11_1,Manda,Nurullabad,202,1.0,exact normalised name,28341.0,8398.0,Naogaon,Manda Upazila,Nurullabad Union,Union,28341,8398,7318
+BGD.5.3.5.12_1,Manda,Paranpur,203,1.0,exact normalised name,26991.0,7943.0,Naogaon,Manda Upazila,Paranpur Union,Union,26991,7943,7319
+BGD.5.3.5.13_1,Manda,Prasadpur,204,1.0,exact normalised name,24257.0,7188.0,Naogaon,Manda Upazila,Prasadpur Union,Union,24257,7188,7320
+BGD.5.3.5.14_1,Manda,Tentulia,205,1.0,exact normalised name,26786.0,7598.0,Naogaon,Manda Upazila,Tentulia Union,Union,26786,7598,7321
+BGD.5.3.6.1_1,Naogaon Sadar,Baktiarpur,206,1.0,manual name/parent crosswalk,19091.0,5079.0,Naogaon,Naogaon Sadar Upazila,Baktarpur Union,Union,19091,5079,7345
+BGD.5.3.6.2_1,Naogaon Sadar,Balihar,207,1.0,exact normalised name,18798.0,5075.0,Naogaon,Naogaon Sadar Upazila,Balihar Union,Union,18798,5075,7346
+BGD.5.3.6.3_1,Naogaon Sadar,Barshail,208,1.0,exact normalised name,20478.0,5512.0,Naogaon,Naogaon Sadar Upazila,Barshail Union,Union,20478,5512,7347
+BGD.5.3.6.4_1,Naogaon Sadar,Boalia,209,1.0,exact normalised name,20326.0,5374.0,Naogaon,Naogaon Sadar Upazila,Boalia Union,Union,20326,5374,7348
+BGD.5.3.6.5_1,Naogaon Sadar,Chandipur,210,1.0,exact normalised name,28768.0,7732.0,Naogaon,Naogaon Sadar Upazila,Chandipur Union,Union,28768,7732,7349
+BGD.5.3.6.6_1,Naogaon Sadar,Dubalhati,211,1.0,exact normalised name,21223.0,5761.0,Naogaon,Naogaon Sadar Upazila,Dubalhati Union,Union,21223,5761,7350
+BGD.5.3.6.7_1,Naogaon Sadar,Hapania,212,1.0,exact normalised name,28740.0,7883.0,Naogaon,Naogaon Sadar Upazila,Hapania Union,Union,28740,7883,7352
+BGD.5.3.6.8_1,Naogaon Sadar,Hashaighari,213,1.0,manual name/parent crosswalk,25640.0,6488.0,Naogaon,Naogaon Sadar Upazila,Hansaigari Union,Union,25640,6488,7351
+BGD.5.3.6.9_1,Naogaon Sadar,Kirtipur,214,1.0,exact normalised name,19064.0,5195.0,Naogaon,Naogaon Sadar Upazila,Kirtipur Union,Union,19064,5195,7353
+BGD.5.3.6.10_1,Naogaon Sadar,Naogaon Paurashava,215,1.0,exact normalised name,178649.0,46801.0,Naogaon,Naogaon Sadar Upazila,Naogaon Paurashava,Paurashava,178649,46801,7335
+BGD.5.3.6.11_1,Naogaon Sadar,Sailgachhi,216,1.0,exact normalised name,13762.0,3752.0,Naogaon,Naogaon Sadar Upazila,Shailgachhi Union,Union,13762,3752,7354
+BGD.5.3.6.12_1,Naogaon Sadar,Sekherpur,217,1.0,manual name/parent crosswalk,19892.0,5258.0,Naogaon,Naogaon Sadar Upazila,Shikarpur Union,Union,19892,5258,7355
+BGD.5.3.6.13_1,Naogaon Sadar,Tilakpur,218,1.0,exact normalised name,33472.0,9107.0,Naogaon,Naogaon Sadar Upazila,Tilakpur Union,Union,33472,9107,7356
+BGD.5.3.7.1_1,Niamatpur,Bahadurpur,219,1.0,exact normalised name,37817.0,10491.0,Naogaon,Niamatpur Upazila,Bahadurpur Union,Union,37817,10491,7360
+BGD.5.3.7.2_1,Niamatpur,Bhabicha,220,1.0,exact normalised name,34034.0,9599.0,Naogaon,Niamatpur Upazila,Bhabicha Union,Union,34034,9599,7361
+BGD.5.3.7.3_1,Niamatpur,Chandan Nagar,221,1.0,exact normalised name,28171.0,7760.0,Naogaon,Niamatpur Upazila,Chandannagar Union,Union,28171,7760,7362
+BGD.5.3.7.4_1,Niamatpur,Hajinagar,222,1.0,exact normalised name,30966.0,8206.0,Naogaon,Niamatpur Upazila,Hajinagar Union,Union,30966,8206,7363
+BGD.5.3.7.5_1,Niamatpur,Niamatpur,223,1.0,exact normalised name,31016.0,8550.0,Naogaon,Niamatpur Upazila,Niamatpur Union,Union,31016,8550,7364
+BGD.5.3.7.6_1,Niamatpur,Parail,224,1.0,exact normalised name,33076.0,9170.0,Naogaon,Niamatpur Upazila,Parail Union,Union,33076,9170,7365
+BGD.5.3.7.7_1,Niamatpur,Rasulpur,225,1.0,exact normalised name,42863.0,10546.0,Naogaon,Niamatpur Upazila,Rasulpur Union,Union,42863,10546,7366
+BGD.5.3.7.8_1,Niamatpur,Sreemantapur,226,1.0,exact normalised name,32509.0,9206.0,Naogaon,Niamatpur Upazila,Sreemantapur Union,Union,32509,9206,7367
+BGD.5.3.8.1_1,Patnitala,Akbarpur,227,1.0,exact normalised name,22192.0,6312.0,Naogaon,Patnitala Upazila,Akbarpur Union,Union,22192,6312,7391
+BGD.5.3.8.2_1,Patnitala,Amair,228,1.0,exact normalised name,20991.0,6136.0,Naogaon,Patnitala Upazila,Amair Union,Union,20991,6136,7392
+BGD.5.3.8.3_1,Patnitala,Dibar,229,1.0,exact normalised name,17965.0,4761.0,Naogaon,Patnitala Upazila,Dibar Union,Union,17965,4761,7393
+BGD.5.3.8.4_1,Patnitala,Ghoshnagar,230,1.0,exact normalised name,22518.0,6376.0,Naogaon,Patnitala Upazila,Ghoshnagar Union,Union,22518,6376,7394
+BGD.5.3.8.5_1,Patnitala,Krishnapur,231,1.0,exact normalised name,23984.0,6789.0,Naogaon,Patnitala Upazila,Krishnapur Union,Union,23984,6789,7395
+BGD.5.3.8.6_1,Patnitala,Matindhar,232,1.0,manual name/parent crosswalk,21202.0,5834.0,Naogaon,Patnitala Upazila,Matiandar Union,Union,21202,5834,7396
+BGD.5.3.8.7_1,Patnitala,Nazipur,233,1.0,exact normalised name,12857.0,3607.0,Naogaon,Patnitala Upazila,Nazipur Union,Union,12857,3607,7397
+BGD.5.3.8.8_1,Patnitala,Nirmail,234,1.0,exact normalised name,14854.0,3980.0,Naogaon,Patnitala Upazila,Nirmail Union,Union,14854,3980,7398
+BGD.5.3.8.9_1,Patnitala,Nozipur Paurashava,235,1.0,exact normalised name,27830.0,7567.0,Naogaon,Patnitala Upazila,Nazipur Paurashava,Paurashava,27830,7567,7371
+BGD.5.3.8.10_1,Patnitala,Patichara,236,1.0,exact normalised name,21246.0,5973.0,Naogaon,Patnitala Upazila,Patichara Union,Union,21246,5973,7399
+BGD.5.3.8.11_1,Patnitala,Patnitala,237,1.0,exact normalised name,22643.0,6171.0,Naogaon,Patnitala Upazila,Patnitala Union,Union,22643,6171,7400
+BGD.5.3.8.12_1,Patnitala,Shihara,238,1.0,exact normalised name,22447.0,5722.0,Naogaon,Patnitala Upazila,Shihara Union,Union,22447,5722,7401
+BGD.5.3.9.1_1,Porsha,Chhaor,239,1.0,exact normalised name,19328.0,5130.0,Naogaon,Porsha Upazila,Chhaor Union,Union,19328,5130,7405
+BGD.5.3.9.2_1,Porsha,Ganguria,240,1.0,exact normalised name,18176.0,4663.0,Naogaon,Porsha Upazila,Ganguria Union,Union,18176,4663,7406
+BGD.5.3.9.3_1,Porsha,Ghatnagar,241,1.0,exact normalised name,22912.0,6028.0,Naogaon,Porsha Upazila,Ghatnagar Union,Union,22912,6028,7407
+BGD.5.3.9.4_1,Porsha,Masidpur,242,1.0,exact normalised name,21908.0,6224.0,Naogaon,Porsha Upazila,Mashidpur Union,Union,21908,6224,7408
+BGD.5.3.9.5_1,Porsha,Nithpur,243,1.0,exact normalised name,39253.0,8873.0,Naogaon,Porsha Upazila,Nitpur Union,Union,39253,8873,7409
+BGD.5.3.9.6_1,Porsha,Tentulia,244,1.0,exact normalised name,25444.0,6129.0,Naogaon,Porsha Upazila,Tentulia Union,Union,25444,6129,7410
+BGD.5.3.10.1_1,Raninagar,Bargachha,245,1.0,manual name/parent crosswalk,22663.0,6149.0,Naogaon,Raninagar Upazila,Baragachha Union,Union,22663,6149,7414
+BGD.5.3.10.2_1,Raninagar,Ekdala,246,1.0,exact normalised name,28254.0,7404.0,Naogaon,Raninagar Upazila,Ekdala Union,Union,28254,7404,7415
+BGD.5.3.10.3_1,Raninagar,Gona,247,1.0,exact normalised name,20847.0,5677.0,Naogaon,Raninagar Upazila,Gona Union,Union,20847,5677,7416
+BGD.5.3.10.4_1,Raninagar,Kaligram,248,1.0,exact normalised name,27773.0,7846.0,Naogaon,Raninagar Upazila,Kaligram Union,Union,27773,7846,7417
+BGD.5.3.10.5_1,Raninagar,Kashimpur,249,1.0,exact normalised name,21027.0,5496.0,Naogaon,Raninagar Upazila,Kashimpur Union,Union,21027,5496,7418
+BGD.5.3.10.6_1,Raninagar,Mirat,250,1.0,exact normalised name,20151.0,5642.0,Naogaon,Raninagar Upazila,Mirat Union,Union,20151,5642,7419
+BGD.5.3.10.7_1,Raninagar,Parail,251,1.0,exact normalised name,26122.0,7111.0,Naogaon,Raninagar Upazila,Parail Union,Union,26122,7111,7420
+BGD.5.3.10.8_1,Raninagar,Raninagar,252,1.0,exact normalised name,25389.0,6887.0,Naogaon,Raninagar Upazila,Raninagar Union,Union,25389,6887,7421
+BGD.5.3.11.1_1,Sapahar,Aihai,253,1.0,exact normalised name,23046.0,6154.0,Naogaon,Sapahar Upazila,Aihai Union,Union,23046,6154,7435
+BGD.5.3.11.2_1,Sapahar,Goala,254,1.0,exact normalised name,41976.0,10446.0,Naogaon,Sapahar Upazila,Goala Union,Union,41976,10446,7436
+BGD.5.3.11.3_1,Sapahar,Pathari,255,1.0,exact normalised name,27362.0,7124.0,Naogaon,Sapahar Upazila,Patari Union,Union,27362,7124,7437
+BGD.5.3.11.4_1,Sapahar,Sapahar,256,1.0,exact normalised name,36663.0,9447.0,Naogaon,Sapahar Upazila,Sapahar Union,Union,36663,9447,7438
+BGD.5.3.11.5_1,Sapahar,Shiranti,257,1.0,exact normalised name,31362.0,7901.0,Naogaon,Sapahar Upazila,Shiranti Union,Union,31362,7901,7439
+BGD.5.3.11.6_1,Sapahar,Tilna,258,1.0,exact normalised name,24408.0,6646.0,Naogaon,Sapahar Upazila,Tilna Union,Union,24408,6646,7440
+BGD.5.4.1.1_1,Bagati Para,Bagati Para,259,1.0,exact normalised name,19920.0,5654.0,Natore,Bagatipara Upazila,Bagatipara Union,Union,19920,5654,6709
+BGD.5.4.1.2_1,Bagati Para,Bagatipara Paurashava,260,1.0,exact normalised name,10727.0,2998.0,Natore,Bagatipara Upazila,Bagatipara Paurashava,Paurashava,10727,2998,6699
+BGD.5.4.1.3_1,Bagati Para,Dayarampur,261,1.0,exact normalised name,35653.0,8944.0,Natore,Bagatipara Upazila,Dayarampur Union,Union,35653,8944,6710
+BGD.5.4.1.4_1,Bagati Para,Fhaguradiar,262,1.0,manual name/parent crosswalk,17534.0,4747.0,Natore,Bagatipara Upazila,Faguar Diar Union,Union,17534,4747,6711
+BGD.5.4.1.5_1,Bagati Para,Jamnagar,263,1.0,exact normalised name,29146.0,8314.0,Natore,Bagatipara Upazila,Jamnagar Union,Union,29146,8314,6712
+BGD.5.4.1.6_1,Bagati Para,Panka,264,1.0,exact normalised name,27719.0,7794.0,Natore,Bagatipara Upazila,Panka Union,Union,27719,7794,6713
+BGD.5.4.2.1_1,Baraigram,Banpara Paurashava,265,1.0,exact normalised name,32378.0,8703.0,Natore,Baraigram Upazila,Banpara Paurashava,Paurashava,32378,8703,6717
+BGD.5.4.2.2_1,Baraigram,Baraigram,266,1.0,exact normalised name,40228.0,11345.0,Natore,Baraigram Upazila,Baraigram Union,Union,40228,11345,6751
+BGD.5.4.2.3_1,Baraigram,Baraigram Paurashava,267,1.0,exact normalised name,19677.0,5452.0,Natore,Baraigram Upazila,Baraigram Paurashava,Paurashava,19677,5452,6741
+BGD.5.4.2.4_1,Baraigram,Chandi,268,1.0,manual name/parent crosswalk,24279.0,6774.0,Natore,Baraigram Upazila,Chandai Union,Union,24279,6774,6752
+BGD.5.4.2.5_1,Baraigram,Gopalpur,269,1.0,exact normalised name,30470.0,8090.0,Natore,Baraigram Upazila,Gopalpur Union,Union,30470,8090,6753
+BGD.5.4.2.6_1,Baraigram,Joari,270,1.0,exact normalised name,41844.0,11379.0,Natore,Baraigram Upazila,Joari Union,Union,41844,11379,6754
+BGD.5.4.2.7_1,Baraigram,Jonail,271,1.0,exact normalised name,37664.0,10243.0,Natore,Baraigram Upazila,Jonail Union,Union,37664,10243,6755
+BGD.5.4.2.8_1,Baraigram,Majgaon,272,1.0,manual name/parent crosswalk,35859.0,10039.0,Natore,Baraigram Upazila,Majhgaon Union,Union,35859,10039,6756
+BGD.5.4.2.9_1,Baraigram,Nagar,273,1.0,exact normalised name,46524.0,12362.0,Natore,Baraigram Upazila,Nagar Union,Union,46524,12362,6757
+BGD.5.4.3.1_1,Gurudaspur,Biaghat,274,1.0,exact normalised name,25685.0,7151.0,Natore,Gurudaspur Upazila,Biaghat Union,Union,25685,7151,6771
+BGD.5.4.3.2_1,Gurudaspur,Chapila,275,1.0,exact normalised name,36317.0,9976.0,Natore,Gurudaspur Upazila,Chapila Union,Union,36317,9976,6772
+BGD.5.4.3.3_1,Gurudaspur,Dharabarisha,276,1.0,exact normalised name,35793.0,9963.0,Natore,Gurudaspur Upazila,Dharabarisha Union,Union,35793,9963,6773
+BGD.5.4.3.4_1,Gurudaspur,Gurudaspur Paurashava,277,1.0,exact normalised name,37881.0,9743.0,Natore,Gurudaspur Upazila,Gurudaspur Paurashava,Paurashava,37881,9743,6761
+BGD.5.4.3.5_1,Gurudaspur,Khubjipur,278,1.0,exact normalised name,19549.0,5075.0,Natore,Gurudaspur Upazila,Khubjipur Union,Union,19549,5075,6774
+BGD.5.4.3.6_1,Gurudaspur,Moshinda,279,1.0,exact normalised name,35863.0,10026.0,Natore,Gurudaspur Upazila,Mashinda Union,Union,35863,10026,6775
+BGD.5.4.3.7_1,Gurudaspur,Nazirpur,280,1.0,exact normalised name,43254.0,12021.0,Natore,Gurudaspur Upazila,Najirpur Union,Union,43254,12021,6776
+BGD.5.4.4.1_1,Lalpur,Arbab,281,1.0,exact normalised name,30682.0,8436.0,Natore,Lalpur Upazila,Arbab Union,Union,30682,8436,6802
+BGD.5.4.4.2_1,Lalpur,Arjunpur Boromhati,282,1.0,exact normalised name,15622.0,4054.0,Natore,Lalpur Upazila,Arjunpur Baramhati Union,Union,15622,4054,6803
+BGD.5.4.4.3_1,Lalpur,Bilmaria,283,1.0,exact normalised name,21473.0,5739.0,Natore,Lalpur Upazila,Bil Maria Union,Union,21473,5739,6804
+BGD.5.4.4.4_1,Lalpur,Changdhupail,284,1.0,exact normalised name,34654.0,9544.0,Natore,Lalpur Upazila,Chong Dhupail Union,Union,34654,9544,6805
+BGD.5.4.4.5_1,Lalpur,Duaria,285,1.0,exact normalised name,28500.0,7393.0,Natore,Lalpur Upazila,Duaria Union,Union,28500,7393,6806
+BGD.5.4.4.6_1,Lalpur,Durduria,286,1.0,exact normalised name,28433.0,8006.0,Natore,Lalpur Upazila,Durduria Union,Union,28433,8006,6807
+BGD.5.4.4.7_1,Lalpur,Gopalpur (Lalpur) Paurashava,287,1.0,manual name/parent crosswalk,22564.0,6218.0,Natore,Lalpur Upazila,Paurashava,Paurashava,22564,6218,6792
+BGD.5.4.4.8_1,Lalpur,Ishwardi,288,1.0,exact normalised name,31882.0,8094.0,Natore,Lalpur Upazila,Ishwardi Union,Union,31882,8094,6808
+BGD.5.4.4.9_1,Lalpur,Kadam Chilan,289,1.0,manual name/parent crosswalk,22712.0,6182.0,Natore,Lalpur Upazila,Kadim Chilan Union,Union,22712,6182,6809
+BGD.5.4.4.10_1,Lalpur,Lalpur,290,1.0,exact normalised name,35910.0,9318.0,Natore,Lalpur Upazila,Lalpur Union,Union,35910,9318,6810
+BGD.5.4.4.11_1,Lalpur,Walia,291,1.0,exact normalised name,33925.0,9092.0,Natore,Lalpur Upazila,Walia Union,Union,33925,9092,6811
+BGD.5.4.5.1_1,Natore Sadar,Bara Harishpur,292,1.0,exact normalised name,45757.0,11897.0,Natore,Natore Sadar Upazila,Bara Harishpur Union,Union,45757,11897,6854
+BGD.5.4.5.2_1,Natore Sadar,Bipra Belgharia,293,1.0,exact normalised name,31534.0,8866.0,Natore,Naldanga Upazila,Bipra Belgharia Union,Union,31534,8866,6825
+BGD.5.4.5.3_1,Natore Sadar,Brahmapur,294,1.0,exact normalised name,21327.0,6063.0,Natore,Naldanga Upazila,Brahmapur Union,Union,21327,6063,6826
+BGD.5.4.5.4_1,Natore Sadar,Chhatni,295,1.0,exact normalised name,39537.0,10752.0,Natore,Natore Sadar Upazila,Chhatni Union,Union,39537,10752,6855
+BGD.5.4.5.5_1,Natore Sadar,Dighapatia,296,1.0,exact normalised name,40135.0,10876.0,Natore,Natore Sadar Upazila,Dighapatia Union,Union,40135,10876,6856
+BGD.5.4.5.6_1,Natore Sadar,Halsa,297,1.0,exact normalised name,29116.0,7786.0,Natore,Natore Sadar Upazila,Halsa Union,Union,29116,7786,6857
+BGD.5.4.5.7_1,Natore Sadar,Kafuria,298,1.0,exact normalised name,36795.0,9968.0,Natore,Natore Sadar Upazila,Kafuria Union,Union,36795,9968,6858
+BGD.5.4.5.8_1,Natore Sadar,Khajuria,299,1.0,manual name/parent crosswalk,19846.0,5446.0,Natore,Naldanga Upazila,Khajura Union,Union,19846,5446,6827
+BGD.5.4.5.9_1,Natore Sadar,Lakshmipur Kholabaria,300,1.0,manual name/parent crosswalk,33201.0,8992.0,Natore,Natore Sadar Upazila,Lakkhipur Kholabaria Union,Union,33201,8992,6859
+BGD.5.4.5.10_1,Natore Sadar,Madhnagar,301,1.0,exact normalised name,20350.0,5734.0,Natore,Naldanga Upazila,Madhnagar Union,Union,20350,5734,6828
+BGD.5.4.5.11_1,Natore Sadar,Naldanga Paurashava,302,1.0,exact normalised name,11602.0,3171.0,Natore,Naldanga Upazila,Naldanga Paurashava,Paurashava,11602,3171,6815
+BGD.5.4.5.12_1,Natore Sadar,Natore Paurashava,303,1.0,exact normalised name,87067.0,23104.0,Natore,Natore Sadar Upazila,Natore Paurashava,Paurashava,87067,23104,6844
+BGD.5.4.5.13_1,Natore Sadar,Piprul,304,1.0,exact normalised name,30659.0,8229.0,Natore,Naldanga Upazila,Piprul Union,Union,30659,8229,6829
+BGD.5.4.5.14_1,Natore Sadar,Tebaria,305,1.0,exact normalised name,41359.0,11242.0,Natore,Natore Sadar Upazila,Tebaria Union,Union,41359,11242,6860
+BGD.5.4.6.1_1,Singra,Chamari,306,1.0,exact normalised name,32680.0,8907.0,Natore,Singra Upazila,Chamari Union,Union,32680,8907,6877
+BGD.5.4.6.2_1,Singra,Chaugram,307,1.0,manual name/parent crosswalk,21181.0,5763.0,Natore,Singra Upazila,Chougram Union,Union,21181,5763,6879
+BGD.5.4.6.3_1,Singra,Chhatar Dighi,308,1.0,exact normalised name,24612.0,6741.0,Natore,Singra Upazila,Chhatardighi Union,Union,24612,6741,6878
+BGD.5.4.6.4_1,Singra,Dahia,309,1.0,exact normalised name,33205.0,8676.0,Natore,Singra Upazila,Dahia Union,Union,33205,8676,6880
+BGD.5.4.6.5_1,Singra,Hatiandaha,310,1.0,exact normalised name,30941.0,8236.0,Natore,Singra Upazila,Hatiandaha Union,Union,30941,8236,6890
+BGD.5.4.6.6_1,Singra,Italy,311,1.0,exact normalised name,30805.0,8041.0,Natore,Singra Upazila,Italy Union,Union,30805,8041,6891
+BGD.5.4.6.7_1,Singra,Kalam,312,1.0,exact normalised name,29518.0,7708.0,Natore,Singra Upazila,Kalam Union,Union,29518,7708,6892
+BGD.5.4.6.8_1,Singra,Lalore,313,1.0,exact normalised name,27304.0,7130.0,Natore,Singra Upazila,Lalore Union,Union,27304,7130,6893
+BGD.5.4.6.9_1,Singra,Ramananda Khajura,314,1.0,exact normalised name,30430.0,8064.0,Natore,Singra Upazila,Ramananda Khajura Union,Union,30430,8064,6894
+BGD.5.4.6.10_1,Singra,Sherkole,315,1.0,manual name/parent crosswalk,32299.0,8702.0,Natore,Singra Upazila,Sherkol Union,Union,32299,8702,6895
+BGD.5.4.6.11_1,Singra,Singra Paurashava,316,1.0,exact normalised name,39863.0,10127.0,Natore,Singra Upazila,Singra Paurashava,Paurashava,39863,10127,6864
+BGD.5.4.6.12_1,Singra,Sukash,317,1.0,exact normalised name,36005.0,9514.0,Natore,Singra Upazila,Sukash Union,Union,36005,9514,6896
+BGD.5.4.6.13_1,Singra,Tajpur,318,1.0,exact normalised name,12473.0,3353.0,Natore,Singra Upazila,Tazpur Union,Union,12473,3353,6897
+BGD.5.5.1.1_1,Bholahat,Bholahat,319,1.0,exact normalised name,29022.0,7272.0,Nawabganj,Bholahat Upazila,Bholahat Union,Union,29022,7272,6712
+BGD.5.5.1.2_1,Bholahat,Daldali,320,1.0,exact normalised name,31890.0,8473.0,Nawabganj,Bholahat Upazila,Daldali Union,Union,31890,8473,6713
+BGD.5.5.1.3_1,Bholahat,Gohalbari,321,1.0,exact normalised name,31712.0,8148.0,Nawabganj,Bholahat Upazila,Gohalbari Union,Union,31712,8148,6714
+BGD.5.5.1.4_1,Bholahat,Jambaria,322,1.0,exact normalised name,20690.0,5076.0,Nawabganj,Bholahat Upazila,Jambaria Union,Union,20690,5076,6715
+BGD.5.5.2.1_1,Gomastapur,Alinagar,323,1.0,exact normalised name,17053.0,4361.0,Nawabganj,Gomastapur Upazila,Alinagar Union,Union,17053,4361,6770
+BGD.5.5.2.2_1,Gomastapur,Bhangabaria,324,1.0,manual name/parent crosswalk,27084.0,7236.0,Nawabganj,Gomastapur Upazila,Bangabari Union,Union,27084,7236,6771
+BGD.5.5.2.3_1,Gomastapur,Boalia,325,1.0,exact normalised name,29698.0,7634.0,Nawabganj,Gomastapur Upazila,Boalia Union,Union,29698,7634,6772
+BGD.5.5.2.4_1,Gomastapur,Chowdala,326,1.0,manual name/parent crosswalk,38920.0,9458.0,Nawabganj,Gomastapur Upazila,Choudala Union,Union,38920,9458,6773
+BGD.5.5.2.5_1,Gomastapur,Gomastapur,327,1.0,exact normalised name,44697.0,11176.0,Nawabganj,Gomastapur Upazila,Gomastapur Union,Union,44697,11176,6774
+BGD.5.5.2.6_1,Gomastapur,Parbatipur,328,1.0,exact normalised name,39943.0,10360.0,Nawabganj,Gomastapur Upazila,Parbatipur Union,Union,39943,10360,6775
+BGD.5.5.2.7_1,Gomastapur,Radhanagar,329,1.0,exact normalised name,44934.0,11005.0,Nawabganj,Gomastapur Upazila,Radhanagar Union,Union,44934,11005,6776
+BGD.5.5.2.8_1,Gomastapur,Rahanpur Paurashava,330,1.0,exact normalised name,39173.0,9635.0,Nawabganj,Gomastapur Upazila,Rahanpur Paurashava,Paurashava,39173,9635,6760
+BGD.5.5.2.9_1,Gomastapur,Rohanpur,331,1.0,exact normalised name,22682.0,5549.0,Nawabganj,Gomastapur Upazila,Rahanpur Union,Union,22682,5549,6777
+BGD.5.5.3.1_1,Nachole,Fatehpur,332,1.0,manual name/parent crosswalk,37668.0,9613.0,Nawabganj,Nachole Upazila,Fatepur Union,Union,37668,9613,6791
+BGD.5.5.3.2_1,Nachole,Kasba,333,1.0,exact normalised name,37602.0,9371.0,Nawabganj,Nachole Upazila,Kasba Union,Union,37602,9371,6792
+BGD.5.5.3.3_1,Nachole,Nachole,334,1.0,exact normalised name,38427.0,10113.0,Nawabganj,Nachole Upazila,Nachole Union,Union,38427,10113,6793
+BGD.5.5.3.4_1,Nachole,Nachole Paurashava,335,1.0,exact normalised name,21930.0,5284.0,Nawabganj,Nachole Upazila,Nachole Paurashava,Paurashava,21930,5284,6781
+BGD.5.5.3.5_1,Nachole,Nizampur,336,1.0,manual name/parent crosswalk,32051.0,8304.0,Nawabganj,Nachole Upazila,Nezampur Union,Union,32051,8304,6794
+BGD.5.5.4.1_1,Nawabganj Sadar,Alatuli,337,1.0,exact normalised name,7428.0,1741.0,Nawabganj,Chapainawabganj Sadar Upazila,Alatuli Union,Union,7428,1741,6735
+BGD.5.5.4.2_1,Nawabganj Sadar,Balidanga,338,1.0,manual name/parent crosswalk,43533.0,11224.0,Nawabganj,Chapainawabganj Sadar Upazila,Baliadanga Union,Union,43533,11224,6736
+BGD.5.5.4.3_1,Nawabganj Sadar,Baragharia,339,1.0,exact normalised name,27661.0,6744.0,Nawabganj,Chapainawabganj Sadar Upazila,Barogharia Union,Union,27661,6744,6737
+BGD.5.5.4.4_1,Nawabganj Sadar,Chapai Nababganj Paurashava,340,1.0,exact normalised name,201005.0,49602.0,Nawabganj,Chapainawabganj Sadar Upazila,Chapainawabganj Paurashava,Paurashava,201005,49602,6719
+BGD.5.5.4.5_1,Nawabganj Sadar,Char Anupnagar,341,1.0,exact normalised name,15060.0,3662.0,Nawabganj,Chapainawabganj Sadar Upazila,Char Anupnagar Union,Union,15060,3662,6738
+BGD.5.5.4.6_1,Nawabganj Sadar,Char Bagdanga,342,1.0,exact normalised name,25428.0,5353.0,Nawabganj,Chapainawabganj Sadar Upazila,Char Bagdanga Union,Union,25428,5353,6739
+BGD.5.5.4.7_1,Nawabganj Sadar,Debinagar,343,1.0,exact normalised name,31118.0,6947.0,Nawabganj,Chapainawabganj Sadar Upazila,Debinagar Union,Union,31118,6947,6740
+BGD.5.5.4.8_1,Nawabganj Sadar,Gobratala,344,1.0,exact normalised name,31753.0,8227.0,Nawabganj,Chapainawabganj Sadar Upazila,Gobratala Union,Union,31753,8227,6741
+BGD.5.5.4.9_1,Nawabganj Sadar,Islampur,345,1.0,exact normalised name,29901.0,6819.0,Nawabganj,Chapainawabganj Sadar Upazila,Islampur Union,Union,29901,6819,6742
+BGD.5.5.4.10_1,Nawabganj Sadar,Jhilim,346,1.0,exact normalised name,31621.0,7819.0,Nawabganj,Chapainawabganj Sadar Upazila,Jhilim Union,Union,31621,7819,6743
+BGD.5.5.4.11_1,Nawabganj Sadar,Maharajpur,347,1.0,exact normalised name,29654.0,7625.0,Nawabganj,Chapainawabganj Sadar Upazila,Maharajpur Union,Union,29654,7625,6744
+BGD.5.5.4.12_1,Nawabganj Sadar,Narayanpur,348,1.0,exact normalised name,15413.0,3338.0,Nawabganj,Chapainawabganj Sadar Upazila,Narayanpur Union,Union,15413,3338,6745
+BGD.5.5.4.13_1,Nawabganj Sadar,Ranihati,349,1.0,exact normalised name,33596.0,8415.0,Nawabganj,Chapainawabganj Sadar Upazila,Ranihati Union,Union,33596,8415,6754
+BGD.5.5.4.14_1,Nawabganj Sadar,Shahjahanpur,350,1.0,exact normalised name,24313.0,5099.0,Nawabganj,Chapainawabganj Sadar Upazila,Shahjahanpur Union,Union,24313,5099,6755
+BGD.5.5.4.15_1,Nawabganj Sadar,Sundarpur,351,1.0,exact normalised name,35991.0,8430.0,Nawabganj,Chapainawabganj Sadar Upazila,Sundarpur Union,Union,35991,8430,6756
+BGD.5.5.5.1_1,Shibganj,Binodpur,352,1.0,exact normalised name,47721.0,10250.0,Nawabganj,Shibganj Upazila,Binodpur Union,Union,47721,10250,6816
+BGD.5.5.5.2_1,Shibganj,Chak Kirti,353,1.0,exact normalised name,41410.0,10394.0,Nawabganj,Shibganj Upazila,Chak Kirti Union,Union,41410,10394,6817
+BGD.5.5.5.3_1,Shibganj,Daipukuria,354,1.0,exact normalised name,46125.0,11415.0,Nawabganj,Shibganj Upazila,Daipukhuria Union,Union,46125,11415,6818
+BGD.5.5.5.4_1,Shibganj,Dhainagar,355,1.0,exact normalised name,43652.0,11184.0,Nawabganj,Shibganj Upazila,Dhainagar Union,Union,43652,11184,6819
+BGD.5.5.5.5_1,Shibganj,Durlabhpur,356,1.0,exact normalised name,59023.0,13592.0,Nawabganj,Shibganj Upazila,Durlabhpur Union,Union,59023,13592,6820
+BGD.5.5.5.6_1,Shibganj,Ghorapakhia,357,1.0,exact normalised name,20239.0,5084.0,Nawabganj,Shibganj Upazila,Ghorapakhia Union,Union,20239,5084,6821
+BGD.5.5.5.7_1,Shibganj,Kansat,358,1.0,exact normalised name,48123.0,11590.0,Nawabganj,Shibganj Upazila,Kansat Union,Union,48123,11590,6822
+BGD.5.5.5.8_1,Shibganj,Manakosa,359,1.0,exact normalised name,60929.0,13780.0,Nawabganj,Shibganj Upazila,Manakasha Union,Union,60929,13780,6823
+BGD.5.5.5.9_1,Shibganj,Mobarakpur,360,1.0,exact normalised name,35161.0,8581.0,Nawabganj,Shibganj Upazila,Mobarakpur Union,Union,35161,8581,6824
+BGD.5.5.5.10_1,Shibganj,Naya Naobhanga,361,1.0,manual name/parent crosswalk,46956.0,11946.0,Nawabganj,Shibganj Upazila,Nayalabhanga Union,Union,46956,11946,6825
+BGD.5.5.5.11_1,Shibganj,Panka,362,1.0,exact normalised name,24762.0,5320.0,Nawabganj,Shibganj Upazila,Panka Union,Union,24762,5320,6826
+BGD.5.5.5.12_1,Shibganj,Satrujitpur,363,1.0,manual name/parent crosswalk,24568.0,6135.0,Nawabganj,Shibganj Upazila,Satrajitpur Union,Union,24568,6135,6827
+BGD.5.5.5.13_1,Shibganj,Shahbajpur,364,1.0,manual name/parent crosswalk,61351.0,14240.0,Nawabganj,Shibganj Upazila,Shahabajpur Union,Union,61351,14240,6828
+BGD.5.5.5.14_1,Shibganj,Shibganj Paurashava,365,1.0,exact normalised name,52006.0,12752.0,Nawabganj,Shibganj Upazila,Shibganj Paurashava,Paurashava,52006,12752,6806
+BGD.5.5.5.15_1,Shibganj,Shyampur,366,1.0,exact normalised name,45914.0,10728.0,Nawabganj,Shibganj Upazila,Shyampur Union,Union,45914,10728,6829
+BGD.5.5.5.16_1,Shibganj,Uzirpur,367,1.0,exact normalised name,8937.0,1924.0,Nawabganj,Shibganj Upazila,Ujirpur Union,Union,8937,1924,6830
+BGD.5.6.1.1_1,Atgharia,Atgharia Paurashava,368,1.0,exact normalised name,16744.0,4267.0,Pabna,Atgharia Upazila,Atgharia Paurashava,Paurashava,16744,4267,6891
+BGD.5.6.1.2_1,Atgharia,Chandba,369,1.0,exact normalised name,29456.0,7813.0,Pabna,Atgharia Upazila,Chandbha Union,Union,29456,7813,6901
+BGD.5.6.1.3_1,Atgharia,Debottar,370,1.0,exact normalised name,25135.0,6417.0,Pabna,Atgharia Upazila,Debottar Union,Union,25135,6417,6902
+BGD.5.6.1.4_1,Atgharia,Ekdanta,371,1.0,exact normalised name,41381.0,10530.0,Pabna,Atgharia Upazila,Ekdanta Union,Union,41381,10530,6903
+BGD.5.6.1.5_1,Atgharia,Lakshmipur,372,1.0,manual name/parent crosswalk,27062.0,7076.0,Pabna,Atgharia Upazila,Lakkhipur Union,Union,27062,7076,6904
+BGD.5.6.1.6_1,Atgharia,Majh Para,373,1.0,manual name/parent crosswalk,38804.0,10240.0,Pabna,Atgharia Upazila,Majpara Union,Union,38804,10240,6905
+BGD.5.6.2.1_1,Bera,Bera Paurashava,374,1.0,exact normalised name,63337.0,15258.0,Pabna,Bera Upazila,Bera Paurashava,Paurashava,63337,15258,6909
+BGD.5.6.2.2_1,Bera,Chakla,375,1.0,exact normalised name,17166.0,4322.0,Pabna,Bera Upazila,Chakla Union,Union,17166,4322,6920
+BGD.5.6.2.3_1,Bera,Dhalar Char,376,1.0,exact normalised name,21356.0,5012.0,Pabna,Bera Upazila,Dhalarchar Union,Union,21356,5012,6921
+BGD.5.6.2.4_1,Bera,Haturia Nakalia,377,1.0,exact normalised name,37443.0,8811.0,Pabna,Bera Upazila,Haturia Nakalia Union,Union,37443,8811,6922
+BGD.5.6.2.5_1,Bera,Jatsakhni,378,1.0,manual name/parent crosswalk,60315.0,15386.0,Pabna,Bera Upazila,Jatsakhini Union,Union,60315,15386,6923
+BGD.5.6.2.6_1,Bera,Kytola,379,1.0,manual name/parent crosswalk,15599.0,3841.0,Pabna,Bera Upazila,Kaiitola Union,Union,15599,3841,6934
+BGD.5.6.2.7_1,Bera,Masundia,380,1.0,manual name/parent crosswalk,25764.0,6175.0,Pabna,Bera Upazila,Mashumdia Union,Union,25764,6175,6935
+BGD.5.6.2.8_1,Bera,Nutan Bharenga,381,1.0,manual name/parent crosswalk,23321.0,5363.0,Pabna,Bera Upazila,Natun Bharenga Union,Union,23321,5363,6936
+BGD.5.6.2.9_1,Bera,Puran Bharenga,382,1.0,exact normalised name,14949.0,3466.0,Pabna,Bera Upazila,Puran Bharenga Union,Union,14949,3466,6937
+BGD.5.6.2.10_1,Bera,Ruppur,383,1.0,exact normalised name,22244.0,5451.0,Pabna,Bera Upazila,Ruppur Union,Union,22244,5451,6938
+BGD.5.6.3.1_1,Bhangura,Ashta Manisha,384,1.0,exact normalised name,19534.0,4839.0,Pabna,Bhangura Upazila,Ashtamanisha Union,Union,19534,4839,6952
+BGD.5.6.3.2_1,Bhangura,Bhangura,385,1.0,exact normalised name,20194.0,4921.0,Pabna,Bhangura Upazila,Bhangura Union,Union,20194,4921,6953
+BGD.5.6.3.3_1,Bhangura,Bhangura Paurashava,386,1.0,exact normalised name,23720.0,5868.0,Pabna,Bhangura Upazila,Bhangura Paurashava,Paurashava,23720,5868,6942
+BGD.5.6.3.4_1,Bhangura,Dil Pasar,387,1.0,exact normalised name,16096.0,3905.0,Pabna,Bhangura Upazila,Dilpashar Union,Union,16096,3905,6954
+BGD.5.6.3.5_1,Bhangura,Khan Marich,388,1.0,exact normalised name,28885.0,7373.0,Pabna,Bhangura Upazila,Khanmarich Union,Union,28885,7373,6955
+BGD.5.6.3.6_1,Bhangura,Munotosh,389,1.0,manual name/parent crosswalk,9154.0,2323.0,Pabna,Bhangura Upazila,Mandatosh Union,Union,9154,2323,6956
+BGD.5.6.3.7_1,Bhangura,Parbhanguria,390,1.0,manual name/parent crosswalk,18993.0,4705.0,Pabna,Bhangura Upazila,Par Bhangura Union,Union,18993,4705,6957
+BGD.5.6.4.1_1,Chatmohar,Bilchalan,391,1.0,exact normalised name,19526.0,5004.0,Pabna,Chatmohar Upazila,Bilchalan Union,Union,19526,5004,6971
+BGD.5.6.4.2_1,Chatmohar,Chatmohar Paurashava,392,1.0,exact normalised name,19357.0,5247.0,Pabna,Chatmohar Upazila,Chatmohar Paurashava,Paurashava,19357,5247,6961
+BGD.5.6.4.3_1,Chatmohar,Chhaikhola,393,1.0,exact normalised name,30751.0,8160.0,Pabna,Chatmohar Upazila,Chhaikola Union,Union,30751,8160,6972
+BGD.5.6.4.4_1,Chatmohar,Danthia Bamangram,394,1.0,exact normalised name,34438.0,9774.0,Pabna,Chatmohar Upazila,Dantia Bamangram Union,Union,34438,9774,6973
+BGD.5.6.4.5_1,Chatmohar,Failjana,395,1.0,exact normalised name,35472.0,9823.0,Pabna,Chatmohar Upazila,Failjana Union,Union,35472,9823,6983
+BGD.5.6.4.6_1,Chatmohar,Gunaigachha,396,1.0,exact normalised name,14304.0,4191.0,Pabna,Chatmohar Upazila,Gunaigachha Union,Union,14304,4191,6984
+BGD.5.6.4.7_1,Chatmohar,Handial,397,1.0,exact normalised name,30439.0,8003.0,Pabna,Chatmohar Upazila,Handial Union,Union,30439,8003,6985
+BGD.5.6.4.8_1,Chatmohar,Haripur,398,1.0,exact normalised name,36503.0,10303.0,Pabna,Chatmohar Upazila,Haripur Union,Union,36503,10303,6986
+BGD.5.6.4.9_1,Chatmohar,Mothurapur,399,1.0,exact normalised name,21048.0,5899.0,Pabna,Chatmohar Upazila,Mathurapur Union,Union,21048,5899,6987
+BGD.5.6.4.10_1,Chatmohar,Mulgram,400,1.0,exact normalised name,39430.0,10440.0,Pabna,Chatmohar Upazila,Mulgram Union,Union,39430,10440,6988
+BGD.5.6.4.11_1,Chatmohar,Nimaichara,401,1.0,exact normalised name,28551.0,7425.0,Pabna,Chatmohar Upazila,Nimaichara Union,Union,28551,7425,6989
+BGD.5.6.4.12_1,Chatmohar,Parshadanga,402,1.0,manual name/parent crosswalk,24421.0,6657.0,Pabna,Chatmohar Upazila,Parshwadanga Union,Union,24421,6657,6990
+BGD.5.6.5.1_1,Faridpur,Banwarinagar,403,1.0,exact normalised name,15032.0,3644.0,Pabna,Faridpur Upazila,Banwarinagar Union,Union,15032,3644,7004
+BGD.5.6.5.2_1,Faridpur,Bri-lahiribari,404,1.0,exact normalised name,16126.0,4046.0,Pabna,Faridpur Upazila,Bri Lahiribari Union,Union,16126,4046,7005
+BGD.5.6.5.3_1,Faridpur,Demra,405,1.0,exact normalised name,18517.0,4881.0,Pabna,Faridpur Upazila,Demra Union,Union,18517,4881,7006
+BGD.5.6.5.4_1,Faridpur,Faridpur,406,1.0,exact normalised name,24583.0,6053.0,Pabna,Faridpur Upazila,Faridpur Union,Union,24583,6053,7007
+BGD.5.6.5.5_1,Faridpur,Faridpur Paurashava,407,1.0,exact normalised name,15709.0,3858.0,Pabna,Faridpur Upazila,Faridpur Paurashava,Paurashava,15709,3858,6994
+BGD.5.6.5.6_1,Faridpur,Hadal,408,1.0,exact normalised name,21472.0,5424.0,Pabna,Faridpur Upazila,Hadal Union,Union,21472,5424,7008
+BGD.5.6.5.7_1,Faridpur,Pungali,409,1.0,exact normalised name,28960.0,7513.0,Pabna,Faridpur Upazila,Pungali Union,Union,28960,7513,7009
+BGD.5.6.6.1_1,Ishwardi,Dashuria,410,1.0,exact normalised name,34542.0,9057.0,Pabna,Ishwardi Upazila,Dashuria Union,Union,34542,9057,7023
+BGD.5.6.6.2_1,Ishwardi,Ishwardi Paurashava,411,1.0,exact normalised name,81139.0,21101.0,Pabna,Ishwardi Upazila,Ishwardi Paurashava,Paurashava,81139,21101,7013
+BGD.5.6.6.3_1,Ishwardi,Lakshmikundi,412,1.0,manual name/parent crosswalk,27786.0,6697.0,Pabna,Ishwardi Upazila,Lakkhikundi Union,Union,27786,6697,7032
+BGD.5.6.6.4_1,Ishwardi,Muladuli,413,1.0,exact normalised name,45792.0,11640.0,Pabna,Ishwardi Upazila,Muladuli Union,Union,45792,11640,7033
+BGD.5.6.6.5_1,Ishwardi,Pakshi,414,1.0,exact normalised name,51193.0,13638.0,Pabna,Ishwardi Upazila,Pakshi Union,Union,51193,13638,7034
+BGD.5.6.6.6_1,Ishwardi,Sahapur,415,1.0,exact normalised name,59793.0,14629.0,Pabna,Ishwardi Upazila,Sahapur Union,Union,59793,14629,7035
+BGD.5.6.6.7_1,Ishwardi,Sara,416,1.0,exact normalised name,32070.0,7987.0,Pabna,Ishwardi Upazila,Sara Union,Union,32070,7987,7037
+BGD.5.6.6.8_1,Ishwardi,Silimpur,417,1.0,manual name/parent crosswalk,58087.0,14519.0,Pabna,Ishwardi Upazila,Salimpur Union,Union,58087,14519,7036
+BGD.5.6.7.1_1,Pabna Sadar,Ataikola,418,1.0,manual name/parent crosswalk,49925.0,12828.0,Pabna,Pabna Sadar Upazila,Ataikula Union,Union,49925,12828,7057
+BGD.5.6.7.2_1,Pabna Sadar,Bharara,419,1.0,exact normalised name,62872.0,17103.0,Pabna,Pabna Sadar Upazila,Bharara Union,Union,62872,17103,7058
+BGD.5.6.7.3_1,Pabna Sadar,Char Tarapur,420,1.0,exact normalised name,34130.0,8669.0,Pabna,Pabna Sadar Upazila,Char Tarapur Union,Union,34130,8669,7059
+BGD.5.6.7.4_1,Pabna Sadar,Dapunia,421,1.0,exact normalised name,40014.0,10389.0,Pabna,Pabna Sadar Upazila,Dapunia Union,Union,40014,10389,7060
+BGD.5.6.7.5_1,Pabna Sadar,Dogachhi,422,1.0,exact normalised name,102582.0,25111.0,Pabna,Pabna Sadar Upazila,Dogachhi Union,Union,102582,25111,7061
+BGD.5.6.7.6_1,Pabna Sadar,Gayeshpur,423,1.0,exact normalised name,49399.0,12516.0,Pabna,Pabna Sadar Upazila,Gayeshpur Union,Union,49399,12516,7062
+BGD.5.6.7.7_1,Pabna Sadar,Hemayetpur,424,1.0,exact normalised name,69456.0,16733.0,Pabna,Pabna Sadar Upazila,Hemayetpur Union,Union,69456,16733,7063
+BGD.5.6.7.8_1,Pabna Sadar,Malanchi,425,1.0,exact normalised name,38107.0,9932.0,Pabna,Pabna Sadar Upazila,Malanchi Union,Union,38107,9932,7064
+BGD.5.6.7.9_1,Pabna Sadar,Maligachha,426,1.0,exact normalised name,52669.0,13727.0,Pabna,Pabna Sadar Upazila,Maligachha Union,Union,52669,13727,7065
+BGD.5.6.7.10_1,Pabna Sadar,Pabna Paurashava,427,1.0,exact normalised name,176005.0,44718.0,Pabna,Pabna Sadar Upazila,Pabna Paurashava,Paurashava,176005,44718,7041
+BGD.5.6.7.11_1,Pabna Sadar,Sadullahpur,428,1.0,manual name/parent crosswalk,36429.0,9240.0,Pabna,Pabna Sadar Upazila,Sadullapur Union,Union,36429,9240,7066
+BGD.5.6.8.1_1,Santhia,Ataikola,429,1.0,manual name/parent crosswalk,41062.0,10408.0,Pabna,Santhia Upazila,R- Ataikula Union,Union,41062,10408,7100
+BGD.5.6.8.2_1,Santhia,Bhulbaria,430,1.0,exact normalised name,32393.0,8318.0,Pabna,Santhia Upazila,Bhulbaria Union,Union,32393,8318,7091
+BGD.5.6.8.3_1,Santhia,Dhopadaha,431,1.0,exact normalised name,29751.0,7656.0,Pabna,Santhia Upazila,Dhopadaha Union,Union,29751,7656,7092
+BGD.5.6.8.4_1,Santhia,Dhulauri,432,1.0,exact normalised name,34878.0,9093.0,Pabna,Santhia Upazila,Dhulauri Union,Union,34878,9093,7093
+BGD.5.6.8.5_1,Santhia,Gaurigram,433,1.0,manual name/parent crosswalk,24724.0,6712.0,Pabna,Santhia Upazila,Gourigram Union,Union,24724,6712,7094
+BGD.5.6.8.6_1,Santhia,Karanja,434,1.0,exact normalised name,41129.0,10188.0,Pabna,Santhia Upazila,Karanja Union,Union,41129,10188,7095
+BGD.5.6.8.7_1,Santhia,Kashinathpur,435,1.0,exact normalised name,54464.0,14237.0,Pabna,Santhia Upazila,Kashinathpur Union,Union,54464,14237,7096
+BGD.5.6.8.8_1,Santhia,Khatu Para,436,1.0,manual name/parent crosswalk,39799.0,10651.0,Pabna,Santhia Upazila,Khetupara Union,Union,39799,10651,7097
+BGD.5.6.8.9_1,Santhia,Nagdemra,437,1.0,exact normalised name,38727.0,9596.0,Pabna,Santhia Upazila,Nagdemra Union,Union,38727,9596,7098
+BGD.5.6.8.10_1,Santhia,Nandanpur,438,1.0,exact normalised name,32591.0,8414.0,Pabna,Santhia Upazila,Nandanpur Union,Union,32591,8414,7099
+BGD.5.6.8.11_1,Santhia,Santhia Paurashava,439,1.0,exact normalised name,41249.0,10692.0,Pabna,Santhia Upazila,Santhia Paurashava,Paurashava,41249,10692,7081
+BGD.5.6.9.1_1,Sujanagar,Ahammedpur,440,1.0,manual name/parent crosswalk,40428.0,10570.0,Pabna,Sujanagar Upazila,Ahammadpur Union,Union,40428,10570,7114
+BGD.5.6.9.2_1,Sujanagar,Dulai,441,1.0,exact normalised name,27594.0,7157.0,Pabna,Sujanagar Upazila,Dulai Union,Union,27594,7157,7116
+BGD.5.6.9.3_1,Sujanagar,Hatkhali,442,1.0,exact normalised name,19873.0,4921.0,Pabna,Sujanagar Upazila,Hatkhali Union,Union,19873,4921,7117
+BGD.5.6.9.4_1,Sujanagar,Manikhat,443,1.0,exact normalised name,32823.0,8276.0,Pabna,Sujanagar Upazila,Manikhat Union,Union,32823,8276,7118
+BGD.5.6.9.5_1,Sujanagar,Nazirganj,444,1.0,exact normalised name,25094.0,6403.0,Pabna,Sujanagar Upazila,Nazirganj Union,Union,25094,6403,7119
+BGD.5.6.9.6_1,Sujanagar,Raninagar,445,1.0,exact normalised name,19778.0,5056.0,Pabna,Sujanagar Upazila,Raninagar Union,Union,19778,5056,7120
+BGD.5.6.9.7_1,Sujanagar,Sagarkandi,446,1.0,exact normalised name,35768.0,8951.0,Pabna,Sujanagar Upazila,Sagarkandi Union,Union,35768,8951,7130
+BGD.5.6.9.8_1,Sujanagar,Satbaria,447,1.0,exact normalised name,29739.0,7519.0,Pabna,Sujanagar Upazila,Satbaria Union,Union,29739,7519,7131
+BGD.5.6.9.9_1,Sujanagar,Sujanagar,448,1.0,manual name/parent crosswalk,22003.0,5450.0,Pabna,Sujanagar Upazila,Bhayna Union,Union,22003,5450,7115
+BGD.5.6.9.10_1,Sujanagar,Sujanagar Paurashava,449,1.0,exact normalised name,29733.0,7391.0,Pabna,Sujanagar Upazila,Sujanagar Paurashava,Paurashava,29733,7391,7104
+BGD.5.6.9.11_1,Sujanagar,Tantibanda,450,1.0,exact normalised name,22743.0,5958.0,Pabna,Sujanagar Upazila,Tantibanda Union,Union,22743,5958,7132
+BGD.5.7.1.1_1,Bagha,Arani,451,1.0,exact normalised name,11263.0,3105.0,Rajshahi,Bagha Upazila,Arani Union,Union,11263,3105,7422
+BGD.5.7.1.2_1,Bagha,Arani Paurashava,452,1.0,exact normalised name,17815.0,4787.0,Rajshahi,Bagha Upazila,Arani Paurashava,Paurashava,17815,4787,7402
+BGD.5.7.1.3_1,Bagha,Bagha Paurashava,453,1.0,exact normalised name,39288.0,10718.0,Rajshahi,Bagha Upazila,Bagha Paurashava,Paurashava,39288,10718,7412
+BGD.5.7.1.4_1,Bagha,Bajubagha,454,1.0,exact normalised name,14314.0,4135.0,Rajshahi,Bagha Upazila,Bajubagha Union,Union,14314,4135,7423
+BGD.5.7.1.5_1,Bagha,Bausa,455,1.0,exact normalised name,30797.0,8641.0,Rajshahi,Bagha Upazila,Bausa Union,Union,30797,8641,7424
+BGD.5.7.1.6_1,Bagha,Gargari,456,1.0,parent polygon absorbs new BBS unit,17695.0,4727.0,Rajshahi,Bagha Upazila,Gargari Union,Union,17695,4727,7426
+BGD.5.7.1.6_1,Bagha,Gargari,456,1.0,parent polygon absorbs new BBS unit,10798.0,2719.0,Rajshahi,Bagha Upazila,Chak Rajapur Union,Union,10798,2719,7425
+BGD.5.7.1.7_1,Bagha,Manigram,457,1.0,exact normalised name,31989.0,8977.0,Rajshahi,Bagha Upazila,Manigram Union,Union,31989,8977,7427
+BGD.5.7.1.8_1,Bagha,Pakuria,458,1.0,exact normalised name,21929.0,5929.0,Rajshahi,Bagha Upazila,Pakuria Union,Union,21929,5929,7428
+BGD.5.7.2.1_1,Baghmara,Auch Para,459,1.0,exact normalised name,28243.0,8062.0,Rajshahi,Bagmara Upazila,Auchpara Union,Union,28243,8062,7463
+BGD.5.7.2.2_1,Baghmara,Bara Bihanali,460,1.0,exact normalised name,13101.0,3749.0,Rajshahi,Bagmara Upazila,Bara Bihanali Union,Union,13101,3749,7464
+BGD.5.7.2.3_1,Baghmara,Basu Para,461,1.0,exact normalised name,28873.0,8242.0,Rajshahi,Bagmara Upazila,Basupara Union,Union,28873,8242,7465
+BGD.5.7.2.4_1,Baghmara,Bhabanigonj Paurashava,462,1.0,exact normalised name,20050.0,5599.0,Rajshahi,Bagmara Upazila,Bhabaniganj Paurashava,Paurashava,20050,5599,7443
+BGD.5.7.2.5_1,Baghmara,Dwippur,463,1.0,exact normalised name,10573.0,2974.0,Rajshahi,Bagmara Upazila,Dwippur Union,Union,10573,2974,7466
+BGD.5.7.2.6_1,Baghmara,Ganipur,464,1.0,exact normalised name,39466.0,10923.0,Rajshahi,Bagmara Upazila,Ganipur Union,Union,39466,10923,7467
+BGD.5.7.2.7_1,Baghmara,Goalkandi,465,1.0,exact normalised name,25804.0,7308.0,Rajshahi,Bagmara Upazila,Goalkandi Union,Union,25804,7308,7468
+BGD.5.7.2.8_1,Baghmara,Gobinda Para,466,1.0,exact normalised name,23714.0,6901.0,Rajshahi,Bagmara Upazila,Gobindapara Union,Union,23714,6901,7469
+BGD.5.7.2.9_1,Baghmara,Hamir Kutsha,467,1.0,exact normalised name,19467.0,5680.0,Rajshahi,Bagmara Upazila,Hamir Kutsa Union,Union,19467,5680,7470
+BGD.5.7.2.10_1,Baghmara,Jhikra,468,1.0,exact normalised name,22814.0,6619.0,Rajshahi,Bagmara Upazila,Jhikra Union,Union,22814,6619,7471
+BGD.5.7.2.11_1,Baghmara,Jogi Para,469,1.0,exact normalised name,25104.0,7194.0,Rajshahi,Bagmara Upazila,Jogipara Union,Union,25104,7194,7472
+BGD.5.7.2.12_1,Baghmara,Kachhari Kayali Para,470,1.0,manual name/parent crosswalk,7858.0,2206.0,Rajshahi,Bagmara Upazila,Kachari Koalipara Union,Union,7858,2206,7473
+BGD.5.7.2.13_1,Baghmara,Maria,471,1.0,exact normalised name,20183.0,5799.0,Rajshahi,Bagmara Upazila,Maria Union,Union,20183,5799,7474
+BGD.5.7.2.14_1,Baghmara,Nardas,472,1.0,exact normalised name,20878.0,5962.0,Rajshahi,Bagmara Upazila,Nardash Union,Union,20878,5962,7475
+BGD.5.7.2.15_1,Baghmara,Sonadanga,473,1.0,exact normalised name,7838.0,2326.0,Rajshahi,Bagmara Upazila,Sonadanga Union,Union,7838,2326,7476
+BGD.5.7.2.16_1,Baghmara,Sreepur,474,1.0,exact normalised name,12598.0,3495.0,Rajshahi,Bagmara Upazila,Sreepur Union,Union,12598,3495,7477
+BGD.5.7.2.17_1,Baghmara,Subhadanga,475,1.0,exact normalised name,27500.0,7918.0,Rajshahi,Bagmara Upazila,Subhadanga Union,Union,27500,7918,7478
+BGD.5.7.2.18_1,Baghmara,Tahirpur Paurashava,476,1.0,manual name/parent crosswalk,19906.0,5390.0,Rajshahi,Bagmara Upazila,Taherpur Paurashava,Paurashava,19906,5390,7453
+BGD.5.7.3.1_1,Boalia,Ward No-08,477,1.0,ward number,10453.0,2529.0,Rajshahi,Rajpara Thana,Ward No. 08,Ward,10453,2529,7394
+BGD.5.7.3.2_1,Boalia,Ward No-09,478,1.0,ward number,14541.0,3020.0,Rajshahi,Boalia Thana,Ward No. 09,Ward,14541,3020,7351
+BGD.5.7.3.3_1,Boalia,Ward No-10 (part),479,0.3091013850009685,ward 10 total split by area of the two GIS parts,3517.2646599260206,759.1530015623787,Rajshahi,Boalia Thana,Ward No. 10,Ward,11379,2456,7352
+BGD.5.7.3.4_1,Boalia,Ward No-11,480,1.0,ward number,13739.0,2649.0,Rajshahi,Boalia Thana,Ward No. 11,Ward,13739,2649,7353
+BGD.5.7.3.5_1,Boalia,Ward No-12,481,1.0,ward number,13651.0,2601.0,Rajshahi,Boalia Thana,Ward No. 12,Ward,13651,2601,7354
+BGD.5.7.3.6_1,Boalia,Ward No-13,482,1.0,ward number,10188.0,2547.0,Rajshahi,Boalia Thana,Ward No. 13,Ward,10188,2547,7355
+BGD.5.7.3.7_1,Boalia,Ward No-14,483,1.0,ward (parts summed),17690.0,4687.0,Rajshahi,Rajpara Thana,Ward No. 14 (Part),Ward,17690,4687,7395
+BGD.5.7.3.7_1,Boalia,Ward No-14,483,1.0,ward (parts summed),14255.0,3619.0,Rajshahi,Boalia Thana,Ward No. 14 (Part),Ward,14255,3619,7356
+BGD.5.7.3.8_1,Boalia,Ward No-15,484,1.0,ward (parts summed),486.0,83.0,Rajshahi,Chandrima Thana,Ward No. 15 (Part),Ward,486,83,7368
+BGD.5.7.3.8_1,Boalia,Ward No-15,484,1.0,ward (parts summed),15839.0,4151.0,Rajshahi,Boalia Thana,Ward No. 15 (Part),Ward,15839,4151,7357
+BGD.5.7.3.9_1,Boalia,Ward No-16,485,1.0,ward number,22983.0,5640.0,Rajshahi,Boalia Thana,Ward No. 16,Ward,22983,5640,7358
+BGD.5.7.3.10_1,Boalia,Ward No-18 (part),486,0.08363306481282282,ward 18 total split by area of the two GIS parts,604.7506916615217,158.90282314436334,Rajshahi,Shah Makhdum Thana,Ward No. 18 (Part),Ward,7231,1900,7398
+BGD.5.7.3.10_1,Boalia,Ward No-18 (part),486,0.08363306481282282,ward 18 total split by area of the two GIS parts,592.7911633932881,153.38304086671704,Rajshahi,Chandrima Thana,Ward No. 18 (Part),Ward,7088,1834,7369
+BGD.5.7.3.10_1,Boalia,Ward No-18 (part),486,0.08363306481282282,ward 18 total split by area of the two GIS parts,322.9072632423089,87.14565353496137,Rajshahi,Boalia Thana,Ward No. 18 (Part),Ward,3861,1042,7359
+BGD.5.7.3.11_1,Boalia,Ward No-19,487,1.0,ward number,28881.0,7412.0,Rajshahi,Chandrima Thana,Ward No. 19,Ward,28881,7412,7370
+BGD.5.7.3.12_1,Boalia,Ward No-20,488,1.0,ward number,9099.0,2289.0,Rajshahi,Boalia Thana,Ward No. 20,Ward,9099,2289,7360
+BGD.5.7.3.13_1,Boalia,Ward No-21,489,1.0,ward number,10357.0,2779.0,Rajshahi,Boalia Thana,Ward No. 21,Ward,10357,2779,7361
+BGD.5.7.3.14_1,Boalia,Ward No-22,490,1.0,ward number,9633.0,2500.0,Rajshahi,Boalia Thana,Ward No. 22,Ward,9633,2500,7362
+BGD.5.7.3.15_1,Boalia,Ward No-23,491,1.0,ward number,9963.0,2583.0,Rajshahi,Boalia Thana,Ward No. 23,Ward,9963,2583,7363
+BGD.5.7.3.16_1,Boalia,Ward No-24,492,1.0,ward number,16359.0,4369.0,Rajshahi,Boalia Thana,Ward No. 24,Ward,16359,4369,7364
+BGD.5.7.3.17_1,Boalia,Ward No-25,493,1.0,ward number,14125.0,3464.0,Rajshahi,Boalia Thana,Ward No. 25,Ward,14125,3464,7365
+BGD.5.7.3.18_1,Boalia,Ward No-26,494,1.0,ward number,26501.0,6557.0,Rajshahi,Chandrima Thana,Ward No. 26,Ward,26501,6557,7371
+BGD.5.7.3.19_1,Boalia,Ward No-27,495,1.0,ward number,23495.0,5827.0,Rajshahi,Boalia Thana,Ward No. 27,Ward,23495,5827,7366
+BGD.5.7.4.1_1,Charghat,Bhaya Lakshmipur,496,1.0,manual name/parent crosswalk,30278.0,8525.0,Rajshahi,Charghat Upazila,Bhaya Lakkhipur Union,Union,30278,8525,7503
+BGD.5.7.4.2_1,Charghat,Charghat,497,1.0,exact normalised name,22169.0,6077.0,Rajshahi,Charghat Upazila,Charghat Union,Union,22169,6077,7504
+BGD.5.7.4.3_1,Charghat,Charghat Paurashava,498,1.0,exact normalised name,40553.0,10708.0,Rajshahi,Charghat Upazila,Charghat Paurashava,Paurashava,40553,10708,7493
+BGD.5.7.4.4_1,Charghat,Nimpara,499,1.0,exact normalised name,38936.0,10599.0,Rajshahi,Charghat Upazila,Nimpara Union,Union,38936,10599,7505
+BGD.5.7.4.5_1,Charghat,Salua,500,1.0,exact normalised name,33671.0,9273.0,Rajshahi,Charghat Upazila,Shalua Union,Union,33671,9273,7507
+BGD.5.7.4.6_1,Charghat,Sardah,501,1.0,exact normalised name,21236.0,5914.0,Rajshahi,Charghat Upazila,Sardah Union,Union,21236,5914,7506
+BGD.5.7.4.7_1,Charghat,Yusufpur,502,1.0,exact normalised name,38002.0,10011.0,Rajshahi,Charghat Upazila,Yusufpur Union,Union,38002,10011,7508
+BGD.5.7.5.1_1,Durgapur,Deluabari,503,1.0,exact normalised name,25646.0,7374.0,Rajshahi,Durgapur Upazila,Deluabari Union,Union,25646,7374,7522
+BGD.5.7.5.2_1,Durgapur,Dharmapur (Pananagar),504,1.0,manual name/parent crosswalk,18044.0,5307.0,Rajshahi,Durgapur Upazila,Pananagar Union,Union,18044,5307,7528
+BGD.5.7.5.3_1,Durgapur,Durgapur Paurashava,505,1.0,exact normalised name,29187.0,8161.0,Rajshahi,Durgapur Upazila,Durgapur Paurashava,Paurashava,29187,8161,7512
+BGD.5.7.5.4_1,Durgapur,Jhaluka,506,1.0,exact normalised name,25538.0,7268.0,Rajshahi,Durgapur Upazila,Jhaluka Union,Union,25538,7268,7523
+BGD.5.7.5.5_1,Durgapur,Joynagar,507,1.0,exact normalised name,29721.0,8541.0,Rajshahi,Durgapur Upazila,Joynagar Union,Union,29721,8541,7524
+BGD.5.7.5.6_1,Durgapur,Kismat Gankair,508,1.0,exact normalised name,22197.0,6334.0,Rajshahi,Durgapur Upazila,Kishmat Gankair Union,Union,22197,6334,7525
+BGD.5.7.5.7_1,Durgapur,Maria,509,1.0,exact normalised name,17330.0,4930.0,Rajshahi,Durgapur Upazila,Maria Union,Union,17330,4930,7526
+BGD.5.7.5.8_1,Durgapur,Noapara,510,1.0,exact normalised name,30050.0,8418.0,Rajshahi,Durgapur Upazila,Naopara Union,Union,30050,8418,7527
+BGD.5.7.6.1_1,Godagari,Basudebpur,511,1.0,exact normalised name,26710.0,6531.0,Rajshahi,Godagari Upazila,Basudebpur Union,Union,26710,6531,7563
+BGD.5.7.6.2_1,Godagari,Char Ashariadaha,512,1.0,exact normalised name,22125.0,4896.0,Rajshahi,Godagari Upazila,Char Ashariadaha Union,Union,22125,4896,7564
+BGD.5.7.6.3_1,Godagari,Deopara,513,1.0,exact normalised name,42455.0,10872.0,Rajshahi,Godagari Upazila,Deopara Union,Union,42455,10872,7565
+BGD.5.7.6.4_1,Godagari,Godagari,514,1.0,exact normalised name,29114.0,6816.0,Rajshahi,Godagari Upazila,Godagari Union,Union,29114,6816,7566
+BGD.5.7.6.5_1,Godagari,Godagari Paurashava,515,1.0,exact normalised name,48629.0,11071.0,Rajshahi,Godagari Upazila,Godagari Paurashava,Paurashava,48629,11071,7543
+BGD.5.7.6.6_1,Godagari,Gogram,516,1.0,exact normalised name,33967.0,8310.0,Rajshahi,Godagari Upazila,Gogram Union,Union,33967,8310,7567
+BGD.5.7.6.7_1,Godagari,Kakanhat Paurashava,517,1.0,exact normalised name,19150.0,5034.0,Rajshahi,Godagari Upazila,Kakanhat Paurashava,Paurashava,19150,5034,7553
+BGD.5.7.6.8_1,Godagari,Matikata,518,1.0,exact normalised name,50284.0,12322.0,Rajshahi,Godagari Upazila,Matikata Union,Union,50284,12322,7568
+BGD.5.7.6.9_1,Godagari,Mohanpur,519,1.0,exact normalised name,44339.0,11258.0,Rajshahi,Godagari Upazila,Mohanpur Union,Union,44339,11258,7569
+BGD.5.7.6.10_1,Godagari,Pakri,520,1.0,exact normalised name,29955.0,7817.0,Rajshahi,Godagari Upazila,Pakri Union,Union,29955,7817,7570
+BGD.5.7.6.11_1,Godagari,Rishikul,521,1.0,exact normalised name,29658.0,7827.0,Rajshahi,Godagari Upazila,Rishikul Union,Union,29658,7827,7571
+BGD.5.7.7.1_1,Matihar,Ward No-28,522,1.0,ward number,28360.0,6911.0,Rajshahi,Matihar Thana,Ward No. 28,Ward,28360,6911,7376
+BGD.5.7.7.2_1,Matihar,Ward No-29,523,1.0,ward number,17182.0,4104.0,Rajshahi,Matihar Thana,Ward No. 29,Ward,17182,4104,7377
+BGD.5.7.7.3_1,Matihar,Ward No-30,524,1.0,ward number,32031.0,5206.0,Rajshahi,Matihar Thana,Ward No. 30,Ward,32031,5206,7378
+BGD.5.7.8.1_1,Mohanpur,Bakshimail,525,1.0,exact normalised name,28693.0,8091.0,Rajshahi,Mohanpur Upazila,Bakshimail Union,Union,28693,8091,7595
+BGD.5.7.8.2_1,Mohanpur,Dhurail,526,1.0,exact normalised name,29436.0,8250.0,Rajshahi,Mohanpur Upazila,Dhurail Union,Union,29436,8250,7596
+BGD.5.7.8.3_1,Mohanpur,Ghasigram,527,1.0,exact normalised name,22905.0,6568.0,Rajshahi,Mohanpur Upazila,Ghasigram Union,Union,22905,6568,7597
+BGD.5.7.8.4_1,Mohanpur,Jahanabad,528,1.0,exact normalised name,30802.0,8618.0,Rajshahi,Mohanpur Upazila,Jahanabad Union,Union,30802,8618,7598
+BGD.5.7.8.5_1,Mohanpur,Kesharhat Paurashava,529,1.0,exact normalised name,22539.0,6279.0,Rajshahi,Mohanpur Upazila,Kesharhat Paurashava,Paurashava,22539,6279,7575
+BGD.5.7.8.6_1,Mohanpur,Maugachhi,530,1.0,manual name/parent crosswalk,38670.0,10945.0,Rajshahi,Mohanpur Upazila,Mougachhi Union,Union,38670,10945,7599
+BGD.5.7.8.7_1,Mohanpur,Royghati,531,1.0,exact normalised name,13859.0,3940.0,Rajshahi,Mohanpur Upazila,Rayghati Union,Union,13859,3940,7600
+BGD.5.7.9.1_1,Paba,Baragachhi,532,1.0,exact normalised name,44403.0,12081.0,Rajshahi,Paba Upazila,Baragachhii Union,Union,44403,12081,7624
+BGD.5.7.9.2_1,Paba,Damkur,533,1.0,manual name/parent crosswalk,25011.0,6477.0,Rajshahi,Paba Upazila,Damkura Union,Union,25011,6477,7625
+BGD.5.7.9.3_1,Paba,Darshan Para,534,1.0,exact normalised name,14425.0,4022.0,Rajshahi,Paba Upazila,Darshanpara Union,Union,14425,4022,7626
+BGD.5.7.9.4_1,Paba,Haragram,535,1.0,exact normalised name,48930.0,12025.0,Rajshahi,Paba Upazila,Haragram Union,Union,48930,12025,7627
+BGD.5.7.9.5_1,Paba,Harian,536,1.0,exact normalised name,24470.0,6575.0,Rajshahi,Paba Upazila,Harian Union,Union,24470,6575,7628
+BGD.5.7.9.6_1,Paba,Haripur,537,1.0,exact normalised name,32132.0,7890.0,Rajshahi,Paba Upazila,Haripur Union,Union,32132,7890,7629
+BGD.5.7.9.7_1,Paba,Hujuri Para,538,1.0,exact normalised name,30065.0,8057.0,Rajshahi,Paba Upazila,Hujuripara Union,Union,30065,8057,7630
+BGD.5.7.9.8_1,Paba,Katakhali Paurashava,539,1.0,exact normalised name,35018.0,9010.0,Rajshahi,Paba Upazila,Katakhali Paurashava,Paurashava,35018,9010,7604
+BGD.5.7.9.9_1,Paba,Noahata Paurashava,540,1.0,exact normalised name,66523.0,18106.0,Rajshahi,Paba Upazila,Naohata Paurashava,Paurashava,66523,18106,7614
+BGD.5.7.9.10_1,Paba,Parila,541,1.0,exact normalised name,47912.0,12971.0,Rajshahi,Paba Upazila,Parila Union,Union,47912,12971,7631
+BGD.5.7.10.1_1,Puthia,Baneshwar,542,1.0,exact normalised name,39643.0,10889.0,Rajshahi,Puthia Upazila,Baneshwar Union,Union,39643,10889,7656
+BGD.5.7.10.2_1,Puthia,Belpukuria,543,1.0,exact normalised name,41464.0,11266.0,Rajshahi,Puthia Upazila,Belpukuria Union,Union,41464,11266,7657
+BGD.5.7.10.3_1,Puthia,Bhalukgachhi,544,1.0,exact normalised name,34620.0,9953.0,Rajshahi,Puthia Upazila,Bhalukgachhi Union,Union,34620,9953,7658
+BGD.5.7.10.4_1,Puthia,Jeopara,545,1.0,manual name/parent crosswalk,32048.0,8969.0,Rajshahi,Puthia Upazila,Jiupara Union,Union,32048,8969,7659
+BGD.5.7.10.5_1,Puthia,Puthia,546,1.0,exact normalised name,16143.0,4550.0,Rajshahi,Puthia Upazila,Puthia Union,Union,16143,4550,7660
+BGD.5.7.10.6_1,Puthia,Puthia Paurashava,547,1.0,exact normalised name,21516.0,5859.0,Rajshahi,Puthia Upazila,Puthia Paurashava,Paurashava,21516,5859,7646
+BGD.5.7.10.7_1,Puthia,Silmaria,548,1.0,exact normalised name,38709.0,11002.0,Rajshahi,Puthia Upazila,ShilMaria Union,Union,38709,11002,7661
+BGD.5.7.11.1_1,Rajpara,Ward No-01,549,1.0,ward number,19328.0,4891.0,Rajshahi,Kashiadanga Thana,Ward No. 01,Ward,19328,4891,7373
+BGD.5.7.11.1_1,Rajpara,Ward No-01,549,1.0,ward 2 has no GIS polygon; absorbed by GIS ward 01 (both Kashiadanga Thana),24510.0,6178.0,Rajshahi,Kashiadanga Thana,Ward No. 02,Ward,24510,6178,7374
+BGD.5.7.11.2_1,Rajpara,Ward No-03,550,0.5693591667165551,ward 4 has no GIS polygon; split by area between adjoining GIS wards 03 and 05,7139.194591458884,1866.3593484968676,Rajshahi,Rajpara Thana,Ward No. 04,Ward,12539,3278,7381
+BGD.5.7.11.2_1,Rajpara,Ward No-03,550,1.0,ward number,26413.0,6992.0,Rajshahi,Rajpara Thana,Ward No. 03,Ward,26413,6992,7380
+BGD.5.7.11.3_1,Rajpara,Ward No-05,551,0.4306408332834449,ward 4 has no GIS polygon; split by area between adjoining GIS wards 03 and 05,5399.805408541115,1411.6406515031324,Rajshahi,Rajpara Thana,Ward No. 04,Ward,12539,3278,7381
+BGD.5.7.11.3_1,Rajpara,Ward No-05,551,1.0,ward number,17322.0,4569.0,Rajshahi,Rajpara Thana,Ward No. 05,Ward,17322,4569,7382
+BGD.5.7.11.4_1,Rajpara,Ward No-06,552,1.0,ward number,17114.0,4309.0,Rajshahi,Rajpara Thana,Ward No. 06,Ward,17114,4309,7383
+BGD.5.7.11.5_1,Rajpara,Ward No-07,553,1.0,ward number,15247.0,2876.0,Rajshahi,Rajpara Thana,Ward No. 07,Ward,15247,2876,7393
+BGD.5.7.11.6_1,Rajpara,Ward No-10 (part),554,0.6908986149990315,ward 10 total split by area of the two GIS parts,7861.735340073979,1696.8469984376213,Rajshahi,Boalia Thana,Ward No. 10,Ward,11379,2456,7352
+BGD.5.7.12.1_1,Shah Makhdum,Ward No-17,555,1.0,ward number,31445.0,8035.0,Rajshahi,Shah Makhdum Thana,Ward No. 17,Ward,31445,8035,7397
+BGD.5.7.12.2_1,Shah Makhdum,Ward No-18 (part),556,0.9163669351871772,ward 18 total split by area of the two GIS parts,3538.092736757691,954.8543464650386,Rajshahi,Boalia Thana,Ward No. 18 (Part),Ward,3861,1042,7359
+BGD.5.7.12.2_1,Shah Makhdum,Ward No-18 (part),556,0.9163669351871772,ward 18 total split by area of the two GIS parts,6626.249308338478,1741.0971768556367,Rajshahi,Shah Makhdum Thana,Ward No. 18 (Part),Ward,7231,1900,7398
+BGD.5.7.12.2_1,Shah Makhdum,Ward No-18 (part),556,0.9163669351871772,ward 18 total split by area of the two GIS parts,6495.208836606712,1680.616959133283,Rajshahi,Chandrima Thana,Ward No. 18 (Part),Ward,7088,1834,7369
+BGD.5.7.13.1_1,Tanore,Badhair,557,1.0,exact normalised name,21493.0,5435.0,Rajshahi,Tanore Upazila,Badhair Union,Union,21493,5435,7695
+BGD.5.7.13.2_1,Tanore,Chanduria,558,1.0,exact normalised name,12971.0,3794.0,Rajshahi,Tanore Upazila,Chanduria Union,Union,12971,3794,7696
+BGD.5.7.13.3_1,Tanore,Kalma,559,1.0,exact normalised name,34852.0,10102.0,Rajshahi,Tanore Upazila,Kalma Union,Union,34852,10102,7697
+BGD.5.7.13.4_1,Tanore,Kamargaon,560,1.0,exact normalised name,28277.0,8006.0,Rajshahi,Tanore Upazila,Kamargaon Union,Union,28277,8006,7698
+BGD.5.7.13.5_1,Tanore,Mundumala Paurashava,561,1.0,exact normalised name,25863.0,6425.0,Rajshahi,Tanore Upazila,Mundumala Paurashava,Paurashava,25863,6425,7665
+BGD.5.7.13.6_1,Tanore,Pachandar,562,1.0,exact normalised name,30309.0,8548.0,Rajshahi,Tanore Upazila,Pachandar Union,Union,30309,8548,7699
+BGD.5.7.13.7_1,Tanore,Saranjai,563,1.0,exact normalised name,11178.0,3157.0,Rajshahi,Tanore Upazila,Saranjai Union,Union,11178,3157,7700
+BGD.5.7.13.8_1,Tanore,Talanda,564,1.0,exact normalised name,12596.0,3457.0,Rajshahi,Tanore Upazila,Talanda Union,Union,12596,3457,7701
+BGD.5.7.13.9_1,Tanore,Tanore Paurashava,565,1.0,exact normalised name,35444.0,9762.0,Rajshahi,Tanore Upazila,Tanore Paurashava,Paurashava,35444,9762,7675
+BGD.5.8.1.1_1,Belkuchi,Bara Dhul,566,1.0,exact normalised name,24199.0,6207.0,Sirajganj,Belkuchi Upazila,Baradhul Union,Union,24199,6207,6796
+BGD.5.8.1.2_1,Belkuchi,Belkuchi,567,1.0,exact normalised name,24249.0,4637.0,Sirajganj,Belkuchi Upazila,Belkuchi Union,Union,24249,4637,6797
+BGD.5.8.1.3_1,Belkuchi,Belkuchi Paurashava,568,1.0,exact normalised name,80182.0,19454.0,Sirajganj,Belkuchi Upazila,Belkuchi Paurashava,Paurashava,80182,19454,6786
+BGD.5.8.1.4_1,Belkuchi,Bhangabari,569,1.0,exact normalised name,62740.0,14820.0,Sirajganj,Belkuchi Upazila,Bhangabari Union,Union,62740,14820,6798
+BGD.5.8.1.5_1,Belkuchi,Daulatpur,570,1.0,exact normalised name,94955.0,22736.0,Sirajganj,Belkuchi Upazila,Daulatpur Union,Union,94955,22736,6799
+BGD.5.8.1.6_1,Belkuchi,Dhukaria Bera,571,1.0,exact normalised name,62574.0,15620.0,Sirajganj,Belkuchi Upazila,Dhukaria Bera Union,Union,62574,15620,6800
+BGD.5.8.1.7_1,Belkuchi,Rajapur,572,1.0,exact normalised name,52273.0,12636.0,Sirajganj,Belkuchi Upazila,Rajapur Union,Union,52273,12636,6801
+BGD.5.8.2.1_1,Chauhali,Bagutia,573,1.0,exact normalised name,18753.0,4616.0,Sirajganj,Chouhali Upazila,Baghutia Union,Union,18753,4616,6805
+BGD.5.8.2.2_1,Chauhali,Gharjan,574,1.0,exact normalised name,15358.0,3747.0,Sirajganj,Chouhali Upazila,Ghorjan Union,Union,15358,3747,6806
+BGD.5.8.2.3_1,Chauhali,Khas Kaulia,575,1.0,exact normalised name,18937.0,5016.0,Sirajganj,Chouhali Upazila,Khas Kaulia Union,Union,18937,5016,6807
+BGD.5.8.2.4_1,Chauhali,Khas Pukuria,576,1.0,exact normalised name,12877.0,3166.0,Sirajganj,Chouhali Upazila,Khas Pukhuria Union,Union,12877,3166,6808
+BGD.5.8.2.5_1,Chauhali,Omarpur,577,1.0,manual name/parent crosswalk,29141.0,7339.0,Sirajganj,Chouhali Upazila,Umarpur Union,Union,29141,7339,6811
+BGD.5.8.2.6_1,Chauhali,Sadia Chandpur,578,1.0,exact normalised name,25349.0,6125.0,Sirajganj,Chouhali Upazila,Sadia Chandpur Union,Union,25349,6125,6809
+BGD.5.8.2.7_1,Chauhali,Sthal,579,1.0,exact normalised name,17646.0,4440.0,Sirajganj,Chouhali Upazila,Sthal Union,Union,17646,4440,6810
+BGD.5.8.3.1_1,Kamarkhanda,Bhadraghat,580,1.0,exact normalised name,33176.0,8516.0,Sirajganj,Kamarkhanda Upazila,Bhadraghat Union,Union,33176,8516,6815
+BGD.5.8.3.2_1,Kamarkhanda,Jamtail,581,1.0,exact normalised name,42956.0,11025.0,Sirajganj,Kamarkhanda Upazila,Jamtail Union,Union,42956,11025,6816
+BGD.5.8.3.3_1,Kamarkhanda,Jhawail,582,1.0,manual name/parent crosswalk,42059.0,10455.0,Sirajganj,Kamarkhanda Upazila,Jhaail Union,Union,42059,10455,6817
+BGD.5.8.3.4_1,Kamarkhanda,Roy Daulatpur,583,1.0,exact normalised name,36195.0,8667.0,Sirajganj,Kamarkhanda Upazila,Ray Daulatpur Union,Union,36195,8667,6818
+BGD.5.8.4.1_1,Kazipur,Chalitadanga,584,1.0,exact normalised name,36408.0,9949.0,Sirajganj,Kazipur Upazila,Chalitadanga Union,Union,36408,9949,6832
+BGD.5.8.4.2_1,Kazipur,Char Girish,585,1.0,exact normalised name,21613.0,5820.0,Sirajganj,Kazipur Upazila,Char Girish Union,Union,21613,5820,6833
+BGD.5.8.4.3_1,Kazipur,Gandail,586,1.0,exact normalised name,28978.0,7790.0,Sirajganj,Kazipur Upazila,Gandhail Union,Union,28978,7790,6834
+BGD.5.8.4.4_1,Kazipur,Kazipur,587,1.0,exact normalised name,18006.0,5275.0,Sirajganj,Kazipur Upazila,Kazipur Union,Union,18006,5275,6843
+BGD.5.8.4.5_1,Kazipur,Kazipur Paurashava,588,1.0,exact normalised name,13358.0,3582.0,Sirajganj,Kazipur Upazila,Kazipur Paurashava,Paurashava,13358,3582,6822
+BGD.5.8.4.6_1,Kazipur,Khas Rajbari,589,1.0,exact normalised name,12503.0,3931.0,Sirajganj,Kazipur Upazila,Khas Rajbari Union,Union,12503,3931,6844
+BGD.5.8.4.7_1,Kazipur,Maijbari,590,1.0,exact normalised name,24528.0,6830.0,Sirajganj,Kazipur Upazila,Maijbari Union,Union,24528,6830,6845
+BGD.5.8.4.8_1,Kazipur,Mansur Nagar,591,1.0,exact normalised name,24008.0,6102.0,Sirajganj,Kazipur Upazila,Mansurnagar Union,Union,24008,6102,6846
+BGD.5.8.4.9_1,Kazipur,Natuar Para,592,1.0,exact normalised name,18297.0,4441.0,Sirajganj,Kazipur Upazila,Natuarpara Union,Union,18297,4441,6847
+BGD.5.8.4.10_1,Kazipur,Nishchintapur,593,1.0,exact normalised name,16425.0,3956.0,Sirajganj,Kazipur Upazila,Nishchintapur Union,Union,16425,3956,6848
+BGD.5.8.4.11_1,Kazipur,Sonamukhi,594,1.0,exact normalised name,41666.0,10711.0,Sirajganj,Kazipur Upazila,Sonamukhi Union,Union,41666,10711,6850
+BGD.5.8.4.12_1,Kazipur,Subhagachha,595,1.0,exact normalised name,10499.0,2706.0,Sirajganj,Kazipur Upazila,Shubhagachha Union,Union,10499,2706,6849
+BGD.5.8.4.13_1,Kazipur,Tekani,596,1.0,exact normalised name,15153.0,3752.0,Sirajganj,Kazipur Upazila,Tekani Union,Union,15153,3752,6851
+BGD.5.8.5.1_1,Royganj,Brahmagachha,597,1.0,exact normalised name,44092.0,11393.0,Sirajganj,Rayganj Upazila,Brahmagachha Union,Union,44092,11393,6865
+BGD.5.8.5.2_1,Royganj,Chandaikona,598,1.0,exact normalised name,47304.0,12346.0,Sirajganj,Rayganj Upazila,Chandaikona Union,Union,47304,12346,6866
+BGD.5.8.5.3_1,Royganj,Dhamainagar,599,1.0,exact normalised name,22393.0,5880.0,Sirajganj,Rayganj Upazila,Dhamainagar Union,Union,22393,5880,6867
+BGD.5.8.5.4_1,Royganj,Dhangara,600,1.0,exact normalised name,31133.0,8054.0,Sirajganj,Rayganj Upazila,Dhangara Union,Union,31133,8054,6868
+BGD.5.8.5.5_1,Royganj,Dhubil,601,1.0,exact normalised name,29890.0,7947.0,Sirajganj,Rayganj Upazila,Dhubil Union,Union,29890,7947,6869
+BGD.5.8.5.6_1,Royganj,Ghurka,602,1.0,exact normalised name,43856.0,11404.0,Sirajganj,Rayganj Upazila,Ghurka Union,Union,43856,11404,6870
+BGD.5.8.5.7_1,Royganj,Nalka,603,1.0,exact normalised name,44119.0,11268.0,Sirajganj,Rayganj Upazila,Nalka Union,Union,44119,11268,6871
+BGD.5.8.5.8_1,Royganj,Pangashi,604,1.0,exact normalised name,41686.0,10581.0,Sirajganj,Rayganj Upazila,Pangasi Union,Union,41686,10581,6872
+BGD.5.8.5.9_1,Royganj,Royganj Paurashava,605,1.0,exact normalised name,17948.0,4663.0,Sirajganj,Rayganj Upazila,Rayganj Paurashava,Paurashava,17948,4663,6855
+BGD.5.8.5.10_1,Royganj,Sonakhara,606,1.0,exact normalised name,25769.0,6717.0,Sirajganj,Rayganj Upazila,Sonakhara Union,Union,25769,6717,6873
+BGD.5.8.6.1_1,Shahjadpur,Beltail,607,1.0,exact normalised name,43892.0,10455.0,Sirajganj,Shahjadpur Upazila,Beltail Union,Union,43892,10455,6887
+BGD.5.8.6.2_1,Shahjadpur,Gala,608,1.0,exact normalised name,41064.0,10128.0,Sirajganj,Shahjadpur Upazila,Gala Union,Union,41064,10128,6888
+BGD.5.8.6.3_1,Shahjadpur,Garadaha,609,1.0,exact normalised name,32949.0,8364.0,Sirajganj,Shahjadpur Upazila,Garadaha Union,Union,32949,8364,6889
+BGD.5.8.6.4_1,Shahjadpur,Habibulla Nagar,610,1.0,manual name/parent crosswalk,36969.0,9011.0,Sirajganj,Shahjadpur Upazila,Habibullahnagar Union,Union,36969,9011,6890
+BGD.5.8.6.5_1,Shahjadpur,Jalalpur,611,1.0,exact normalised name,22021.0,5212.0,Sirajganj,Shahjadpur Upazila,Jalalpur Union,Union,22021,5212,6891
+BGD.5.8.6.6_1,Shahjadpur,Kaijuri,612,1.0,exact normalised name,42433.0,11277.0,Sirajganj,Shahjadpur Upazila,Kaijuri Union,Union,42433,11277,6892
+BGD.5.8.6.7_1,Shahjadpur,Kayempur,613,1.0,exact normalised name,46003.0,11270.0,Sirajganj,Shahjadpur Upazila,Kayempur Union,Union,46003,11270,6893
+BGD.5.8.6.8_1,Shahjadpur,Khukni,614,1.0,exact normalised name,62895.0,14862.0,Sirajganj,Shahjadpur Upazila,Khukni Union,Union,62895,14862,6894
+BGD.5.8.6.9_1,Shahjadpur,Narnia,615,1.0,manual name/parent crosswalk,24096.0,6104.0,Sirajganj,Shahjadpur Upazila,Narina Union,Union,24096,6104,6895
+BGD.5.8.6.10_1,Shahjadpur,Porjana,616,1.0,exact normalised name,68721.0,16779.0,Sirajganj,Shahjadpur Upazila,Porjana Union,Union,68721,16779,6896
+BGD.5.8.6.11_1,Shahjadpur,Potajia,617,1.0,exact normalised name,42450.0,10033.0,Sirajganj,Shahjadpur Upazila,Potajia Union,Union,42450,10033,6897
+BGD.5.8.6.12_1,Shahjadpur,Rupabati,618,1.0,manual name/parent crosswalk,40860.0,9931.0,Sirajganj,Shahjadpur Upazila,Rupbati Union,Union,40860,9931,6898
+BGD.5.8.6.13_1,Shahjadpur,Shahjadpur Paurashava,619,1.0,exact normalised name,76015.0,18812.0,Sirajganj,Shahjadpur Upazila,Shahjadpur Paurashava,Paurashava,76015,18812,6877
+BGD.5.8.6.14_1,Shahjadpur,Sonatani,620,1.0,exact normalised name,21265.0,5291.0,Sirajganj,Shahjadpur Upazila,Sanatani Union,Union,21265,5291,6899
+BGD.5.8.7.1_1,Sirajganj Sadar,Baghbati,621,1.0,exact normalised name,59265.0,14487.0,Sirajganj,Sirajganj Sadar Upazila,Bagbati Union,Union,59265,14487,6926
+BGD.5.8.7.2_1,Sirajganj Sadar,Bahuli,622,1.0,exact normalised name,46313.0,11050.0,Sirajganj,Sirajganj Sadar Upazila,Bahuli Union,Union,46313,11050,6927
+BGD.5.8.7.3_1,Sirajganj Sadar,Chhangachha,623,1.0,exact normalised name,40293.0,10873.0,Sirajganj,Sirajganj Sadar Upazila,Chhongachha Union,Union,40293,10873,6928
+BGD.5.8.7.4_1,Sirajganj Sadar,Kalia Haripur,624,1.0,exact normalised name,61094.0,13623.0,Sirajganj,Sirajganj Sadar Upazila,Kalia Haripur Union,Union,61094,13623,6929
+BGD.5.8.7.5_1,Sirajganj Sadar,Kaoakola,625,1.0,exact normalised name,19829.0,4778.0,Sirajganj,Sirajganj Sadar Upazila,Kaoakola Union,Union,19829,4778,6930
+BGD.5.8.7.6_1,Sirajganj Sadar,Khoksabari,626,1.0,exact normalised name,38196.0,9350.0,Sirajganj,Sirajganj Sadar Upazila,Khoksabari Union,Union,38196,9350,6931
+BGD.5.8.7.7_1,Sirajganj Sadar,Mechhra,627,1.0,exact normalised name,21429.0,5669.0,Sirajganj,Sirajganj Sadar Upazila,Mechhra Union,Union,21429,5669,6932
+BGD.5.8.7.8_1,Sirajganj Sadar,Ratankandi,628,1.0,exact normalised name,49996.0,12954.0,Sirajganj,Sirajganj Sadar Upazila,Ratankandi Union,Union,49996,12954,6933
+BGD.5.8.7.9_1,Sirajganj Sadar,Saidabad,629,1.0,exact normalised name,52178.0,12313.0,Sirajganj,Sirajganj Sadar Upazila,Saidabad Union,Union,52178,12313,6934
+BGD.5.8.7.10_1,Sirajganj Sadar,Shialkul,630,1.0,manual name/parent crosswalk,54786.0,13420.0,Sirajganj,Sirajganj Sadar Upazila,Shialkol Union,Union,54786,13420,6935
+BGD.5.8.7.11_1,Sirajganj Sadar,Sirajganj Paurashava,631,1.0,exact normalised name,188549.0,46911.0,Sirajganj,Sirajganj Sadar Upazila,Sirajganj Paurashava,Paurashava,188549,46911,6910
+BGD.5.8.8.1_1,Tarash,Baruhas,632,1.0,exact normalised name,28775.0,7482.0,Sirajganj,Tarash Upazila,Baruhas Union,Union,28775,7482,6939
+BGD.5.8.8.2_1,Tarash,Deshigram,633,1.0,exact normalised name,22447.0,6158.0,Sirajganj,Tarash Upazila,Deshigram Union,Union,22447,6158,6940
+BGD.5.8.8.3_1,Tarash,Madhainagar,634,1.0,exact normalised name,24863.0,6526.0,Sirajganj,Tarash Upazila,Madhainagar Union,Union,24863,6526,6941
+BGD.5.8.8.4_1,Tarash,Magura Binod,635,1.0,exact normalised name,25560.0,7063.0,Sirajganj,Tarash Upazila,Magura Binod Union,Union,25560,7063,6942
+BGD.5.8.8.5_1,Tarash,Naogaon,636,1.0,exact normalised name,31114.0,8127.0,Sirajganj,Tarash Upazila,Naogaon Union,Union,31114,8127,6943
+BGD.5.8.8.6_1,Tarash,Saguna,637,1.0,exact normalised name,25712.0,7083.0,Sirajganj,Tarash Upazila,Saguna Union,Union,25712,7083,6944
+BGD.5.8.8.7_1,Tarash,Talam,638,1.0,exact normalised name,22826.0,6222.0,Sirajganj,Tarash Upazila,Talam Union,Union,22826,6222,6945
+BGD.5.8.8.8_1,Tarash,Tarash,639,1.0,exact normalised name,30556.0,7922.0,Sirajganj,Tarash Upazila,Tarash Union,Union,30556,7922,6946
+BGD.5.8.9.1_1,Ullah Para,Bangala,640,1.0,exact normalised name,34462.0,8859.0,Sirajganj,Ullapara Upazila,Bangala Union,Union,34462,8859,6960
+BGD.5.8.9.2_1,Ullah Para,Bara Pangashi,641,1.0,exact normalised name,30969.0,7944.0,Sirajganj,Ullapara Upazila,Bara Pangashi Union,Union,30969,7944,6961
+BGD.5.8.9.3_1,Ullah Para,Barahar,642,1.0,exact normalised name,42312.0,10658.0,Sirajganj,Ullapara Upazila,Barahar Union,Union,42312,10658,6962
+BGD.5.8.9.4_1,Ullah Para,Durganagar,643,1.0,parent polygon absorbs new BBS unit,55603.0,13632.0,Sirajganj,Ullapara Upazila,Durganagar Union,Union,55603,13632,6963
+BGD.5.8.9.4_1,Ullah Para,Durganagar,643,1.0,parent polygon absorbs new BBS unit,21139.0,5200.0,Sirajganj,Ullapara Upazila,Kayra Union,Union,21139,5200,6965
+BGD.5.8.9.5_1,Ullah Para,Hatikumrul,644,1.0,exact normalised name,57735.0,14366.0,Sirajganj,Ullapara Upazila,Hatikumrul Union,Union,57735,14366,6964
+BGD.5.8.9.6_1,Ullah Para,Mohanpur,645,1.0,exact normalised name,39706.0,9831.0,Sirajganj,Ullapara Upazila,Mohanpur Union,Union,39706,9831,6973
+BGD.5.8.9.7_1,Ullah Para,Pancha Krushi,646,1.0,manual name/parent crosswalk,45856.0,11658.0,Sirajganj,Ullapara Upazila,Panchakroshi Union,Union,45856,11658,6974
+BGD.5.8.9.8_1,Ullah Para,Purnimaganti,647,1.0,exact normalised name,35990.0,9215.0,Sirajganj,Ullapara Upazila,Purnimaganti Union,Union,35990,9215,6975
+BGD.5.8.9.9_1,Ullah Para,Ramkrishnapur,648,1.0,exact normalised name,32794.0,8516.0,Sirajganj,Ullapara Upazila,Ramkrishnapur Union,Union,32794,8516,6976
+BGD.5.8.9.10_1,Ullah Para,Salanga,649,1.0,exact normalised name,41904.0,10915.0,Sirajganj,Ullapara Upazila,Salanga Union,Union,41904,10915,6977
+BGD.5.8.9.11_1,Ullah Para,Salap,650,1.0,exact normalised name,36095.0,8608.0,Sirajganj,Ullapara Upazila,Salap Union,Union,36095,8608,6978
+BGD.5.8.9.12_1,Ullah Para,Udhunia,651,1.0,exact normalised name,28862.0,7552.0,Sirajganj,Ullapara Upazila,Udhunia Union,Union,28862,7552,6979
+BGD.5.8.9.13_1,Ullah Para,Ullah Para,652,1.0,manual name/parent crosswalk,26896.0,6706.0,Sirajganj,Ullapara Upazila,Ullapara Union,Union,26896,6706,6980
+BGD.5.8.9.14_1,Ullah Para,Ullah Para Paurashava,653,1.0,manual name/parent crosswalk,58718.0,14788.0,Sirajganj,Ullapara Upazila,Ullapara Paurashava,Paurashava,58718,14788,6950

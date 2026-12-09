@@ -1,0 +1,4 @@
+component,n_indicators,KMO,Bartlett_chi2,df,p_value,PCA_suitable
+E,2,0.5,762.6,1,7.152431325302109e-168,no (KMO < 0.6)
+S,5,0.618,739.2,10,2.3508746139030527e-152,yes
+AC,6,0.6,1090.9,15,4.4047090073745196e-223,no (KMO < 0.6)
